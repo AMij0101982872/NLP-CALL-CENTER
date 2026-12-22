@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.env
+data/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.wav
+*.mp3
+.ipynb_checkpoints/
+.DS_Store
+reports/figures/*.png
+!reports/figures/.gitkeep

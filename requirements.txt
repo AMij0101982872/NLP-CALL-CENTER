@@ -1,0 +1,32 @@
+# Calcul et modèles pré-entraînés
+torch>=2.1
+transformers>=4.45
+datasets>=3.0
+accelerate
+sentencepiece
+protobuf>=4
+brotli>=1.1          # sinon les téléchargements Hugging Face échouent (httpx)
+# Données, audio, métriques
+numpy
+pandas
+scipy
+scikit-learn
+soundfile
+jiwer
+rouge-score
+pyyaml
+tqdm
+matplotlib
+# Notebooks
+jupyter
+ipykernel
+nbformat
+nbclient
+nbstripout
+# Démo (app/)
+fastapi
+uvicorn
+python-multipart
+streamlit
+# Facultatif : séparation client/agent sur audio mono (méthode « pyannote »)
+# pyannote.audio

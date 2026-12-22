@@ -1,0 +1,11 @@
+# Sentiments : polarité (3 classes) + émotion (5 classes)
+base_model: almanach/camembert-base
+zero_shot_model: cmarkea/distilcamembert-base-sentiment   # 1 à 5 étoiles → polarité
+finetuned:                       # sous-dossiers de checkpoints/
+  polarity: sentiment/polarity
+  emotion: sentiment/emotion
+use_context: true                # ajouter la réplique précédente (paire de phrases)
+max_len: 128
+batch_size: 16
+lr: 2.0e-5
+epochs: 4

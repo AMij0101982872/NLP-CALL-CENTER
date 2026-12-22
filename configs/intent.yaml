@@ -1,0 +1,8 @@
+# Intentions (répliques client)
+base_model: almanach/camembert-base
+finetuned: intent/camembert
+use_context: false
+max_len: 128
+batch_size: 16
+lr: 3.0e-5
+epochs: 5

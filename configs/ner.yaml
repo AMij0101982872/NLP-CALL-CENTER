@@ -1,0 +1,8 @@
+# Entités nommées : PER, ORG, LOC, MISC, DATE (modèle) + MONTANT (regex)
+model: Jean-Baptiste/camembert-ner-with-dates
+finetuned: ner/camembert         # facultatif (ajout de PRODUIT), utilisé s'il existe
+min_score: 0.6
+max_len: 256
+batch_size: 16
+lr: 3.0e-5
+epochs: 5

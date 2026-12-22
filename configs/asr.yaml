@@ -1,0 +1,11 @@
+# Transcription (Whisper) et séparation client / agent
+model: openai/whisper-small      # tiny / base / small / medium (comparaison en 02_3)
+language: french
+chunk_length_s: 30
+batch_size: 8
+diarization:
+  method: channels               # channels (stéréo : 1 canal par locuteur) | pyannote | alternate
+  channel_speakers: [AGENT, CLIENT]
+  first_speaker: AGENT           # l'agent décroche et parle en premier
+  turn_gap_s: 1.0                # méthode alternate : pause qui déclenche un changement de locuteur
+  pyannote_model: pyannote/speaker-diarization-3.1

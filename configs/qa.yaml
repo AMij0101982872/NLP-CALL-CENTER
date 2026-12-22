@@ -1,0 +1,5 @@
+# Questions-réponses extractives (FQuAD + PIAF)
+model: AgentPublic/camembert-base-squadFR-fquad-piaf
+max_len: 384
+stride: 128
+max_answer_tokens: 40
