@@ -1,0 +1,254 @@
+=== c041 | banque | carte bloquée | résolu
+A: Banque Horizon, bonjour, Florence à votre écoute. || 0 neu || Banque Horizon=ORG ; Florence=PER
+C: Bonjour, ma carte a été refusée trois fois au supermarché, j'avais l'air ridicule. || - fru pan
+A: Je regarde. Votre carte a été bloquée par sécurité après un paiement inhabituel. || 0 neu
+C: Quel paiement ? Je n'ai rien fait d'inhabituel. || - inq inf
+A: Un achat de 450 euros sur un site étranger, hier à 23 heures. || 0 neu || 450 euros=MONTANT ; hier à 23 heures=DATE
+C: Ah non, ce n'est pas moi ! On m'a piraté ma carte ? || - inq rec
+A: Oui, probablement. L'achat a été bloqué, vous n'avez rien perdu. Je commande une nouvelle carte. || + neu
+C: Ouf, heureusement que vous l'avez bloqué. Merci. || + sat sal
+R: La carte du client a été refusée car elle était bloquée après un achat suspect de 450 euros sur un site étranger. L'achat frauduleux a été bloqué et l'agente commande une nouvelle carte.
+Q: Quel était le montant de l'achat suspect ? => 450 euros
+Q: Quand l'achat suspect a-t-il eu lieu ? => hier à 23 heures
+
+=== c042 | banque | virement non reçu | partiel
+A: Banque Horizon, Guillaume, bonjour. || 0 neu || Banque Horizon=ORG ; Guillaume=PER
+C: Bonjour, mon salaire n'est pas arrivé alors que mon employeur l'a envoyé lundi. || - inq rec || lundi=DATE
+A: Je vérifie les virements en attente… Je vois un virement de 2 100 euros en cours de traitement. || 0 neu || 2 100 euros=MONTANT
+C: En cours ? Mais j'ai mon loyer qui part demain ! || - inq inf || demain=DATE
+A: Il sera crédité au plus tard ce soir. || 0 neu || ce soir=DATE
+C: Et si mon loyer passe avant ? || - inq inf
+A: Je peux vous accorder une autorisation de découvert exceptionnelle de 800 euros jusqu'à vendredi. || + neu || 800 euros=MONTANT ; vendredi=DATE
+C: D'accord, ça me rassure. Merci. || + sat sal
+R: Le client attend son salaire de 2 100 euros envoyé lundi et craint un rejet de son loyer. L'agent indique que le virement sera crédité le soir même et accorde un découvert exceptionnel de 800 euros jusqu'à vendredi.
+Q: Quel est le montant du virement ? => 2 100 euros
+Q: Quel découvert l'agent accorde-t-il ? => 800 euros
+
+=== c043 | banque | frais bancaires | résolu
+A: Banque Horizon, Stéphanie, bonjour. || 0 neu || Banque Horizon=ORG ; Stéphanie=PER
+C: Bonjour, j'ai 48 euros de frais ce mois-ci, ça fait beaucoup. || - fru rec || 48 euros=MONTANT ; ce mois-ci=DATE
+A: Il s'agit de commissions d'intervention pour des passages à découvert. || 0 neu
+C: J'ai été à découvert deux jours seulement, pour 20 euros ! || - fru rec || deux jours=DATE ; 20 euros=MONTANT
+A: Je comprends. Vu votre ancienneté, je vous rembourse les 48 euros. || + neu || 48 euros=MONTANT
+C: Ah, merci, c'est très appréciable. || + sat sal
+A: Je vous conseille aussi d'activer les alertes de solde par SMS. || 0 neu
+C: Bonne idée, je vais le faire. || + neu mod
+R: La cliente conteste 48 euros de commissions pour deux jours de découvert de 20 euros. L'agente rembourse les frais en raison de son ancienneté et lui conseille les alertes de solde par SMS.
+Q: Quel est le montant des frais ? => 48 euros
+Q: Que conseille l'agente ? => activer les alertes de solde par SMS
+
+=== c044 | banque | prêt immobilier | partiel
+A: Banque Horizon, conseiller crédit, Olivier, bonjour. || 0 neu || Banque Horizon=ORG ; Olivier=PER
+C: Bonjour, nous voulons acheter une maison et savoir combien nous pouvons emprunter. || 0 neu inf || maison=PRODUIT
+A: Bien sûr. Quels sont vos revenus mensuels à deux ? || 0 neu
+C: Environ 4 500 euros nets par mois. || 0 neu ide || 4 500 euros=MONTANT
+A: Sur 25 ans, vous pourriez emprunter environ 280 000 euros. || 0 neu || 25 ans=DATE ; 280 000 euros=MONTANT
+C: Et le taux, il est à combien en ce moment ? || 0 neu inf
+A: Autour de 3,4 %, mais il faut un rendez-vous pour une offre précise. || 0 neu || 3,4 %=MONTANT
+C: D'accord, on va prendre rendez-vous. Merci. || + neu sal
+R: Un couple aux revenus de 4 500 euros par mois veut savoir combien emprunter pour une maison. Le conseiller estime environ 280 000 euros sur 25 ans à un taux d'environ 3,4 % et propose un rendez-vous.
+Q: Combien le couple pourrait-il emprunter ? => 280 000 euros
+Q: Quel est le taux indiqué ? => 3,4 %
+
+=== c045 | banque | phishing | escaladé
+A: Banque Horizon, service fraude, Damien, bonjour. || 0 neu || Banque Horizon=ORG ; Damien=PER
+C: Bonjour, j'ai donné mes codes à quelqu'un qui disait appeler de votre part, et il manque 1 200 euros. || - inq rec || 1 200 euros=MONTANT
+A: Je bloque immédiatement votre accès en ligne et votre carte. || 0 neu
+C: Je suis tellement bête, je n'arrive pas à y croire. || - inq inf
+A: Ne vous en voulez pas, ces escrocs sont très convaincants. Le virement est parti quand ? || 0 neu
+C: Il y a une heure, vers 15 heures. || 0 inq ide || une heure=DATE ; 15 heures=DATE
+A: Je lance une demande de rappel des fonds, et vous devez porter plainte. || 0 neu
+C: Est-ce que je vais récupérer mon argent ? || - inq rem
+A: Je ne peux pas vous le garantir, le service fraude vous rappellera sous 24 heures. || - neu || 24 heures=DATE
+R: Le client victime d'un faux conseiller a perdu 1 200 euros par virement. L'agent bloque l'accès en ligne et la carte, lance une demande de rappel des fonds et lui conseille de porter plainte, sans garantie de remboursement.
+Q: Combien d'argent manque-t-il ? => 1 200 euros
+Q: Quand le service fraude rappellera-t-il ? => sous 24 heures
+
+=== c046 | banque | ouverture de compte | résolu
+A: Banque Horizon, Margaux, bonjour. || 0 neu || Banque Horizon=ORG ; Margaux=PER
+C: Bonjour, je voudrais ouvrir un compte pour mon fils de 16 ans. || 0 neu mod || 16 ans=DATE
+A: Avec plaisir. Le compte jeune est gratuit jusqu'à 25 ans, avec une carte à autorisation systématique. || 0 neu || compte jeune=PRODUIT ; 25 ans=DATE
+C: Ça veut dire qu'il ne peut pas être à découvert ? || 0 neu inf
+A: Exactement, chaque paiement est vérifié avant d'être accepté. || 0 neu
+C: Parfait, c'est ce que je voulais. Qu'est-ce qu'il faut apporter ? || + sat inf
+A: Sa pièce d'identité, la vôtre et un justificatif de domicile. || 0 neu
+C: Très bien, merci beaucoup. || + sat sal
+R: La cliente veut ouvrir un compte pour son fils de 16 ans. L'agente présente le compte jeune gratuit avec une carte à autorisation systématique et liste les pièces à apporter.
+Q: Jusqu'à quel âge le compte jeune est-il gratuit ? => 25 ans
+Q: Quels documents faut-il apporter ? => Sa pièce d'identité, la vôtre et un justificatif de domicile
+
+=== c047 | banque | chèque perdu | résolu
+A: Banque Horizon, Julien, bonjour. || 0 neu || Banque Horizon=ORG ; Julien=PER
+C: Bonjour, j'ai perdu mon chéquier dans le train, je crois. || - inq rec || chéquier=PRODUIT
+A: Je fais opposition tout de suite sur tous les chèques restants. || 0 neu
+C: Merci. Il en restait une vingtaine. || 0 inq inf
+A: C'est fait, l'opposition est active. Personne ne pourra les utiliser. || + neu
+C: Ah, je suis soulagé. Et pour avoir un nouveau chéquier ? || + sat inf || chéquier=PRODUIT
+A: Il sera disponible en agence dans une semaine. || 0 neu || une semaine=DATE
+C: Parfait, merci pour votre rapidité. || + sat sal
+R: Le client a perdu son chéquier dans le train. L'agent fait opposition sur les chèques restants et commande un nouveau chéquier disponible en agence sous une semaine.
+Q: Où le client a-t-il perdu son chéquier ? => dans le train
+Q: Quand le nouveau chéquier sera-t-il disponible ? => dans une semaine
+
+=== c048 | banque | refus de crédit | non résolu
+A: Banque Horizon, Sandrine, bonjour. || 0 neu || Banque Horizon=ORG ; Sandrine=PER
+C: Bonjour, ma demande de crédit auto a été refusée, je voudrais comprendre. || - fru inf
+A: Votre taux d'endettement dépasserait 35 % avec ce crédit. || 0 neu || 35 %=MONTANT
+C: Mais je suis client depuis quinze ans, je n'ai jamais eu de retard ! || - col rec || quinze ans=DATE
+A: Je sais, mais c'est une règle que nous devons respecter. || - neu
+C: Donc ma fidélité ne compte pour rien. || - col rec
+A: Vous pourriez réduire le montant ou allonger la durée. || 0 neu
+C: Je vais voir ailleurs, une autre banque sera peut-être plus compréhensive. || - col res
+R: Le client conteste le refus de son crédit auto, dû à un taux d'endettement supérieur à 35 %. Malgré quinze ans d'ancienneté, l'agente maintient la règle et propose de réduire le montant ; le client menace de changer de banque.
+Q: Quel seuil d'endettement serait dépassé ? => 35 %
+Q: Depuis combien de temps le client est-il à la banque ? => quinze ans
+
+=== c049 | banque | plafond de carte | résolu
+A: Banque Horizon, Alexandre, bonjour. || 0 neu || Banque Horizon=ORG ; Alexandre=PER
+C: Bonjour, je dois payer une réparation de voiture de 1 800 euros et mon plafond est à 1 500. || 0 neu mod || 1 800 euros=MONTANT ; 1 500=MONTANT
+A: Je peux augmenter temporairement votre plafond à 2 500 euros pendant sept jours. || 0 neu || 2 500 euros=MONTANT ; sept jours=DATE
+C: Parfait, c'est effectif tout de suite ? || + neu inf
+A: Oui, dans cinq minutes environ. || 0 neu || cinq minutes=DATE
+C: Super, le garage attend justement le paiement. Merci beaucoup ! || + sat sal
+R: Le client doit payer une réparation de 1 800 euros avec un plafond de 1 500 euros. L'agent augmente temporairement le plafond à 2 500 euros pendant sept jours, effectif en cinq minutes.
+Q: Combien coûte la réparation ? => 1 800 euros
+Q: À combien le plafond est-il augmenté ? => 2 500 euros
+
+=== c050 | banque | clôture de compte | résolu
+A: Banque Horizon, Nathalie, bonjour. || 0 neu || Banque Horizon=ORG ; Nathalie=PER
+C: Bonjour, je souhaite clôturer mon compte, je regroupe tout dans une autre banque. || 0 neu res
+A: C'est noté. Avez-vous encore des prélèvements sur ce compte ? || 0 neu
+C: Non, j'ai tout transféré le mois dernier. || 0 neu inf || le mois dernier=DATE
+A: Très bien. Le solde de 320 euros sera viré sur votre nouveau compte. || 0 neu || 320 euros=MONTANT
+C: Il y a des frais de clôture ? || 0 neu inf
+A: Non, la clôture est gratuite. Vous recevrez une confirmation par courrier. || + neu
+C: Parfait, merci pour tout. || + neu sal
+R: La cliente clôture son compte pour regrouper ses comptes ailleurs. Le solde de 320 euros sera viré sur le nouveau compte, sans frais de clôture.
+Q: Quel est le solde du compte ? => 320 euros
+Q: Comment la cliente recevra-t-elle la confirmation ? => par courrier
+
+=== c051 | banque | prélèvement inconnu | résolu
+A: Banque Horizon, Kevin, bonjour. || 0 neu || Banque Horizon=ORG ; Kevin=PER
+C: Bonjour, il y a un prélèvement de 9 euros 99 tous les mois que je ne reconnais pas. || - inq rec || 9 euros 99=MONTANT
+A: Il provient de la société Vidéoplus, un abonnement de streaming. || 0 neu || Vidéoplus=ORG
+C: Ah… c'est peut-être mon fils qui s'est abonné. || 0 neu inf
+A: C'est possible. Voulez-vous que je bloque les prochains prélèvements de ce créancier ? || 0 neu
+C: Oui, s'il vous plaît, et je vais parler à mon fils ce soir. || 0 neu mod || ce soir=DATE
+A: C'est fait, plus aucun prélèvement Vidéoplus ne passera. || + neu || Vidéoplus=ORG
+C: Merci beaucoup. || + sat sal
+R: Le client ne reconnaît pas un prélèvement mensuel de 9 euros 99. L'agent identifie un abonnement de streaming Vidéoplus, probablement souscrit par son fils, et bloque les prochains prélèvements.
+Q: Quel est le montant du prélèvement ? => 9 euros 99
+Q: De quelle société vient le prélèvement ? => Vidéoplus
+
+=== c052 | banque | application en panne | non résolu
+A: Banque Horizon, support technique, Ludovic, bonjour. || 0 neu || Banque Horizon=ORG ; Ludovic=PER
+C: Bonjour, votre application ne marche plus depuis la mise à jour, impossible de me connecter. || - fru pan
+A: Nous avons un incident en cours sur l'application, nos équipes travaillent dessus. || 0 neu
+C: Depuis quand ? Je dois faire un virement urgent. || - fru inf
+A: Depuis ce matin. Vous pouvez passer par le site internet en attendant. || 0 neu || ce matin=DATE
+C: J'ai essayé, le site me demande un code que je ne reçois pas. || - fru pan
+A: Le service d'envoi de codes est touché aussi, je suis désolé. || - neu
+C: Donc je ne peux rien faire. Super, vraiment. || - col rec
+R: Le client ne peut plus se connecter à l'application depuis la mise à jour. L'agent signale un incident en cours depuis le matin qui touche aussi l'envoi des codes ; le client ne peut pas faire son virement urgent.
+Q: Depuis quand l'incident dure-t-il ? => Depuis ce matin
+Q: Que voulait faire le client ? => un virement urgent
+
+=== c053 | banque | épargne | résolu
+A: Banque Horizon, Charlotte, bonjour. || 0 neu || Banque Horizon=ORG ; Charlotte=PER
+C: Bonjour, j'ai un peu d'argent de côté et je ne sais pas où le placer. || 0 neu inf
+A: Combien souhaitez-vous placer, à peu près ? || 0 neu
+C: Environ 5 000 euros, et je veux pouvoir le récupérer facilement. || 0 neu inf || 5 000 euros=MONTANT
+A: Le livret A est idéal : disponible à tout moment, sans impôt, à 2,4 %. || 0 neu || livret A=PRODUIT ; 2,4 %=MONTANT
+C: Ça me semble bien. Je peux l'ouvrir par téléphone ? || + neu mod
+A: Oui, je l'ouvre maintenant et vous pourrez faire le virement dès demain. || + neu || demain=DATE
+C: Parfait, merci pour vos explications claires. || + sat sal
+R: Le client veut placer environ 5 000 euros en gardant l'argent disponible. L'agente lui conseille et lui ouvre un livret A à 2,4 %, disponible à tout moment et sans impôt.
+Q: Combien le client veut-il placer ? => 5 000 euros
+Q: Quel est le taux du livret A ? => 2,4 %
+
+=== c054 | banque | retrait non distribué | escaladé
+A: Banque Horizon, Sébastien, bonjour. || 0 neu || Banque Horizon=ORG ; Sébastien=PER
+C: Bonjour, j'ai retiré 200 euros au distributeur, il ne m'a rien donné et mon compte est débité ! || - col rec || 200 euros=MONTANT
+A: Je suis désolé. C'était à quel distributeur et à quelle heure ? || 0 neu
+C: Celui de la place de la Mairie, à Bordeaux, vers midi. || 0 fru ide || place de la Mairie=LIEU ; Bordeaux=LIEU ; vers midi=DATE
+A: J'ouvre une réclamation. Le distributeur sera contrôlé dans les 48 heures. || 0 neu || 48 heures=DATE
+C: Et si on dit que j'ai bien pris l'argent ? || - inq inf
+A: Le comptage de la caisse fera foi. En cas d'écart, vous serez remboursé. || 0 neu
+C: J'espère bien, 200 euros c'est beaucoup pour moi. || - fru rem || 200 euros=MONTANT
+R: Le client a été débité de 200 euros sans recevoir les billets au distributeur de la place de la Mairie à Bordeaux. L'agent ouvre une réclamation ; le distributeur sera contrôlé sous 48 heures et le client remboursé en cas d'écart.
+Q: Quel montant le client a-t-il voulu retirer ? => 200 euros
+Q: Dans quelle ville se trouve le distributeur ? => Bordeaux
+
+=== c055 | banque | changement d'adresse | résolu
+A: Banque Horizon, Amandine, bonjour. || 0 neu || Banque Horizon=ORG ; Amandine=PER
+C: Bonjour, j'ai déménagé et je voudrais changer mon adresse. || 0 neu mod
+A: Bien sûr. Quelle est votre nouvelle adresse ? || 0 neu
+C: 5 place Bellecour, à Lyon. || 0 neu ide || 5 place Bellecour=LIEU ; Lyon=LIEU
+A: C'est enregistré. Voulez-vous aussi changer d'agence pour une agence lyonnaise ? || 0 neu
+C: Oui, ce serait plus pratique, merci. || + neu mod
+A: C'est fait, votre nouvelle agence est celle de la Part-Dieu. || 0 neu || Part-Dieu=LIEU
+C: Parfait, merci beaucoup. || + sat sal
+R: La cliente a déménagé à Lyon et change son adresse. L'agente enregistre la nouvelle adresse et transfère son compte à l'agence de la Part-Dieu.
+Q: Quelle est la nouvelle adresse ? => 5 place Bellecour
+Q: Quelle est la nouvelle agence ? => celle de la Part-Dieu
+
+=== c056 | banque | assurance de prêt | partiel
+A: Banque Horizon, Pierre, bonjour. || 0 neu || Banque Horizon=ORG ; Pierre=PER
+C: Bonjour, on m'a dit que je pouvais changer d'assurance de prêt pour payer moins cher. || 0 neu inf || assurance de prêt=PRODUIT
+A: C'est exact, vous pouvez la changer à tout moment. || 0 neu
+C: J'ai trouvé une offre à 18 euros par mois au lieu de 42. || 0 neu mod || 18 euros=MONTANT ; 42=MONTANT
+A: Il faut que les garanties soient équivalentes. Envoyez-nous le contrat, on l'étudie sous dix jours. || 0 neu || dix jours=DATE
+C: Dix jours ? Vous allez trouver une excuse pour refuser, non ? || - fru rec || Dix jours=DATE
+A: Non, si les garanties sont équivalentes, nous sommes obligés d'accepter. || 0 neu
+C: Bon, je vous envoie ça aujourd'hui. || 0 neu sal || aujourd'hui=DATE
+R: Le client veut changer d'assurance de prêt pour une offre à 18 euros par mois au lieu de 42. L'agent explique que la banque étudiera le contrat sous dix jours et devra l'accepter si les garanties sont équivalentes.
+Q: Quel est le prix de la nouvelle assurance ? => 18 euros par mois
+Q: Sous quel délai la banque étudie-t-elle le contrat ? => sous dix jours
+
+=== c057 | banque | virement international | résolu
+A: Banque Horizon, Yasmine, bonjour. || 0 neu || Banque Horizon=ORG ; Yasmine=PER
+C: Bonjour, je voudrais envoyer de l'argent à ma famille au Sénégal. || 0 neu inf || Sénégal=LIEU
+A: Bien sûr. Le virement international coûte 12 euros et arrive en trois jours. || 0 neu || 12 euros=MONTANT ; trois jours=DATE
+C: Et il y a une limite de montant ? || 0 neu inf
+A: Jusqu'à 3 000 euros par virement depuis l'application. || 0 neu || 3 000 euros=MONTANT
+C: D'accord, je vais envoyer 500 euros. Il me faut quoi ? || 0 neu mod || 500 euros=MONTANT
+A: Le nom du bénéficiaire, son IBAN et le code de sa banque. || 0 neu
+C: Très bien, merci, c'est clair. || + sat sal
+R: La cliente veut envoyer 500 euros à sa famille au Sénégal. L'agente indique que le virement international coûte 12 euros, arrive en trois jours et nécessite le nom, l'IBAN et le code de la banque du bénéficiaire.
+Q: Combien coûte le virement international ? => 12 euros
+Q: Dans quel pays la cliente envoie-t-elle l'argent ? => au Sénégal
+
+=== c058 | banque | conseiller injoignable | escaladé
+A: Banque Horizon, plateforme téléphonique, Christophe, bonjour. || 0 neu || Banque Horizon=ORG ; Christophe=PER
+C: Bonjour. Ça fait deux semaines que j'essaie de joindre mon conseiller, il ne répond jamais. || - col rec || deux semaines=DATE
+A: Je suis désolé. Votre conseiller est absent en ce moment. || 0 neu
+C: Et personne ne le remplace ? J'ai un dossier de prêt bloqué ! || - col rec
+A: Je transmets une demande urgente à la directrice d'agence. || 0 neu
+C: J'ai déjà eu cette promesse la semaine dernière. || - col rec || la semaine dernière=DATE
+A: Je note votre numéro et je vous garantis un rappel demain avant midi. || 0 neu || demain avant midi=DATE
+C: Si personne n'appelle, je ferme tous mes comptes. || - col res
+R: Le client n'arrive pas à joindre son conseiller depuis deux semaines alors que son dossier de prêt est bloqué. L'agent transmet une demande urgente à la directrice d'agence et promet un rappel le lendemain avant midi ; le client menace de fermer ses comptes.
+Q: Depuis combien de temps le client essaie-t-il de joindre son conseiller ? => deux semaines
+Q: Quand le client sera-t-il rappelé ? => demain avant midi
+
+=== c059 | banque | paiement sans contact | résolu
+A: Banque Horizon, Élise, bonjour. || 0 neu || Banque Horizon=ORG ; Élise=PER
+C: Bonjour, le paiement sans contact ne marche pas avec ma nouvelle carte. || 0 fru pan
+A: C'est normal : il faut d'abord faire un paiement avec votre code secret. || 0 neu
+C: Ah, je ne savais pas. Après, ça marchera ? || 0 neu inf
+A: Oui, dès le premier paiement avec le code, le sans contact sera activé. || 0 neu
+C: D'accord, c'était tout bête. Merci ! || + sat sal
+R: Le paiement sans contact ne fonctionne pas avec la nouvelle carte de la cliente. L'agente explique qu'il faut d'abord faire un paiement avec le code secret pour l'activer.
+Q: Que faut-il faire pour activer le sans contact ? => faire un paiement avec votre code secret
+Q: Quel problème rencontre la cliente ? => le paiement sans contact ne marche pas
+
+=== c060 | banque | félicitations | résolu
+A: Banque Horizon, Vincent, bonjour. || 0 neu || Banque Horizon=ORG ; Vincent=PER
+C: Bonjour, je voulais dire que votre collègue, madame Robert, m'a vraiment aidé pour mon prêt. || + sat sal || Robert=PER
+A: Merci beaucoup, c'est très gentil de nous appeler pour ça. || + sat
+C: Grâce à elle on a pu acheter notre appartement, on signe le 20 octobre. || + sat inf || appartement=PRODUIT ; le 20 octobre=DATE
+A: Félicitations ! Je lui transmets votre message. || + sat
+C: Merci, et bonne journée à toute l'équipe. || + sat sal
+R: Un client appelle pour remercier sa conseillère, madame Robert, qui l'a aidé à obtenir son prêt. Il signe l'achat de son appartement le 20 octobre ; l'agent transmettra le message.
+Q: Quelle conseillère le client remercie-t-il ? => madame Robert
+Q: Quand le client signe-t-il ? => le 20 octobre

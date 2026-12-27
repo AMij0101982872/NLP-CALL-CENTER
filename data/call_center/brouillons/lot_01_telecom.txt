@@ -1,0 +1,259 @@
+=== c001 | télécom | facture erronée | résolu
+A: Néolia Télécom, bonjour, Julie à votre écoute. || 0 neu || Néolia Télécom=ORG ; Julie=PER
+C: Bonjour, ma facture de mars est de 89 euros au lieu de 45, je ne comprends pas. || - fru rec || mars=DATE ; 89 euros=MONTANT ; 45=MONTANT
+A: Je vais regarder ça. Pouvez-vous me donner votre numéro client ? || 0 neu
+C: Oui, c'est le 4 5 2 1 8 7. || 0 neu ide
+A: Merci. Je vois des appels vers l'international facturés par erreur sur votre ligne. || 0 neu
+C: Je n'ai jamais appelé l'étranger, c'est la deuxième fois que ça arrive. || - fru rec
+A: Je comprends, je retire ces frais. Vous serez remboursé de 44 euros sur la prochaine facture. || + neu || 44 euros=MONTANT
+C: D'accord, très bien, merci beaucoup. || + sat sal
+R: Le client conteste une facture de mars de 89 euros au lieu de 45. L'agente identifie des appels internationaux facturés par erreur et rembourse 44 euros sur la prochaine facture.
+Q: Quel est le montant de la facture contestée ? => 89 euros
+Q: Combien le client sera-t-il remboursé ? => 44 euros
+
+=== c002 | télécom | panne internet | escaladé
+A: Service client Néolia, Marc, bonjour. || 0 neu || Néolia=ORG ; Marc=PER
+C: Bonjour, ma box ne marche plus depuis trois jours et personne ne fait rien ! || - col pan || box=PRODUIT ; trois jours=DATE
+A: Je suis désolé pour la gêne. Votre voyant internet est-il rouge ou orange ? || 0 neu
+C: Rouge. J'ai déjà redémarré dix fois, j'ai déjà appelé deux fois. || - col pan
+A: Je lance un test de ligne… Le test indique un défaut sur le câble dans la rue. || 0 neu
+C: Et ça va prendre combien de temps ? Je travaille de chez moi, moi ! || - col inf
+A: Un technicien passera jeudi entre 8 heures et 12 heures. || 0 neu || jeudi=DATE ; entre 8 heures et 12 heures=DATE
+C: Jeudi ? C'est inadmissible, je veux un geste commercial. || - col rem || Jeudi=DATE
+A: Je transmets votre demande au service réclamations, qui vous rappellera sous 48 heures. || 0 neu || 48 heures=DATE
+C: Il a intérêt. Au revoir. || - col sal
+R: Le client n'a plus internet depuis trois jours malgré deux appels. Un défaut de câble est détecté et un technicien est prévu jeudi ; la demande de geste commercial est transmise au service réclamations.
+Q: Depuis combien de temps la box ne marche plus ? => trois jours
+Q: Quand le technicien passera-t-il ? => jeudi entre 8 heures et 12 heures
+
+=== c003 | télécom | changement d'offre | résolu
+A: Néolia Télécom, Sarah à l'appareil, bonjour. || 0 neu || Néolia Télécom=ORG ; Sarah=PER
+C: Bonjour, je voudrais passer à un forfait avec plus de données. || 0 neu mod
+A: Bien sûr. Vous avez actuellement le forfait 20 gigas à 12 euros par mois. || 0 neu || forfait 20 gigas=PRODUIT ; 12 euros=MONTANT
+C: Oui, et je dépasse tout le temps. || 0 neu inf
+A: Je peux vous proposer le forfait 100 gigas à 17 euros, sans engagement. || 0 neu || forfait 100 gigas=PRODUIT ; 17 euros=MONTANT
+C: Ah c'est pas mal du tout, je prends. || + sat mod
+A: C'est fait, le changement sera actif dès demain matin. || + neu || demain matin=DATE
+C: Parfait, merci, bonne journée. || + sat sal
+R: La cliente souhaite plus de données mobiles. L'agente la fait passer du forfait 20 gigas à 12 euros au forfait 100 gigas à 17 euros, actif dès le lendemain.
+Q: Quel est le prix du nouveau forfait ? => 17 euros
+Q: Quand le changement sera-t-il actif ? => dès demain matin
+
+=== c004 | télécom | résiliation | non résolu
+A: Bonjour, Néolia, Thomas à votre service. || 0 neu || Néolia=ORG ; Thomas=PER
+C: Bonjour, je veux résilier ma ligne fixe. || 0 neu res
+A: Puis-je connaître la raison de votre départ ? || 0 neu
+C: J'ai trouvé moins cher ailleurs, tout simplement. || 0 neu res
+A: Je peux vous proposer six mois à moitié prix si vous restez. || 0 neu || six mois=DATE
+C: Non merci, ma décision est prise. || 0 neu res
+A: Dans ce cas, la résiliation doit être envoyée par courrier recommandé. || 0 neu
+C: Par courrier ? On est en 2026 quand même, c'est ridicule. || - fru rec || 2026=DATE
+A: Je suis désolé, c'est la procédure pour les lignes fixes. || 0 neu
+C: Bon, tant pis, je vais l'envoyer. || - fru sal
+R: Le client veut résilier sa ligne fixe pour une offre moins chère. Il refuse l'offre de rétention et est agacé d'apprendre que la résiliation doit se faire par courrier recommandé.
+Q: Pourquoi le client veut-il partir ? => J'ai trouvé moins cher ailleurs
+Q: Comment la résiliation doit-elle être envoyée ? => par courrier recommandé
+
+=== c005 | télécom | téléphone perdu | résolu
+A: Néolia Télécom, bonjour, Inès à l'écoute. || 0 neu || Néolia Télécom=ORG ; Inès=PER
+C: Bonjour, euh, on m'a volé mon téléphone ce matin, je suis paniquée. || - inq pan || ce matin=DATE
+A: Je comprends, on va bloquer votre ligne tout de suite. Votre nom, s'il vous plaît ? || 0 neu
+C: Martine Leroux. || 0 neu ide || Martine Leroux=PER
+A: Merci madame Leroux. Votre ligne et votre carte SIM sont bloquées. || 0 neu || Leroux=PER ; carte SIM=PRODUIT
+C: Ouf. Et pour récupérer mon numéro ? || 0 inq inf
+A: Une nouvelle carte SIM vous sera envoyée sous 48 heures, avec le même numéro. || 0 neu || carte SIM=PRODUIT ; 48 heures=DATE
+C: Merci beaucoup, vous me rassurez. || + sat sal
+R: La cliente signale le vol de son téléphone. L'agente bloque la ligne et la carte SIM et envoie une nouvelle carte SIM sous 48 heures avec le même numéro.
+Q: Quand le téléphone a-t-il été volé ? => ce matin
+Q: Sous quel délai la nouvelle carte SIM arrive-t-elle ? => 48 heures
+
+=== c006 | télécom | débit lent | partiel
+A: Service technique Néolia, Karim, bonjour. || 0 neu || Néolia=ORG ; Karim=PER
+C: Bonjour, j'ai la fibre mais internet rame le soir, c'est très lent. || - fru pan || fibre=PRODUIT
+A: Vous êtes connecté en wifi ou avec un câble ? || 0 neu
+C: En wifi, depuis le salon. || 0 neu inf
+A: Le soir, le canal wifi peut être saturé. Je change le canal de votre box à distance. || 0 neu || box=PRODUIT
+C: D'accord. Et si ça ne suffit pas ? || 0 inq inf
+A: Je vous conseille un répéteur wifi, il est à 39 euros dans notre boutique. || 0 neu || répéteur wifi=PRODUIT ; 39 euros=MONTANT
+C: Payer encore… Bon, je vais d'abord tester votre réglage. || - fru sal
+R: Le client se plaint d'un débit lent le soir en wifi. L'agent change le canal wifi de la box à distance et propose un répéteur à 39 euros ; le client testera d'abord le réglage.
+Q: Combien coûte le répéteur wifi ? => 39 euros
+Q: Quand internet est-il lent ? => le soir
+
+=== c007 | télécom | double prélèvement | résolu
+A: Néolia Télécom, Claire, bonjour. || 0 neu || Néolia Télécom=ORG ; Claire=PER
+C: Bonjour, j'ai été prélevé deux fois ce mois-ci, 29 euros chaque fois. || - fru rec || ce mois-ci=DATE ; 29 euros=MONTANT
+A: Je vérifie… En effet, il y a eu un double prélèvement le 5 et le 6 mai. || 0 neu || le 5 et le 6 mai=DATE
+C: Voilà, j'ai un découvert à cause de vous maintenant. || - col rec
+A: Je suis vraiment désolée. Je lance le remboursement immédiat des 29 euros. || 0 neu || 29 euros=MONTANT
+C: Et les frais de découvert de ma banque ? || - fru rem
+A: Envoyez-nous le justificatif, nous les rembourserons aussi. || + neu
+C: Bon, d'accord, c'est correct. Merci. || + sat sal
+R: Le client a été prélevé deux fois 29 euros, ce qui l'a mis à découvert. L'agente rembourse le prélèvement en double et accepte de rembourser les frais bancaires sur justificatif.
+Q: Quel montant a été prélevé deux fois ? => 29 euros
+Q: Quelles dates ont eu lieu les prélèvements ? => le 5 et le 6 mai
+
+=== c008 | télécom | déménagement | résolu
+A: Bonjour, Néolia, Hugo à votre écoute. || 0 neu || Néolia=ORG ; Hugo=PER
+C: Bonjour, je déménage à Nantes le 15 juin et je veux garder ma box. || 0 neu mod || Nantes=LIEU ; le 15 juin=DATE ; box=PRODUIT
+A: Très bien. Quelle est votre nouvelle adresse ? || 0 neu
+C: 12 rue des Lilas, à Nantes. || 0 neu ide || 12 rue des Lilas=LIEU ; Nantes=LIEU
+A: La fibre est disponible à cette adresse. L'installation est prévue le 16 juin. || + neu || fibre=PRODUIT ; le 16 juin=DATE
+C: Super, le lendemain de mon arrivée, c'est parfait. || + sat inf
+A: Les frais de transfert sont offerts. || + neu
+C: Génial, merci beaucoup ! || + sat sal
+R: Le client déménage à Nantes le 15 juin et veut garder sa box. L'installation de la fibre est prévue le 16 juin, avec les frais de transfert offerts.
+Q: Dans quelle ville le client déménage-t-il ? => Nantes
+Q: Quand l'installation est-elle prévue ? => le 16 juin
+
+=== c009 | télécom | hors forfait | partiel
+A: Néolia Télécom, Nadia, bonjour. || 0 neu || Néolia Télécom=ORG ; Nadia=PER
+C: Bonjour, j'ai 63 euros de hors forfait, c'est quoi ça ? || - inq rec || 63 euros=MONTANT
+A: Il s'agit de données consommées en Suisse pendant vos vacances. || 0 neu || Suisse=LIEU
+C: Mais personne ne m'a prévenu que la Suisse n'était pas incluse ! || - col rec || Suisse=LIEU
+A: Un SMS d'avertissement a été envoyé à votre arrivée, le 2 août. || 0 neu || le 2 août=DATE
+C: Je ne l'ai jamais vu. C'est énorme pour quelques jours. || - fru rec
+A: Exceptionnellement, je peux vous rembourser la moitié, soit 31 euros 50. || 0 neu || 31 euros 50=MONTANT
+C: C'est mieux que rien… D'accord. || 0 fru sal
+R: La cliente conteste 63 euros de hors forfait liés à des données consommées en Suisse. L'agent rappelle le SMS d'avertissement mais rembourse exceptionnellement la moitié, soit 31 euros 50.
+Q: Où les données ont-elles été consommées ? => en Suisse
+Q: Combien l'agent rembourse-t-il ? => 31 euros 50
+
+=== c010 | télécom | panne télévision | résolu
+A: Service client Néolia, Paul, bonjour. || 0 neu || Néolia=ORG ; Paul=PER
+C: Bonjour, ma télé ne capte plus aucune chaîne depuis hier soir. || - fru pan || hier soir=DATE
+A: Votre décodeur affiche-t-il un message d'erreur ? || 0 neu || décodeur=PRODUIT
+C: Oui, il est écrit erreur 302. || 0 neu inf
+A: C'est une erreur de mise à jour. Débranchez le décodeur trente secondes puis rebranchez-le. || 0 neu || décodeur=PRODUIT ; trente secondes=DATE
+C: Attendez… voilà, ça redémarre… Ah, les chaînes reviennent ! || + sat pan
+A: Parfait. Si ça recommence, rappelez-nous. || + neu
+C: Merci, c'était tout simple finalement. || + sat sal
+R: Le client ne capte plus la télévision depuis la veille, avec une erreur 302. L'agent lui fait redémarrer le décodeur et les chaînes reviennent.
+Q: Quel code d'erreur s'affiche ? => erreur 302
+Q: Combien de temps faut-il débrancher le décodeur ? => trente secondes
+
+=== c011 | télécom | portabilité | escaladé
+A: Néolia Télécom, Élodie, bonjour. || 0 neu || Néolia Télécom=ORG ; Élodie=PER
+C: Bonjour, je suis arrivé chez vous il y a dix jours et je n'ai toujours pas récupéré mon ancien numéro. || - fru pan || dix jours=DATE
+A: Avez-vous bien fourni votre code RIO à la souscription ? || 0 neu || code RIO=PRODUIT
+C: Oui, évidemment, deux fois même ! || - col ide
+A: Je vois que le transfert est bloqué chez votre ancien opérateur. || 0 neu
+C: Et moi pendant ce temps mes clients ne peuvent plus me joindre ! || - col rec
+A: Je fais remonter le dossier en urgence à notre service portabilité. || 0 neu
+C: J'espère que ce sera réglé cette semaine, sinon je pars. || - col res || cette semaine=DATE
+R: Le client attend depuis dix jours le transfert de son ancien numéro, bloqué chez l'ancien opérateur. L'agente remonte le dossier en urgence ; le client menace de partir si ce n'est pas réglé dans la semaine.
+Q: Depuis combien de temps le client attend-il son numéro ? => dix jours
+Q: Où le transfert est-il bloqué ? => chez votre ancien opérateur
+
+=== c012 | télécom | information fibre | résolu
+A: Néolia, bonjour, Antoine à l'appareil. || 0 neu || Néolia=ORG ; Antoine=PER
+C: Bonjour, je voudrais savoir si la fibre est disponible chez moi. || 0 neu inf || fibre=PRODUIT
+A: Bien sûr, quelle est votre adresse ? || 0 neu
+C: 8 avenue Victor Hugo, à Rennes. || 0 neu ide || 8 avenue Victor Hugo=LIEU ; Rennes=LIEU
+A: Oui, votre immeuble est raccordé. L'offre fibre est à 30 euros par mois. || 0 neu || 30 euros=MONTANT
+C: Et il y a des frais d'installation ? || 0 neu inf
+A: Non, ils sont offerts ce mois-ci. || + neu || ce mois-ci=DATE
+C: Très bien, je vais réfléchir et je vous rappelle. Merci. || 0 neu sal
+R: Le client demande si la fibre est disponible à son adresse à Rennes. L'agent confirme que l'immeuble est raccordé, pour 30 euros par mois sans frais d'installation ce mois-ci ; le client va réfléchir.
+Q: Quel est le prix de l'offre fibre ? => 30 euros par mois
+Q: Dans quelle ville habite le client ? => Rennes
+
+=== c013 | télécom | facture incompréhensible | résolu
+A: Néolia Télécom, Lucie, bonjour. || 0 neu || Néolia Télécom=ORG ; Lucie=PER
+C: Bonjour mademoiselle, je ne comprends rien à ma facture, il y a plein de lignes. || 0 inq inf
+A: Je vais vous l'expliquer. La première ligne, 25 euros, c'est votre abonnement. || 0 neu || 25 euros=MONTANT
+C: D'accord. Et les 5 euros en dessous ? || 0 neu inf || 5 euros=MONTANT
+A: C'est la location de votre décodeur télé. || 0 neu || décodeur télé=PRODUIT
+C: Ah, je ne savais pas qu'il était payant. || 0 neu inf
+A: Si vous ne regardez pas la télé par la box, je peux le retirer. || 0 neu
+C: Oh oui, je ne l'utilise jamais. Merci, vous êtes bien aimable. || + sat mod
+R: La cliente âgée ne comprend pas sa facture. L'agente lui explique l'abonnement à 25 euros et la location du décodeur à 5 euros, puis retire le décodeur que la cliente n'utilise pas.
+Q: Combien coûte l'abonnement ? => 25 euros
+Q: À quoi correspondent les 5 euros ? => la location de votre décodeur télé
+
+=== c014 | télécom | coupures répétées | non résolu
+A: Service technique Néolia, Yanis, bonjour. || 0 neu || Néolia=ORG ; Yanis=PER
+C: Bonjour, ma connexion coupe dix fois par jour, ça dure depuis un mois. || - fru pan || un mois=DATE
+A: Je vois déjà trois tickets ouverts à votre nom. || 0 neu
+C: Oui, et à chaque fois on me dit que c'est réglé, et ça ne l'est jamais. || - col rec
+A: Je vais programmer un nouveau diagnostic de la ligne. || 0 neu
+C: Encore un diagnostic ? Ça ne sert à rien, je veux qu'on change ma box. || - col pan || box=PRODUIT
+A: Je ne peux pas l'échanger sans un diagnostic positif, je suis désolé. || - neu
+C: Franchement, votre service est une catastrophe. || - col rec
+R: Le client subit des coupures répétées depuis un mois malgré trois tickets. L'agent propose un nouveau diagnostic mais refuse d'échanger la box sans résultat positif ; le client reste très mécontent.
+Q: Depuis combien de temps les coupures durent-elles ? => un mois
+Q: Combien de tickets sont déjà ouverts ? => trois tickets
+
+=== c015 | télécom | option étranger | résolu
+A: Néolia Télécom, Manon, bonjour. || 0 neu || Néolia Télécom=ORG ; Manon=PER
+C: Bonjour, je pars au Canada le mois prochain, mon forfait marche là-bas ? || 0 neu inf || Canada=LIEU ; le mois prochain=DATE
+A: Le Canada n'est pas inclus, mais il existe un pass voyage. || 0 neu || Canada=LIEU ; pass voyage=PRODUIT
+C: Il coûte combien ? || 0 neu inf
+A: 15 euros pour 5 gigas, valable 30 jours. || 0 neu || 15 euros=MONTANT ; 30 jours=DATE
+C: Très bien, vous pouvez me l'activer à partir du 3 ? || 0 neu mod || 3=DATE
+A: C'est noté, il sera actif du 3 au 2 du mois suivant. || 0 neu
+C: Super, merci, vous m'évitez une mauvaise surprise. || + sat sal
+R: Le client part au Canada et demande si son forfait fonctionne. L'agente lui active un pass voyage à 15 euros pour 5 gigas, valable 30 jours à partir du 3.
+Q: Dans quel pays part le client ? => au Canada
+Q: Combien coûte le pass voyage ? => 15 euros
+
+=== c016 | télécom | demande de rappel | non résolu
+A: Néolia, bonjour, Rémi à votre écoute. || 0 neu || Néolia=ORG ; Rémi=PER
+C: Bonjour, on devait me rappeler hier pour ma réclamation et personne ne l'a fait. || - fru rec || hier=DATE
+A: Je suis désolé. Je vois votre réclamation, elle est encore en cours d'analyse. || 0 neu
+C: En cours depuis trois semaines ? Vous vous moquez de moi. || - col rec || trois semaines=DATE
+A: Le service concerné a beaucoup de retard en ce moment. || - neu
+C: Ce n'est pas mon problème. Je veux une réponse. || - col rec
+A: Je relance le dossier en priorité, vous aurez une réponse par mail. || 0 neu
+C: On verra bien. Au revoir. || - fru sal
+R: Le client n'a pas été rappelé comme promis pour une réclamation en cours depuis trois semaines. L'agent invoque le retard du service et relance le dossier en priorité ; le client reste sceptique.
+Q: Depuis combien de temps la réclamation est-elle en cours ? => trois semaines
+Q: Comment le client aura-t-il une réponse ? => par mail
+
+=== c017 | télécom | nouveau téléphone | résolu
+A: Néolia Télécom, boutique en ligne, Laura, bonjour. || 0 neu || Néolia Télécom=ORG ; Laura=PER
+C: Bonjour, je voudrais changer de téléphone, j'ai droit à une remise ? || 0 neu inf
+A: Oui, avec votre ancienneté de six ans, vous avez 100 euros de remise. || + neu || six ans=DATE ; 100 euros=MONTANT
+C: Oh, c'est une bonne nouvelle ! Sur n'importe quel modèle ? || + sat inf
+A: Sur tous les modèles à partir de 300 euros. || 0 neu || 300 euros=MONTANT
+C: Parfait, je vais commander le Lumio X2 alors. || + sat mod || Lumio X2=PRODUIT
+A: C'est fait, il sera livré sous deux jours. || + neu || deux jours=DATE
+C: Merci beaucoup, très bon service. || + sat sal
+R: Le client fidèle depuis six ans veut changer de téléphone. Il obtient 100 euros de remise et commande le Lumio X2, livré sous deux jours.
+Q: Quel est le montant de la remise ? => 100 euros
+Q: Quel téléphone le client commande-t-il ? => le Lumio X2
+
+=== c018 | télécom | arnaque SMS | résolu
+A: Néolia Télécom, Fabien, bonjour. || 0 neu || Néolia Télécom=ORG ; Fabien=PER
+C: Bonjour, j'ai reçu un SMS qui me demande de payer 1 euro 50 pour un colis, c'est vous ? || 0 inq inf || 1 euro 50=MONTANT
+A: Non, c'est une tentative d'arnaque. Surtout, ne cliquez pas sur le lien. || 0 neu
+C: Oh mince, j'ai déjà cliqué mais je n'ai rien payé. || - inq inf
+A: Alors il n'y a pas de risque. Vous pouvez transférer le SMS au 33 700 pour le signaler. || 0 neu
+C: D'accord, je fais ça tout de suite. Merci de m'avoir prévenue. || + sat sal
+R: La cliente a reçu un SMS frauduleux demandant 1 euro 50 pour un colis. L'agent confirme l'arnaque, la rassure car elle n'a rien payé et lui conseille de signaler le SMS au 33 700.
+Q: Quel montant le SMS demande-t-il ? => 1 euro 50
+Q: À quel numéro faut-il transférer le SMS ? => au 33 700
+
+=== c019 | télécom | technicien absent | escaladé
+A: Néolia, bonjour, Mélanie à l'écoute. || 0 neu || Néolia=ORG ; Mélanie=PER
+C: Bonjour. J'ai posé une journée de congé pour le technicien et il n'est jamais venu. || - col rec
+A: Je suis sincèrement désolée. Je vois que l'intervention a été annulée sans vous prévenir. || 0 neu
+C: Annulée ? Et personne ne m'appelle ? J'ai perdu une journée de travail ! || - col rec
+A: Je reprogramme une intervention en priorité lundi matin. || 0 neu || lundi matin=DATE
+C: Et ma journée perdue, qui me la rembourse ? || - col rem
+A: Je transmets une demande d'indemnisation à mon responsable. || 0 neu
+C: J'attends une vraie réponse, pas encore une promesse. || - col rec
+R: Le technicien n'est pas venu alors que le client avait posé un jour de congé ; l'intervention avait été annulée sans prévenir. L'agente reprogramme lundi matin et transmet une demande d'indemnisation.
+Q: Quand la nouvelle intervention est-elle prévue ? => lundi matin
+Q: Qu'a perdu le client ? => une journée de travail
+
+=== c020 | télécom | remerciement | résolu
+A: Néolia Télécom, Samuel, bonjour. || 0 neu || Néolia Télécom=ORG ; Samuel=PER
+C: Bonjour, j'appelle juste pour remercier votre technicien, monsieur Diallo, il a été formidable. || + sat sal || Diallo=PER
+A: Oh, merci beaucoup, ça fait plaisir à entendre. || + sat
+C: Il a tout réparé en une heure et il m'a tout expliqué. || + sat inf || une heure=DATE
+A: Je transmets vos remerciements à son équipe, il sera ravi. || + sat
+C: Avec plaisir. Bonne journée à vous. || + sat sal
+R: Un client appelle pour remercier le technicien, monsieur Diallo, qui a tout réparé en une heure. L'agent transmet les remerciements à son équipe.
+Q: Quel technicien le client remercie-t-il ? => monsieur Diallo
+Q: En combien de temps le technicien a-t-il tout réparé ? => en une heure

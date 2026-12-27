@@ -1,0 +1,250 @@
+=== c061 | e-commerce | colis en retard | partiel
+A: ShopExpress, service clients, Léa, bonjour. || 0 neu || ShopExpress=ORG ; Léa=PER
+C: Bonjour, j'attends ma commande depuis dix jours, elle devait arriver en trois jours. || - fru cmd || dix jours=DATE ; trois jours=DATE
+A: Pouvez-vous me donner votre numéro de commande ? || 0 neu
+C: C'est le A 7 7 4 1 2. || 0 neu ide
+A: Votre colis est bloqué au centre de tri de Lille depuis lundi. || 0 neu || Lille=LIEU ; lundi=DATE
+C: Bloqué ? C'est un cadeau d'anniversaire pour samedi ! || - inq cmd || samedi=DATE
+A: Je relance le transporteur. S'il n'arrive pas vendredi, je vous renvoie un colis en express. || 0 neu || vendredi=DATE
+C: D'accord, j'espère que ça arrivera à temps. || 0 inq sal
+R: La cliente attend sa commande depuis dix jours ; le colis est bloqué au centre de tri de Lille. L'agente relance le transporteur et promet un envoi express si rien n'arrive vendredi, pour un cadeau prévu samedi.
+Q: Où le colis est-il bloqué ? => au centre de tri de Lille
+Q: Pour quand la cliente a-t-elle besoin du cadeau ? => samedi
+
+=== c062 | e-commerce | produit défectueux | résolu
+A: ShopExpress, Hamid à votre écoute, bonjour. || 0 neu || ShopExpress=ORG ; Hamid=PER
+C: Bonjour, l'aspirateur que j'ai reçu ne s'allume pas du tout. || - fru rec || aspirateur=PRODUIT
+A: Je suis désolé. Avez-vous bien chargé la batterie pendant quatre heures ? || 0 neu || quatre heures=DATE
+C: Oui, toute la nuit. Rien, aucun voyant. || - fru pan
+A: Il s'agit sûrement d'un défaut. Je vous envoie un aspirateur neuf avec une étiquette de retour. || + neu || aspirateur=PRODUIT
+C: Super, et je n'ai rien à payer ? || 0 neu inf
+A: Non, l'échange et le retour sont gratuits. || + neu
+C: Parfait, merci pour votre efficacité. || + sat sal
+R: Le client a reçu un aspirateur qui ne s'allume pas malgré une charge complète. L'agent lui envoie un aspirateur neuf avec une étiquette de retour gratuite.
+Q: Quel produit ne fonctionne pas ? => aspirateur
+Q: Combien de temps faut-il charger la batterie ? => quatre heures
+
+=== c063 | e-commerce | remboursement non reçu | escaladé
+A: ShopExpress, Coline, bonjour. || 0 neu || ShopExpress=ORG ; Coline=PER
+C: Bonjour, j'ai renvoyé une veste il y a un mois et je ne suis toujours pas remboursée. || - fru rem || veste=PRODUIT ; un mois=DATE
+A: Je regarde. Le retour a bien été reçu dans notre entrepôt le 3 novembre. || 0 neu || le 3 novembre=DATE
+C: Alors pourquoi je n'ai pas mes 79 euros ? || - col rem || 79 euros=MONTANT
+A: Le remboursement n'a pas été déclenché à cause d'une erreur de traitement. || 0 neu
+C: Encore une erreur ! C'est la troisième fois que j'appelle. || - col rec
+A: Je le déclenche maintenant en priorité. Vous serez remboursée sous cinq jours. || 0 neu || cinq jours=DATE
+C: Si ce n'est pas fait, je saisis une association de consommateurs. || - col rec
+R: La cliente n'a pas été remboursée de 79 euros un mois après le retour d'une veste, reçu le 3 novembre. Une erreur de traitement avait bloqué le remboursement ; l'agente le déclenche en priorité sous cinq jours.
+Q: Quel est le montant à rembourser ? => 79 euros
+Q: Quand le retour a-t-il été reçu ? => le 3 novembre
+
+=== c064 | e-commerce | mauvaise taille | résolu
+A: ShopExpress, Baptiste, bonjour. || 0 neu || ShopExpress=ORG ; Baptiste=PER
+C: Bonjour, j'ai commandé des chaussures en 42 mais elles sont trop petites. || 0 neu rec || chaussures=PRODUIT
+A: Pas de problème. Voulez-vous un échange en 43 ? || 0 neu
+C: Oui, s'il en reste. || 0 neu mod
+A: Il en reste. Je vous envoie la paire en 43 dès aujourd'hui. || + neu || aujourd'hui=DATE
+C: Et je renvoie les autres comment ? || 0 neu inf
+A: Déposez-les dans un point relais avec l'étiquette que je vous envoie par mail. || 0 neu
+C: Parfait, merci beaucoup. || + sat sal
+R: Le client a reçu des chaussures en 42 trop petites. L'agent envoie une paire en 43 le jour même et lui transmet une étiquette pour renvoyer les autres en point relais.
+Q: Quelle taille le client avait-il commandée ? => 42
+Q: Où le client doit-il déposer le retour ? => dans un point relais
+
+=== c065 | e-commerce | colis livré mais absent | partiel
+A: ShopExpress, Inès, bonjour. || 0 neu || ShopExpress=ORG ; Inès=PER
+C: Bonjour, le suivi dit que mon colis est livré, mais je n'ai rien reçu. || - inq cmd
+A: Je vérifie… Le livreur indique l'avoir déposé devant votre porte hier à 14 heures. || 0 neu || hier à 14 heures=DATE
+C: Devant ma porte ? Dans un immeuble ? Il a pu être volé ! || - col rec
+A: Avez-vous demandé à vos voisins ou au gardien ? || 0 neu
+C: Oui, personne ne l'a vu. Il y avait un ordinateur à 900 euros dedans ! || - col rec || ordinateur=PRODUIT ; 900 euros=MONTANT
+A: J'ouvre une enquête auprès du transporteur, la réponse arrive sous huit jours. || 0 neu || huit jours=DATE
+C: Huit jours… Et si on ne le retrouve pas ? || - inq inf || Huit jours=DATE
+A: Dans ce cas, vous serez remboursé intégralement. || + neu
+R: Le client n'a pas reçu un colis contenant un ordinateur à 900 euros, déclaré livré devant sa porte. L'agente ouvre une enquête auprès du transporteur, avec une réponse sous huit jours et un remboursement intégral si le colis n'est pas retrouvé.
+Q: Que contenait le colis ? => un ordinateur à 900 euros
+Q: Sous quel délai l'enquête répond-elle ? => sous huit jours
+
+=== c066 | e-commerce | annulation de commande | résolu
+A: ShopExpress, Raphaël, bonjour. || 0 neu || ShopExpress=ORG ; Raphaël=PER
+C: Bonjour, j'ai passé une commande ce matin par erreur, je voudrais l'annuler. || 0 neu cmd || ce matin=DATE
+A: Bien sûr. Elle n'est pas encore expédiée, je peux l'annuler. || 0 neu
+C: Ah tant mieux. J'ai cliqué deux fois sur le bouton. || 0 neu inf
+A: C'est fait. Les 54 euros seront recrédités sur votre carte sous trois jours. || + neu || 54 euros=MONTANT ; trois jours=DATE
+C: Merci beaucoup, c'est rapide. || + sat sal
+R: Le client a passé une commande en double par erreur. L'agent l'annule avant expédition et les 54 euros seront recrédités sous trois jours.
+Q: Quel montant sera recrédité ? => 54 euros
+Q: Pourquoi le client a-t-il commandé deux fois ? => J'ai cliqué deux fois sur le bouton
+
+=== c067 | e-commerce | article manquant | résolu
+A: ShopExpress, Margot, bonjour. || 0 neu || ShopExpress=ORG ; Margot=PER
+C: Bonjour, j'ai commandé trois livres et il n'y en avait que deux dans le colis. || - fru rec || livres=PRODUIT
+A: Quel titre manque-t-il ? || 0 neu
+C: Le Voyage d'Ulysse, le troisième de la liste. || 0 neu ide || Le Voyage d'Ulysse=PRODUIT
+A: Je vois, il était en rupture et a été envoyé séparément. Il arrive demain. || 0 neu || demain=DATE
+C: Ah, personne ne m'a prévenu. Bon, s'il arrive demain, ça va. || 0 neu cmd || demain=DATE
+A: Vous auriez dû recevoir un mail, je suis désolée. || 0 neu
+C: Pas grave, merci pour l'info. || + neu sal
+R: Le client n'a reçu que deux livres sur trois. L'agente explique que le troisième, Le Voyage d'Ulysse, était en rupture et a été envoyé séparément ; il arrive le lendemain.
+Q: Quel livre manque ? => Le Voyage d'Ulysse
+Q: Quand le livre arrivera-t-il ? => demain
+
+=== c068 | e-commerce | frais de port | non résolu
+A: ShopExpress, Julien, bonjour. || 0 neu || ShopExpress=ORG ; Julien=PER
+C: Bonjour, on m'a facturé 9 euros de frais de port alors que la livraison devait être gratuite. || - fru rec || 9 euros=MONTANT
+A: La livraison est gratuite à partir de 50 euros d'achat. Votre commande fait 48 euros. || 0 neu || 50 euros=MONTANT ; 48 euros=MONTANT
+C: Pour 2 euros ? Vous ne pouvez pas faire un effort ? || - fru rem || 2 euros=MONTANT
+A: Je suis désolé, je ne peux pas modifier les frais d'une commande déjà payée. || - neu
+C: C'est mesquin. Je ne commanderai plus chez vous. || - col res
+R: Le client conteste 9 euros de frais de port. L'agent explique que la livraison est gratuite à partir de 50 euros et que la commande fait 48 euros ; il refuse de modifier les frais et le client menace de ne plus commander.
+Q: À partir de quel montant la livraison est-elle gratuite ? => 50 euros
+Q: Quel est le montant de la commande ? => 48 euros
+
+=== c069 | e-commerce | carte cadeau | résolu
+A: ShopExpress, Aïcha, bonjour. || 0 neu || ShopExpress=ORG ; Aïcha=PER
+C: Bonjour, ma carte cadeau ne fonctionne pas sur votre site. || 0 fru pan || carte cadeau=PRODUIT
+A: Pouvez-vous me lire le code au dos ? || 0 neu
+C: C'est G H 4 4 7 2 9. || 0 neu ide
+A: Je vois. La carte n'avait pas été activée en magasin. Je l'active maintenant. || 0 neu
+C: Ah, c'est pour ça. Elle fait bien 50 euros ? || 0 neu inf || 50 euros=MONTANT
+A: Oui, 50 euros, valables un an. Vous pouvez l'utiliser tout de suite. || + neu || 50 euros=MONTANT ; un an=DATE
+C: Super, merci beaucoup ! || + sat sal
+R: La carte cadeau du client ne fonctionnait pas car elle n'avait pas été activée en magasin. L'agente l'active ; elle vaut 50 euros et est valable un an.
+Q: Quelle est la valeur de la carte cadeau ? => 50 euros
+Q: Pourquoi la carte ne fonctionnait-elle pas ? => La carte n'avait pas été activée en magasin
+
+=== c070 | e-commerce | colis abîmé | résolu
+A: ShopExpress, Thomas, bonjour. || 0 neu || ShopExpress=ORG ; Thomas=PER
+C: Bonjour, j'ai reçu mon service à vaisselle, la moitié des assiettes sont cassées. || - fru rec || service à vaisselle=PRODUIT
+A: Oh, je suis désolé. Avez-vous pris des photos du colis ? || 0 neu
+C: Oui, j'ai pris des photos dès l'ouverture. || 0 neu inf
+A: Parfait. Envoyez-les par mail et je vous renvoie un service complet. || + neu
+C: Un service complet ? Pas seulement les assiettes cassées ? || + sat inf
+A: Oui, c'est plus simple, et vous gardez le reste. || + neu
+C: C'est vraiment généreux, merci beaucoup. || + sat sal
+R: La cliente a reçu un service à vaisselle avec la moitié des assiettes cassées. Sur envoi des photos, l'agent lui renvoie un service complet et la laisse garder le reste.
+Q: Quel produit est arrivé abîmé ? => service à vaisselle
+Q: Comment la cliente doit-elle envoyer les photos ? => par mail
+
+=== c071 | e-commerce | compte piraté | escaladé
+A: ShopExpress, sécurité des comptes, Nora, bonjour. || 0 neu || ShopExpress=ORG ; Nora=PER
+C: Bonjour, quelqu'un a passé trois commandes avec mon compte, je ne les ai pas faites ! || - col rec
+A: Je bloque votre compte immédiatement et j'annule les commandes non expédiées. || 0 neu
+C: Il y en a déjà une partie ? C'est ma carte qui a payé ! || - inq inf
+A: Deux sont annulées. La troisième, de 230 euros, est déjà partie. || 0 neu || 230 euros=MONTANT
+C: 230 euros ! Il faut l'arrêter ! || - col rec || 230 euros=MONTANT
+A: Je demande au transporteur de la bloquer et je transmets le dossier à notre service fraude. || 0 neu
+C: Faites vite, s'il vous plaît, et prévenez-moi. || - inq sal
+R: Le compte du client a été piraté et trois commandes passées avec sa carte. L'agente bloque le compte, annule deux commandes et demande le blocage de la troisième, de 230 euros, déjà expédiée, en transmettant le dossier au service fraude.
+Q: Combien de commandes frauduleuses ont été passées ? => trois commandes
+Q: Quel est le montant de la commande déjà expédiée ? => 230 euros
+
+=== c072 | e-commerce | délai de livraison | résolu
+A: ShopExpress, Simon, bonjour. || 0 neu || ShopExpress=ORG ; Simon=PER
+C: Bonjour, si je commande un canapé aujourd'hui, il arrive quand ? || 0 neu inf || canapé=PRODUIT ; aujourd'hui=DATE
+A: Les canapés sont livrés sous trois à quatre semaines, avec prise de rendez-vous. || 0 neu || trois à quatre semaines=DATE
+C: Et la livraison est à l'étage ? J'habite au quatrième sans ascenseur. || 0 inq inf
+A: Oui, la livraison dans la pièce de votre choix est incluse. || + neu
+C: Ah, parfait, c'était ma crainte. || + sat inf
+A: Le livreur vous appellera la veille pour confirmer l'heure. || 0 neu
+C: Très bien, je passe commande ce soir. Merci. || + sat sal || ce soir=DATE
+R: La cliente demande le délai de livraison d'un canapé. L'agent annonce trois à quatre semaines avec prise de rendez-vous, et confirme la livraison incluse au quatrième étage sans ascenseur.
+Q: Quel est le délai de livraison d'un canapé ? => trois à quatre semaines
+Q: À quel étage habite la cliente ? => au quatrième
+
+=== c073 | e-commerce | rétractation | résolu
+A: ShopExpress, Lisa, bonjour. || 0 neu || ShopExpress=ORG ; Lisa=PER
+C: Bonjour, j'ai reçu une tablette et finalement elle ne me convient pas. || 0 neu rem || tablette=PRODUIT
+A: Vous avez reçu le colis quand ? || 0 neu
+C: Il y a cinq jours. || 0 neu ide || cinq jours=DATE
+A: Vous êtes dans le délai de rétractation de quatorze jours, vous pouvez la renvoyer. || 0 neu || quatorze jours=DATE
+C: Même si je l'ai allumée ? || 0 inq inf
+A: Oui, tant qu'elle est en bon état avec tous ses accessoires. || 0 neu
+C: D'accord, merci, je la renvoie demain. || + neu sal || demain=DATE
+R: Le client veut renvoyer une tablette reçue il y a cinq jours. L'agente confirme qu'il est dans le délai de rétractation de quatorze jours, même s'il l'a allumée, tant qu'elle est en bon état avec ses accessoires.
+Q: Quand le client a-t-il reçu la tablette ? => Il y a cinq jours
+Q: Quel est le délai de rétractation ? => quatorze jours
+
+=== c074 | e-commerce | promo non appliquée | partiel
+A: ShopExpress, Dylan, bonjour. || 0 neu || ShopExpress=ORG ; Dylan=PER
+C: Bonjour, mon code promo de 20 % n'a pas été appliqué à ma commande. || - fru rec || 20 %=MONTANT
+A: Quel était le code ? || 0 neu
+C: NOEL20. || 0 neu ide
+A: Ce code était valable jusqu'au 25 décembre, votre commande date du 26. || 0 neu || 25 décembre=DATE ; 26=DATE
+C: À un jour près ! Vous pouvez faire un geste ? || 0 fru rem || un jour=DATE
+A: Je peux vous offrir un bon de 10 euros sur votre prochaine commande. || 0 neu || 10 euros=MONTANT
+C: Bon, d'accord, c'est mieux que rien. || 0 neu sal
+R: Le code promo de 20 % du client n'a pas été appliqué car il expirait le 25 décembre et la commande date du 26. L'agent lui offre un bon de 10 euros sur la prochaine commande.
+Q: Quel était le code promo ? => NOEL20
+Q: Quel geste l'agent propose-t-il ? => un bon de 10 euros
+
+=== c075 | e-commerce | livreur impoli | escaladé
+A: ShopExpress, Morgane, bonjour. || 0 neu || ShopExpress=ORG ; Morgane=PER
+C: Bonjour, je veux me plaindre du livreur, il a été très agressif avec ma mère. || - col rec
+A: Je suis vraiment désolée. Pouvez-vous me dire ce qui s'est passé ? || 0 neu
+C: Il a jeté le colis par terre et il l'a insultée parce qu'elle mettait du temps à ouvrir. || - col rec
+A: C'est inacceptable. Je fais un signalement immédiat au transporteur. || 0 neu
+C: Ma mère a 80 ans, elle était choquée. || - col inf || 80 ans=DATE
+A: Je comprends. Nous lui offrons un bon d'achat de 30 euros, et le livreur ne livrera plus votre secteur. || + neu || 30 euros=MONTANT
+C: Merci de prendre ça au sérieux. || 0 neu sal
+R: Un client se plaint d'un livreur agressif qui a jeté le colis et insulté sa mère de 80 ans. L'agente fait un signalement au transporteur, offre un bon de 30 euros et s'assure que le livreur ne livrera plus ce secteur.
+Q: Quel âge a la mère du client ? => 80 ans
+Q: Quel bon d'achat est offert ? => 30 euros
+
+=== c076 | e-commerce | disponibilité produit | résolu
+A: ShopExpress, Adrien, bonjour. || 0 neu || ShopExpress=ORG ; Adrien=PER
+C: Bonjour, la console Nova 5 est indiquée en rupture, elle revient quand ? || 0 neu inf || console Nova 5=PRODUIT
+A: Un réapprovisionnement est prévu le 12 décembre. || 0 neu || le 12 décembre=DATE
+C: Je peux la réserver ? C'est pour Noël. || 0 inq cmd || Noël=DATE
+A: Oui, je peux vous inscrire en précommande, vous serez parmi les premiers livrés. || + neu
+C: Super ! Et je paie maintenant ? || + sat inf
+A: Non, vous ne serez débité qu'à l'expédition. || 0 neu
+C: Parfait, merci beaucoup. || + sat sal
+R: Le client demande quand la console Nova 5 sera de nouveau disponible. L'agent annonce un réapprovisionnement le 12 décembre et l'inscrit en précommande, avec un débit seulement à l'expédition.
+Q: Quand le réapprovisionnement est-il prévu ? => le 12 décembre
+Q: Quand le client sera-t-il débité ? => qu'à l'expédition
+
+=== c077 | e-commerce | double débit | résolu
+A: ShopExpress, Clémence, bonjour. || 0 neu || ShopExpress=ORG ; Clémence=PER
+C: Bonjour, ma carte a été débitée deux fois pour la même commande de 120 euros. || - fru rec || 120 euros=MONTANT
+A: Je vérifie… Le premier paiement a échoué de notre côté, mais votre banque l'a quand même bloqué. || 0 neu
+C: Donc j'ai payé 240 euros ? || - inq inf || 240 euros=MONTANT
+A: Non, le premier débit est une simple réservation, il disparaîtra sous 72 heures. || 0 neu || 72 heures=DATE
+C: Ah, d'accord. Et s'il ne disparaît pas ? || 0 inq inf
+A: Rappelez-nous et nous ferons un remboursement manuel. || 0 neu
+C: Très bien, merci pour l'explication. || + neu sal
+R: La cliente voit deux débits de 120 euros pour une même commande. L'agente explique que le premier est une simple réservation bancaire qui disparaîtra sous 72 heures, sinon un remboursement manuel sera fait.
+Q: Quel est le montant de la commande ? => 120 euros
+Q: Sous quel délai la réservation disparaîtra-t-elle ? => sous 72 heures
+
+=== c078 | e-commerce | garantie | non résolu
+A: ShopExpress, service après-vente, Hugo, bonjour. || 0 neu || ShopExpress=ORG ; Hugo=PER
+C: Bonjour, ma machine à café est tombée en panne, je l'ai achetée il y a deux ans et trois mois. || - fru pan || machine à café=PRODUIT ; deux ans et trois mois=DATE
+A: Je suis désolé, la garantie est de deux ans, elle est donc expirée. || - neu || deux ans=DATE
+C: Pour trois mois ? Une machine à 300 euros qui dure deux ans, c'est scandaleux. || - col rec || 300 euros=MONTANT
+A: Je peux vous proposer une réparation payante, avec un devis gratuit. || 0 neu
+C: Payer encore ? Non merci, je vais en acheter une ailleurs. || - col res
+R: La machine à café de la cliente, achetée il y a deux ans et trois mois pour 300 euros, est en panne après la fin de la garantie de deux ans. L'agent propose une réparation payante avec devis gratuit, que la cliente refuse.
+Q: Quelle est la durée de la garantie ? => deux ans
+Q: Combien coûtait la machine ? => 300 euros
+
+=== c079 | e-commerce | adresse de livraison | résolu
+A: ShopExpress, Sarah, bonjour. || 0 neu || ShopExpress=ORG ; Sarah=PER
+C: Bonjour, je me suis trompé d'adresse de livraison sur ma commande d'hier. || 0 inq cmd || hier=DATE
+A: La commande est préparée mais pas encore expédiée, je peux encore la modifier. || 0 neu
+C: Ouf. La bonne adresse est 18 rue Pasteur, à Marseille. || + neu mod || 18 rue Pasteur=LIEU ; Marseille=LIEU
+A: C'est corrigé. Le colis partira ce soir vers la bonne adresse. || + neu || ce soir=DATE
+C: Merci, vous me sauvez. || + sat sal
+R: Le client s'est trompé d'adresse de livraison. La commande n'étant pas encore expédiée, l'agente corrige l'adresse au 18 rue Pasteur à Marseille ; le colis partira le soir même.
+Q: Quelle est la bonne adresse ? => 18 rue Pasteur
+Q: Quand le colis partira-t-il ? => ce soir
+
+=== c080 | e-commerce | avis positif | résolu
+A: ShopExpress, Paul, bonjour. || 0 neu || ShopExpress=ORG ; Paul=PER
+C: Bonjour, je voulais juste vous dire que ma commande est arrivée en vingt-quatre heures, impeccable. || + sat sal || vingt-quatre heures=DATE
+A: Merci beaucoup pour votre retour, ça fait plaisir. || + sat
+C: Et l'emballage était parfait, rien d'abîmé, pourtant c'était fragile. || + sat inf
+A: Je transmets à l'équipe de l'entrepôt, ils seront contents. || + sat
+C: Avec plaisir, continuez comme ça ! || + sat sal
+R: Une cliente appelle pour féliciter le service : sa commande fragile est arrivée en vingt-quatre heures, parfaitement emballée. L'agent transmet le compliment à l'équipe de l'entrepôt.
+Q: En combien de temps la commande est-elle arrivée ? => en vingt-quatre heures
+Q: À qui l'agent transmet-il le compliment ? => à l'équipe de l'entrepôt

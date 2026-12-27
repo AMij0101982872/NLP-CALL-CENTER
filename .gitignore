@@ -3,7 +3,14 @@ __pycache__/
 *.egg-info/
 .venv/
 .env
-data/
+# Données hors Git, sauf les appels annotés (texte léger, versionné et relu en PR)
+data/*
+!data/call_center/
+data/call_center/*
+!data/call_center/*.jsonl
+!data/call_center/README.md
+!data/call_center/brouillons/
+!data/call_center/annotations/
 checkpoints/
 runs/
 *.pt
