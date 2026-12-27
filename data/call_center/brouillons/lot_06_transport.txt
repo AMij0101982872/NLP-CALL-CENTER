@@ -1,0 +1,252 @@
+=== c101 | transport | train annulé | partiel
+A: Rail Express, service voyageurs, Mathilde, bonjour. || 0 neu || Rail Express=ORG ; Mathilde=PER
+C: Bonjour, mon train pour Bordeaux de 7 heures a été annulé, j'ai un rendez-vous important. || - inq rec || Bordeaux=LIEU ; 7 heures=DATE
+A: Je suis désolée. Je peux vous placer sur le train de 9 heures 15. || 0 neu || 9 heures 15=DATE
+C: 9 heures 15 ? J'arriverai trop tard pour mon entretien d'embauche ! || - inq inf || 9 heures 15=DATE
+A: Il y a aussi un car de substitution à 7 heures 30, mais il arrive à 11 heures. || 0 neu || 7 heures 30=DATE ; 11 heures=DATE
+C: Ce n'est pas mieux. Bon, je prends le train de 9 heures 15, je vais prévenir. || - fru mod || 9 heures 15=DATE
+A: C'est fait, et votre billet initial vous sera remboursé à 50 %. || 0 neu || 50 %=MONTANT
+C: Merci quand même. || 0 neu sal
+R: Le train de 7 heures pour Bordeaux du client est annulé alors qu'il a un entretien d'embauche. Il est replacé sur le train de 9 heures 15 et son billet initial est remboursé à 50 %.
+Q: À quelle heure part le train de remplacement ? => 9 heures 15
+Q: Quel est le motif du voyage ? => mon entretien d'embauche
+
+=== c102 | transport | bagage perdu | escaladé
+A: Air Azur, bagages, Kevin, bonjour. || 0 neu || Air Azur=ORG ; Kevin=PER
+C: Bonjour, ma valise n'est pas arrivée à Montréal, ça fait trois jours. || - col rec || Montréal=LIEU ; trois jours=DATE
+A: Avez-vous votre numéro de dossier bagage ? || 0 neu
+C: Oui, MTL 4 4 8 2 1. || 0 neu ide
+A: Votre valise a été localisée à Paris, elle partira sur le vol de demain. || 0 neu || Paris=LIEU ; demain=DATE
+C: Demain ? Je n'ai plus de vêtements, plus rien, je suis en voyage d'affaires ! || - col rec || Demain=DATE
+A: Vous pouvez acheter le nécessaire, nous remboursons jusqu'à 150 euros sur justificatifs. || 0 neu || 150 euros=MONTANT
+C: 150 euros pour trois jours, c'est ridicule. Je veux parler à un responsable. || - col rec || 150 euros=MONTANT ; trois jours=DATE
+R: La valise du client n'est pas arrivée à Montréal depuis trois jours ; elle est localisée à Paris et partira le lendemain. L'agent propose un remboursement des achats de première nécessité jusqu'à 150 euros, que le client juge insuffisant ; il demande un responsable.
+Q: Où la valise a-t-elle été localisée ? => à Paris
+Q: Jusqu'à combien les achats sont-ils remboursés ? => 150 euros
+
+=== c103 | transport | réservation | résolu
+A: Rail Express, Benjamin, bonjour. || 0 neu || Rail Express=ORG ; Benjamin=PER
+C: Bonjour, je voudrais réserver deux billets Paris-Marseille pour le 22 juillet. || 0 neu cmd || Paris-Marseille=LIEU ; le 22 juillet=DATE
+A: Bien sûr. Le matin ou l'après-midi ? || 0 neu
+C: Le matin, le plus tôt possible. || 0 neu inf
+A: Il y a un train à 6 heures 37, à 59 euros par personne. || 0 neu || 6 heures 37=DATE ; 59 euros=MONTANT
+C: Parfait. Et avec la carte famille ? || 0 neu inf || carte famille=PRODUIT
+A: Avec la carte, ça fait 44 euros par personne. || + neu || 44 euros=MONTANT
+C: Super, je prends les deux. Merci ! || + sat cmd
+R: La cliente réserve deux billets Paris-Marseille pour le 22 juillet. L'agent lui propose le train de 6 heures 37 à 59 euros, ramené à 44 euros par personne avec la carte famille.
+Q: À quelle heure part le train ? => 6 heures 37
+Q: Quel est le prix avec la carte famille ? => 44 euros par personne
+
+=== c104 | transport | retard indemnisation | résolu
+A: Rail Express, service après-vente, Laure, bonjour. || 0 neu || Rail Express=ORG ; Laure=PER
+C: Bonjour, mon train a eu deux heures de retard samedi, j'ai droit à quelque chose ? || 0 neu rem || deux heures=DATE ; samedi=DATE
+A: Oui, pour un retard de plus de deux heures, vous êtes remboursé de 50 % du billet. || + neu || 50 %=MONTANT
+C: Mon billet coûtait 86 euros. || 0 neu ide || 86 euros=MONTANT
+A: Vous recevrez donc 43 euros. Faites la demande sur le site avec votre numéro de dossier. || 0 neu || 43 euros=MONTANT
+C: D'accord, c'est simple. Merci beaucoup. || + sat sal
+R: Le client a eu deux heures de retard samedi. Pour un retard de plus de deux heures, il est remboursé de 50 % de son billet de 86 euros, soit 43 euros, via une demande en ligne.
+Q: Combien coûtait le billet ? => 86 euros
+Q: Combien le client sera-t-il remboursé ? => 43 euros
+
+=== c105 | transport | abonnement transport | résolu
+A: Métropole Mobilités, Rachid, bonjour. || 0 neu || Métropole Mobilités=ORG ; Rachid=PER
+C: Bonjour, j'ai perdu ma carte d'abonnement de bus. || - inq rec || carte d'abonnement=PRODUIT
+A: Pas de souci, je la désactive et je vous en commande une nouvelle. || 0 neu
+C: Et mon abonnement mensuel, je le perds ? || - inq inf
+A: Non, il sera transféré sur la nouvelle carte. La refabrication coûte 8 euros. || 0 neu || 8 euros=MONTANT
+C: D'accord. Je fais comment en attendant ? || 0 neu inf
+A: Je vous envoie une attestation provisoire par mail, valable dix jours. || + neu || dix jours=DATE
+C: Parfait, merci beaucoup. || + sat sal
+R: La cliente a perdu sa carte d'abonnement de bus. L'agent la désactive, commande une nouvelle carte à 8 euros avec transfert de l'abonnement et envoie une attestation provisoire valable dix jours.
+Q: Combien coûte la nouvelle carte ? => 8 euros
+Q: Combien de temps l'attestation est-elle valable ? => dix jours
+
+=== c106 | transport | amende contestée | non résolu
+A: Métropole Mobilités, service amendes, Corinne, bonjour. || 0 neu || Métropole Mobilités=ORG ; Corinne=PER
+C: Bonjour, j'ai reçu une amende de 50 euros dans le tram alors que j'avais un abonnement. || - col rec || 50 euros=MONTANT
+A: Aviez-vous votre carte sur vous au moment du contrôle ? || 0 neu
+C: Non, je l'avais oubliée, mais je suis abonné, vous pouvez le vérifier ! || - fru ide
+A: Dans ce cas, l'amende est réduite à 15 euros de frais de dossier sur présentation de l'abonnement. || 0 neu || 15 euros=MONTANT
+C: Payer 15 euros alors que j'ai payé mon abonnement ? C'est n'importe quoi. || - col rec || 15 euros=MONTANT
+A: C'est le règlement, je ne peux pas l'annuler complètement. || - neu
+C: C'est du racket, franchement. || - col rec
+R: Le client conteste une amende de 50 euros reçue dans le tram alors qu'il est abonné mais avait oublié sa carte. L'agente réduit l'amende à 15 euros de frais de dossier, ce que le client refuse d'accepter.
+Q: Quel est le montant initial de l'amende ? => 50 euros
+Q: À combien l'amende est-elle réduite ? => 15 euros
+
+=== c107 | transport | assistance PMR | résolu
+A: Rail Express, accessibilité, Margaux, bonjour. || 0 neu || Rail Express=ORG ; Margaux=PER
+C: Bonjour, je suis en fauteuil roulant et je prends le train à Lyon vendredi. || 0 neu inf || Lyon=LIEU ; vendredi=DATE
+A: Je réserve l'assistance en gare. À quelle heure part votre train ? || 0 neu
+C: À 14 heures 10, vers Grenoble. || 0 neu ide || 14 heures 10=DATE ; Grenoble=LIEU
+A: Un agent vous attendra au point d'accueil 30 minutes avant le départ. || 0 neu || 30 minutes=DATE
+C: Et à l'arrivée ? || 0 neu inf
+A: Un agent sera aussi présent à Grenoble pour vous aider à descendre. || + neu || Grenoble=LIEU
+C: Merci, c'est très bien organisé. || + sat sal
+R: La cliente en fauteuil roulant prend le train de 14 heures 10 de Lyon vers Grenoble vendredi. L'agente réserve une assistance au départ, 30 minutes avant, et à l'arrivée à Grenoble.
+Q: Vers quelle ville va la cliente ? => Grenoble
+Q: Combien de temps avant le départ faut-il être au point d'accueil ? => 30 minutes
+
+=== c108 | transport | surréservation | partiel
+A: Air Azur, Thomas, bonjour. || 0 neu || Air Azur=ORG ; Thomas=PER
+C: Bonjour, on m'a refusé l'embarquement parce que le vol était complet, alors que j'avais un billet ! || - col rec
+A: Je suis désolé, c'est une surréservation. Vous avez droit à une indemnisation de 400 euros. || 0 neu || 400 euros=MONTANT
+C: Et je pars quand, maintenant ? || - fru inf
+A: Je vous place sur le vol de 19 heures, avec un repas offert en attendant. || 0 neu || 19 heures=DATE
+C: Je perds une journée de vacances à cause de vous. || - fru rec || une journée=DATE
+A: Je comprends. Je peux vous surclasser en classe affaires sur ce vol. || + neu
+C: Bon… ça compense un peu. D'accord. || 0 neu sal
+R: Le client a été refusé à l'embarquement à cause d'une surréservation. Il reçoit une indemnisation de 400 euros, est placé sur le vol de 19 heures avec un repas offert et surclassé en classe affaires.
+Q: Quel est le montant de l'indemnisation ? => 400 euros
+Q: À quelle heure part le nouveau vol ? => 19 heures
+
+=== c109 | transport | objets trouvés | résolu
+A: Métropole Mobilités, objets trouvés, Sébastien, bonjour. || 0 neu || Métropole Mobilités=ORG ; Sébastien=PER
+C: Bonjour, j'ai oublié mon sac à dos dans le métro ligne 2, ce matin. || - inq rec || sac à dos=PRODUIT ; ligne 2=LIEU ; ce matin=DATE
+A: Il ressemble à quoi ? || 0 neu
+C: Il est bleu, avec un ordinateur portable à l'intérieur. || - inq ide || ordinateur portable=PRODUIT
+A: Bonne nouvelle, un sac bleu avec un ordinateur a été déposé à la station République. || + neu || République=LIEU
+C: Oh, merci, quel soulagement ! Je peux venir quand ? || + sat inf
+A: Le bureau est ouvert jusqu'à 18 heures, venez avec une pièce d'identité. || 0 neu || 18 heures=DATE
+C: J'arrive tout de suite, merci beaucoup ! || + sat sal
+R: Le client a oublié son sac à dos bleu contenant un ordinateur dans le métro ligne 2. Le sac a été déposé à la station République ; il peut le récupérer jusqu'à 18 heures avec une pièce d'identité.
+Q: Où le sac a-t-il été déposé ? => à la station République
+Q: Jusqu'à quelle heure le bureau est-il ouvert ? => jusqu'à 18 heures
+
+=== c110 | transport | carte de réduction | résolu
+A: Rail Express, Inès, bonjour. || 0 neu || Rail Express=ORG ; Inès=PER
+C: Bonjour, j'ai 67 ans, est-ce qu'il existe une carte de réduction pour les seniors ? || 0 neu inf || 67 ans=DATE
+A: Oui, la carte Senior, à 49 euros par an, donne 30 % de réduction. || 0 neu || carte Senior=PRODUIT ; 49 euros=MONTANT ; 30 %=MONTANT
+C: Je voyage deux fois par mois pour voir mes petits-enfants à Nantes. || 0 neu inf || Nantes=LIEU
+A: Alors elle sera rentabilisée dès le deuxième trajet. || + neu
+C: Très bien, je la prends. || + sat mod
+A: Elle est active dès maintenant, je vous l'envoie par mail. || + neu
+C: Merci, vous êtes très aimable. || + sat sal
+R: Le client de 67 ans demande une réduction senior. L'agente lui propose la carte Senior à 49 euros par an avec 30 % de réduction, rentabilisée vite vu ses trajets fréquents vers Nantes ; il la prend.
+Q: Combien coûte la carte Senior ? => 49 euros par an
+Q: Quelle réduction donne la carte ? => 30 % de réduction
+
+=== c111 | transport | grève | non résolu
+A: Rail Express, Damien, bonjour. || 0 neu || Rail Express=ORG ; Damien=PER
+C: Bonjour, avec la grève, est-ce que mon train de jeudi va circuler ? || 0 inq inf || jeudi=DATE
+A: Les prévisions de circulation seront publiées la veille à 17 heures. || 0 neu || 17 heures=DATE
+C: La veille ? Mais je dois m'organiser, j'ai des enfants à faire garder ! || - fru inf
+A: Je comprends. Vous pouvez échanger ou annuler votre billet gratuitement. || 0 neu
+C: Ça ne règle pas mon problème, j'ai besoin d'y aller. || - fru rec
+A: Je suis désolé, je n'ai pas d'autre information pour l'instant. || - neu
+C: Bon. Je rappellerai mercredi soir. || - fru sal || mercredi soir=DATE
+R: Le client demande si son train de jeudi circulera malgré la grève. L'agent indique que les prévisions seront publiées la veille à 17 heures et propose un échange ou une annulation gratuits, sans autre solution.
+Q: Quand les prévisions de circulation seront-elles publiées ? => la veille à 17 heures
+Q: Quand le client rappellera-t-il ? => mercredi soir
+
+=== c112 | transport | location de voiture | escaladé
+A: AutoLoc, Amandine, bonjour. || 0 neu || AutoLoc=ORG ; Amandine=PER
+C: Bonjour, vous m'avez prélevé 600 euros de caution pour une rayure que je n'ai pas faite. || - col rec || 600 euros=MONTANT
+A: L'agent de retour a constaté une rayure sur la portière arrière. || 0 neu
+C: Elle y était déjà ! Mais personne n'a fait l'état des lieux au départ. || - col rec
+A: Avez-vous des photos du véhicule au départ ? || 0 neu
+C: Oui, j'en ai pris dans le parking, on voit la rayure. || 0 fru ide
+A: Envoyez-les, je transmets le dossier au service litiges pour un remboursement. || 0 neu
+C: J'espère que ce sera rapide, 600 euros c'est énorme. || - fru rem || 600 euros=MONTANT
+R: Le client conteste un prélèvement de 600 euros sur sa caution pour une rayure déjà présente au départ. Il a des photos du véhicule au départ ; l'agente transmet le dossier au service litiges.
+Q: Quel montant a été prélevé ? => 600 euros
+Q: Où se trouve la rayure ? => sur la portière arrière
+
+=== c113 | transport | vol retardé | résolu
+A: Air Azur, Laurent, bonjour. || 0 neu || Air Azur=ORG ; Laurent=PER
+C: Bonjour, mon vol pour Rome est indiqué avec quatre heures de retard, j'ai une correspondance. || - inq inf || Rome=LIEU ; quatre heures=DATE
+A: Je vérifie… Votre correspondance a été automatiquement reportée au vol suivant. || 0 neu
+C: Ah, d'accord. Et j'arrive à quelle heure du coup ? || 0 inq inf
+A: À 23 heures 40 au lieu de 19 heures 20. Un hôtel n'est pas nécessaire. || 0 neu || 23 heures 40=DATE ; 19 heures 20=DATE
+C: Bon, c'est tard mais au moins j'arrive le même jour. || 0 neu inf
+A: Et vous aurez droit à une indemnisation de 250 euros pour ce retard. || + neu || 250 euros=MONTANT
+C: Très bien, merci pour les informations. || + sat sal
+R: Le vol pour Rome du client a quatre heures de retard. Sa correspondance est reportée automatiquement, il arrivera à 23 heures 40 au lieu de 19 heures 20 et aura droit à une indemnisation de 250 euros.
+Q: À quelle heure le client arrivera-t-il ? => À 23 heures 40
+Q: Quelle indemnisation est prévue ? => 250 euros
+
+=== c114 | transport | trottinette | résolu
+A: Glisse Urbaine, assistance, Noah, bonjour. || 0 neu || Glisse Urbaine=ORG ; Noah=PER
+C: Bonjour, la trottinette que j'ai louée s'est arrêtée au milieu du trajet, et le compteur tourne toujours ! || - fru pan || trottinette=PRODUIT
+A: Je suis désolé. Je termine la location à distance tout de suite. || 0 neu
+C: Merci. Et on me facture quand même ? || 0 fru rem
+A: Non, je vous rembourse la course entière, 4 euros 20. || + neu || 4 euros 20=MONTANT
+C: Ah, c'est correct, merci. || + sat sal
+A: Je signale aussi la trottinette en panne pour qu'elle soit réparée. || 0 neu
+R: La trottinette louée par le client s'est arrêtée en plein trajet alors que le compteur tournait. L'agent termine la location à distance, rembourse la course de 4 euros 20 et signale la trottinette en panne.
+Q: Combien coûtait la course ? => 4 euros 20
+Q: Que fait l'agent de la trottinette en panne ? => Je signale aussi la trottinette en panne
+
+=== c115 | transport | changement de nom | non résolu
+A: Air Azur, Sophie, bonjour. || 0 neu || Air Azur=ORG ; Sophie=PER
+C: Bonjour, je ne peux plus partir, je voudrais mettre mon billet au nom de ma sœur. || 0 neu mod
+A: Je suis désolée, les billets sont nominatifs et ne peuvent pas être cédés. || - neu
+C: Même en payant des frais ? || 0 fru inf
+A: Non, ce n'est pas possible sur ce tarif. Vous pouvez seulement récupérer les taxes. || - neu
+C: Les taxes, ça fait combien ? || 0 fru inf
+A: 37 euros sur votre billet de 210 euros. || 0 neu || 37 euros=MONTANT ; 210 euros=MONTANT
+C: Donc je perds presque tout. C'est vraiment pas commercial. || - fru rec
+R: La cliente ne peut plus voyager et veut céder son billet à sa sœur. L'agente explique que les billets sont nominatifs et non cessibles sur ce tarif ; seules les taxes de 37 euros sur 210 euros sont remboursables.
+Q: Combien coûtait le billet ? => 210 euros
+Q: Combien la cliente peut-elle récupérer ? => 37 euros
+
+=== c116 | transport | horaires | résolu
+A: Métropole Mobilités, Clara, bonjour. || 0 neu || Métropole Mobilités=ORG ; Clara=PER
+C: Bonjour, à quelle heure passe le dernier bus de la ligne 12 le dimanche ? || 0 neu inf || ligne 12=LIEU ; le dimanche=DATE
+A: Le dernier bus part de la gare à 21 heures 45. || 0 neu || la gare=LIEU ; 21 heures 45=DATE
+C: Il n'y a rien plus tard ? || 0 neu inf
+A: Il y a le bus de nuit N3, toutes les heures jusqu'à 2 heures du matin. || 0 neu || N3=PRODUIT ; 2 heures du matin=DATE
+C: Parfait, c'est exactement ce qu'il me fallait. Merci. || + sat sal
+R: Le client demande l'horaire du dernier bus de la ligne 12 le dimanche. L'agente indique un départ de la gare à 21 heures 45 et le bus de nuit N3 toutes les heures jusqu'à 2 heures du matin.
+Q: À quelle heure part le dernier bus ? => 21 heures 45
+Q: Quel bus de nuit circule ? => le bus de nuit N3
+
+=== c117 | transport | animal en cabine | résolu
+A: Air Azur, Hugo, bonjour. || 0 neu || Air Azur=ORG ; Hugo=PER
+C: Bonjour, je voudrais voyager avec mon chat en cabine, c'est possible ? || 0 neu inf
+A: Oui, s'il pèse moins de 8 kilos avec sa caisse de transport. || 0 neu
+C: Il pèse 5 kilos, ça va. Ça coûte combien ? || 0 neu inf
+A: 55 euros par trajet. Je l'ajoute à votre réservation ? || 0 neu || 55 euros=MONTANT
+C: Oui, pour l'aller et le retour, s'il vous plaît. || 0 neu mod
+A: C'est fait. Pensez à son carnet de vaccination. || + neu
+C: Merci beaucoup, je n'y aurais pas pensé. || + sat sal
+R: La cliente veut voyager avec son chat de 5 kilos en cabine. L'agent confirme que c'est possible sous 8 kilos, ajoute l'animal à l'aller et au retour pour 55 euros par trajet et rappelle le carnet de vaccination.
+Q: Quel est le poids maximum autorisé ? => 8 kilos
+Q: Combien coûte un trajet pour le chat ? => 55 euros par trajet
+
+=== c118 | transport | contrôleur désagréable | partiel
+A: Rail Express, relation client, Patrick, bonjour. || 0 neu || Rail Express=ORG ; Patrick=PER
+C: Bonjour, je veux me plaindre d'un contrôleur qui m'a parlé de façon humiliante devant tout le monde. || - col rec
+A: Je suis désolé. Pouvez-vous me donner la date et le numéro du train ? || 0 neu
+C: Mardi dernier, le train 6 1 1 4 de 18 heures. || 0 fru ide || Mardi dernier=DATE ; 18 heures=DATE
+A: Je transmets votre plainte au responsable de l'équipe de bord. || 0 neu
+C: Je veux des excuses, au minimum. || - col rec
+A: Vous recevrez une réponse écrite sous quinze jours. || 0 neu || quinze jours=DATE
+C: D'accord, j'attends cette réponse. || - fru sal
+R: La cliente se plaint d'un contrôleur humiliant dans le train de 18 heures mardi dernier. L'agent transmet la plainte au responsable de l'équipe de bord, avec une réponse écrite sous quinze jours.
+Q: Quand l'incident a-t-il eu lieu ? => Mardi dernier
+Q: Sous quel délai la cliente aura-t-elle une réponse ? => sous quinze jours
+
+=== c119 | transport | parking aéroport | résolu
+A: Air Azur, services, Marion, bonjour. || 0 neu || Air Azur=ORG ; Marion=PER
+C: Bonjour, je voudrais réserver une place de parking à l'aéroport pour une semaine. || 0 neu cmd || une semaine=DATE
+A: Le parking P3 est à 69 euros la semaine, avec une navette gratuite. || 0 neu || P3=LIEU ; 69 euros=MONTANT
+C: Et le P1, juste devant le terminal ? || 0 neu inf || P1=LIEU
+A: Le P1 est à 120 euros la semaine. || 0 neu || 120 euros=MONTANT
+C: Ah non, je prends le P3, la navette me va très bien. || + neu cmd || P3=LIEU
+A: C'est réservé du 3 au 10 août. || 0 neu || du 3 au 10 août=DATE
+C: Parfait, merci. || + sat sal
+R: Le client réserve une place de parking à l'aéroport pour une semaine. Il choisit le parking P3 à 69 euros avec navette gratuite plutôt que le P1 à 120 euros, du 3 au 10 août.
+Q: Combien coûte le parking P3 ? => 69 euros la semaine
+Q: Quelles sont les dates de réservation ? => du 3 au 10 août
+
+=== c120 | transport | remerciement | résolu
+A: Rail Express, Élise, bonjour. || 0 neu || Rail Express=ORG ; Élise=PER
+C: Bonjour, je voulais remercier l'agent de la gare de Dijon qui m'a aidée quand j'ai fait un malaise. || + sat sal || Dijon=LIEU
+A: Oh, je suis contente que vous alliez mieux. Vous vous souvenez de son nom ? || + sat
+C: Il s'appelait Yannick, il est resté avec moi jusqu'à l'arrivée des secours. || + sat inf || Yannick=PER
+A: Je transmets vos remerciements à la gare de Dijon, il sera touché. || + sat || Dijon=LIEU
+C: Merci beaucoup, ça me tenait à cœur. || + sat sal
+R: Une voyageuse remercie Yannick, agent de la gare de Dijon, qui l'a aidée lors d'un malaise jusqu'à l'arrivée des secours. L'agente transmet les remerciements à la gare.
+Q: Comment s'appelait l'agent de la gare ? => Yannick
+Q: Dans quelle gare l'incident a-t-il eu lieu ? => la gare de Dijon

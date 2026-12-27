@@ -1,0 +1,237 @@
+=== c121 | santé | remboursement lunettes | partiel
+A: Mutuelle Alizé, Fanny, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Fanny=PER
+C: Bonjour, mes lunettes à 450 euros ne m'ont été remboursées que 150, je ne comprends pas. || - fru rem || lunettes=PRODUIT ; 450 euros=MONTANT ; 150=MONTANT
+A: Votre formule couvre l'optique jusqu'à 150 euros tous les deux ans. || 0 neu || 150 euros=MONTANT ; deux ans=DATE
+C: Personne ne m'a expliqué ça quand j'ai souscrit. || - fru rec
+A: Je comprends. Je peux vous proposer la formule supérieure, qui couvre jusqu'à 350 euros. || 0 neu || 350 euros=MONTANT
+C: Et elle serait rétroactive pour mes lunettes ? || 0 inq inf
+A: Non, malheureusement, seulement pour les prochains achats. || - neu
+C: Bon, je vais y réfléchir. || - fru sal
+R: La cliente n'a été remboursée que 150 euros pour des lunettes à 450 euros, sa formule plafonnant l'optique à 150 euros tous les deux ans. L'agente propose une formule couvrant jusqu'à 350 euros, sans effet rétroactif.
+Q: Combien coûtaient les lunettes ? => 450 euros
+Q: Jusqu'à combien la formule supérieure couvre-t-elle l'optique ? => 350 euros
+
+=== c122 | santé | carte tiers payant | résolu
+A: Mutuelle Alizé, Romain, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Romain=PER
+C: Bonjour, la pharmacie refuse ma carte de mutuelle, elle dit qu'elle est expirée. || 0 fru pan || carte de mutuelle=PRODUIT
+A: En effet, la carte de l'an dernier a expiré le 31 décembre. La nouvelle est dans votre espace en ligne. || 0 neu || le 31 décembre=DATE
+C: Ah, je ne l'ai pas reçue par courrier. || 0 neu inf
+A: Elle n'est plus envoyée par courrier, vous pouvez la montrer sur votre téléphone. || 0 neu
+C: D'accord, je retourne à la pharmacie avec mon téléphone. Merci. || + neu sal
+R: La pharmacie refuse la carte de mutuelle du client car elle a expiré le 31 décembre. L'agent explique que la nouvelle carte, non envoyée par courrier, est disponible dans l'espace en ligne et peut être montrée sur le téléphone.
+Q: Quand la carte a-t-elle expiré ? => le 31 décembre
+Q: Où se trouve la nouvelle carte ? => dans votre espace en ligne
+
+=== c123 | santé | ajout bébé | résolu
+A: Mutuelle Alizé, Laetitia, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Laetitia=PER
+C: Bonjour, je viens d'avoir un bébé et je voudrais l'ajouter à ma mutuelle. || + sat mod
+A: Toutes mes félicitations ! Quelle est sa date de naissance ? || + sat
+C: Il est né le 14 février, il s'appelle Léo. || + sat ide || le 14 février=DATE ; Léo=PER
+A: Il est couvert à partir de sa naissance, et c'est gratuit pour la première année. || + neu || la première année=DATE
+C: Oh, super, je ne savais pas que c'était gratuit ! || + sat inf
+A: Envoyez-nous juste l'acte de naissance par mail. || 0 neu
+C: Je fais ça aujourd'hui. Merci beaucoup ! || + sat sal || aujourd'hui=DATE
+R: La cliente ajoute son bébé Léo, né le 14 février, à sa mutuelle. Il est couvert dès sa naissance, gratuitement la première année, sur envoi de l'acte de naissance.
+Q: Comment s'appelle le bébé ? => Léo
+Q: Quel document faut-il envoyer ? => l'acte de naissance
+
+=== c124 | santé | devis dentaire | partiel
+A: Mutuelle Alizé, Julien, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Julien=PER
+C: Bonjour, mon dentiste me propose une couronne à 800 euros, combien vous remboursez ? || 0 inq inf || couronne=PRODUIT ; 800 euros=MONTANT
+A: Envoyez-nous le devis, mais avec votre formule, comptez environ 350 euros de remboursement. || 0 neu || 350 euros=MONTANT
+C: Donc il me reste 450 euros à payer ? || - inq inf || 450 euros=MONTANT
+A: Oui, à peu près. Il existe aussi une couronne du panier 100 % santé, sans reste à charge. || 0 neu || 100 %=MONTANT
+C: Ah bon ? C'est moins bien ? || 0 inq inf
+A: Elle est en métal pour les dents du fond, c'est à voir avec votre dentiste. || 0 neu
+C: Merci, je vais lui en parler. || + neu sal
+R: Le client demande le remboursement d'une couronne dentaire à 800 euros. L'agent estime environ 350 euros de remboursement, soit environ 450 euros de reste à charge, et mentionne une couronne du panier 100 % santé sans reste à charge.
+Q: Combien coûte la couronne ? => 800 euros
+Q: Combien la mutuelle rembourse-t-elle ? => environ 350 euros
+
+=== c125 | santé | remboursement en retard | escaladé
+A: Mutuelle Alizé, Christine, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Christine=PER
+C: Bonjour, j'attends le remboursement de mon hospitalisation depuis trois mois, c'est 1 200 euros ! || - col rem || trois mois=DATE ; 1 200 euros=MONTANT
+A: Je regarde votre dossier… Il manque la facture détaillée de la clinique. || 0 neu
+C: Je l'ai envoyée deux fois ! Vous la perdez ou quoi ? || - col rec
+A: Je ne la trouve pas dans le dossier, je suis désolée. || - neu
+C: Je ne vais pas l'envoyer une troisième fois pour qu'elle se perde encore. || - col rec
+A: Je vous propose de la déposer en ligne, je la traite moi-même dès réception. || 0 neu
+C: Et je veux parler à votre responsable, ce n'est pas normal. || - col rec
+R: La cliente attend depuis trois mois le remboursement de 1 200 euros pour une hospitalisation ; la facture détaillée, envoyée deux fois, reste introuvable. L'agente propose un dépôt en ligne traité par elle-même ; la cliente demande à parler à un responsable.
+Q: Quel montant la cliente attend-elle ? => 1 200 euros
+Q: Quel document manque ? => la facture détaillée de la clinique
+
+=== c126 | santé | médecin de garde | résolu
+A: Mutuelle Alizé, assistance santé, Aurélie, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Aurélie=PER
+C: Bonjour, mon fils a 39 de fièvre et c'est dimanche, je ne sais pas où aller. || - inq inf || dimanche=DATE
+A: Notre service de téléconsultation est disponible maintenant, gratuitement. || + neu
+C: Ah oui ? Comment ça marche ? || 0 inq inf
+A: Je vous envoie un lien par SMS, un médecin vous appelle en vidéo dans quinze minutes. || 0 neu || quinze minutes=DATE
+C: D'accord, merci, ça m'aide vraiment. || + sat sal
+R: Le fils de la cliente a 39 de fièvre un dimanche. L'agente lui propose la téléconsultation gratuite : un lien par SMS et un appel vidéo d'un médecin dans quinze minutes.
+Q: Quelle fièvre a l'enfant ? => 39 de fièvre
+Q: Dans combien de temps le médecin appelle-t-il ? => dans quinze minutes
+
+=== c127 | santé | résiliation mutuelle | non résolu
+A: Mutuelle Alizé, Sylvie, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Sylvie=PER
+C: Bonjour, mon nouvel employeur a une mutuelle obligatoire, je veux résilier la vôtre. || 0 neu res
+A: Il faut nous envoyer l'attestation de la mutuelle de votre employeur. || 0 neu
+C: Je ne l'ai pas encore, je commence lundi. || 0 neu inf || lundi=DATE
+A: Alors je ne peux pas résilier aujourd'hui, il me faut ce document. || - neu || aujourd'hui=DATE
+C: Et je vais payer deux mutuelles en attendant ? || - fru rec
+A: Dès réception de l'attestation, la résiliation sera rétroactive à votre date d'embauche. || 0 neu
+C: Bon, d'accord, je vous l'envoie dès que je l'ai. || 0 neu sal
+R: Le client veut résilier sa mutuelle car son nouvel employeur en impose une. L'agente ne peut pas résilier sans l'attestation de l'employeur, mais la résiliation sera rétroactive à la date d'embauche.
+Q: Quand le client commence-t-il son nouveau travail ? => lundi
+Q: Quel document faut-il envoyer ? => l'attestation de la mutuelle de votre employeur
+
+=== c128 | santé | consultation psychologue | résolu
+A: Mutuelle Alizé, Hélène, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Hélène=PER
+C: Bonjour, est-ce que les séances de psychologue sont remboursées ? || 0 neu inf
+A: Oui, votre formule rembourse quatre séances par an, à 30 euros chacune. || 0 neu || quatre séances=MONTANT ; 30 euros=MONTANT
+C: Il faut une ordonnance ? || 0 neu inf
+A: Non, une simple facture du psychologue suffit. || 0 neu
+C: Très bien, c'est plus simple que je pensais. Merci. || + sat sal
+R: La cliente demande si les séances de psychologue sont remboursées. L'agente indique quatre séances par an à 30 euros chacune, sur simple facture, sans ordonnance.
+Q: Combien de séances sont remboursées par an ? => quatre séances
+Q: Que faut-il fournir ? => une simple facture du psychologue
+
+=== c129 | santé | prise en charge hôpital | partiel
+A: Mutuelle Alizé, Mickaël, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Mickaël=PER
+C: Bonjour, je me fais opérer du genou le 5 mars, je voudrais une prise en charge pour la chambre seule. || 0 neu inf || genou=PRODUIT ; le 5 mars=DATE
+A: Votre formule couvre la chambre seule à 50 euros par nuit. || 0 neu || 50 euros=MONTANT
+C: La clinique la facture 90 euros. || 0 inq inf || 90 euros=MONTANT
+A: Il vous restera donc 40 euros par nuit à payer. || 0 neu || 40 euros=MONTANT
+C: Pour trois nuits, ça fait 120 euros. C'est cher. || - fru inf || trois nuits=DATE ; 120 euros=MONTANT
+A: Je vous envoie quand même la prise en charge pour la clinique. || 0 neu
+C: D'accord, merci. || 0 neu sal
+R: Le client se fait opérer du genou le 5 mars et demande une prise en charge pour une chambre seule. Sa formule couvre 50 euros par nuit pour une chambre facturée 90 euros, soit 40 euros par nuit à sa charge.
+Q: Quand a lieu l'opération ? => le 5 mars
+Q: Combien reste-t-il à payer par nuit ? => 40 euros
+
+=== c130 | santé | arnaque mutuelle | résolu
+A: Mutuelle Alizé, Rémi, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Rémi=PER
+C: Bonjour, quelqu'un m'a appelé de votre part pour mettre à jour ma carte vitale, il voulait mon numéro de carte bancaire. || - inq inf || carte vitale=PRODUIT
+A: Ce n'était pas nous. Nous ne demandons jamais vos coordonnées bancaires par téléphone. || 0 neu
+C: Heureusement, je ne lui ai rien donné. || 0 inq inf
+A: Vous avez très bien fait. Vous pouvez signaler ce numéro sur le site de signalement officiel. || + neu
+C: Je le fais tout de suite. Merci de m'avoir confirmé. || + sat sal
+R: Le client a reçu un faux appel au nom de la mutuelle demandant son numéro de carte bancaire. L'agent confirme l'arnaque et lui conseille de signaler le numéro ; le client n'a rien donné.
+Q: Que demandait le faux conseiller ? => mon numéro de carte bancaire
+Q: Le client a-t-il donné ses informations ? => je ne lui ai rien donné
+
+=== c131 | santé | audition | résolu
+A: Mutuelle Alizé, Nadège, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Nadège=PER
+C: Bonjour, ma mère a besoin d'appareils auditifs, c'est remboursé ? || 0 neu inf || appareils auditifs=PRODUIT
+A: Oui, avec le 100 % santé, certains appareils sont entièrement remboursés. || + neu || 100 %=MONTANT
+C: Entièrement ? Sans rien payer ? || + sat inf
+A: Exactement, pour les modèles de la classe 1. Son audioprothésiste pourra les lui proposer. || 0 neu
+C: C'est formidable, elle hésitait à cause du prix. Merci ! || + sat sal
+R: La cliente demande si les appareils auditifs de sa mère sont remboursés. L'agente explique que les modèles de classe 1 du 100 % santé sont entièrement remboursés et proposés par l'audioprothésiste.
+Q: Quels modèles sont entièrement remboursés ? => les modèles de la classe 1
+Q: Qui pourra proposer les appareils ? => Son audioprothésiste
+
+=== c132 | santé | cotisation | non résolu
+A: Mutuelle Alizé, Gérard, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Gérard=PER
+C: Bonjour, ma cotisation passe de 85 à 110 euros, parce que j'ai eu 70 ans. || - col rec || 85=MONTANT ; 110 euros=MONTANT ; 70 ans=DATE
+A: Oui, les tarifs évoluent avec l'âge, car les dépenses de santé augmentent. || 0 neu
+C: Donc on punit les vieux. 25 euros de plus par mois, avec ma petite retraite ! || - col rec || 25 euros=MONTANT
+A: Je peux vous proposer une formule plus légère, à 92 euros. || 0 neu || 92 euros=MONTANT
+C: Avec moins de garanties, alors que j'en ai plus besoin qu'avant ? || - col rec
+A: Je comprends, c'est un choix difficile. || 0 neu
+C: Je vais voir ce que proposent les autres. Au revoir. || - col res
+R: La cotisation de la cliente passe de 85 à 110 euros à ses 70 ans. L'agent explique l'évolution des tarifs avec l'âge et propose une formule plus légère à 92 euros, que la cliente juge inadaptée ; elle va comparer.
+Q: Quelle est la nouvelle cotisation ? => 110 euros
+Q: Quel est le prix de la formule plus légère ? => 92 euros
+
+=== c133 | santé | ostéopathe | résolu
+A: Mutuelle Alizé, Bertrand, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Bertrand=PER
+C: Bonjour, j'ai envoyé ma facture d'ostéopathe il y a une semaine, c'est remboursé quand ? || 0 neu rem || une semaine=DATE
+A: Le remboursement de 40 euros est parti hier, vous l'aurez sous deux jours. || + neu || 40 euros=MONTANT ; hier=DATE ; deux jours=DATE
+C: Parfait. Et il me reste combien de séances cette année ? || 0 neu inf || cette année=DATE
+A: Il vous reste deux séances sur les trois prévues. || 0 neu
+C: Très bien, merci pour la rapidité. || + sat sal
+R: Le client demande quand sa facture d'ostéopathe sera remboursée. L'agent indique que le remboursement de 40 euros est parti la veille et qu'il reste deux séances sur trois cette année.
+Q: Combien sera remboursé ? => 40 euros
+Q: Combien de séances reste-t-il ? => deux séances sur les trois prévues
+
+=== c134 | santé | dépassement d'honoraires | partiel
+A: Mutuelle Alizé, Anaïs, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Anaïs=PER
+C: Bonjour, mon spécialiste m'a fait payer 120 euros et je n'ai été remboursée que de 45. || - fru rem || 120 euros=MONTANT ; 45=MONTANT
+A: Votre spécialiste pratique des dépassements d'honoraires, couverts à 100 % du tarif de base seulement. || 0 neu || 100 %=MONTANT
+C: Je ne comprends rien à ces pourcentages. || - fru inf
+A: Pour faire simple : au-delà de 50 euros environ, ce n'est plus remboursé avec votre formule. || 0 neu || 50 euros=MONTANT
+C: Donc je dois changer de médecin ? || 0 inq inf
+A: Vous pouvez choisir un spécialiste sans dépassement, ou une formule plus couvrante. || 0 neu
+C: D'accord, je comprends mieux maintenant. Merci. || 0 neu sal
+R: La cliente a payé 120 euros chez un spécialiste et n'a été remboursée que de 45 euros à cause des dépassements d'honoraires. L'agente explique simplement la limite de sa formule et propose un spécialiste sans dépassement ou une formule plus couvrante.
+Q: Combien la cliente a-t-elle payé ? => 120 euros
+Q: Quelle solution l'agente propose-t-elle ? => choisir un spécialiste sans dépassement
+
+=== c135 | santé | pharmacie à l'étranger | résolu
+A: Mutuelle Alizé, assistance, Kamel, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Kamel=PER
+C: Bonjour, je suis au Portugal et j'ai dû acheter des médicaments, 65 euros. || 0 neu rem || Portugal=LIEU ; 65 euros=MONTANT
+A: Gardez bien la facture et l'ordonnance, vous serez remboursé à votre retour. || 0 neu
+C: Même si c'est à l'étranger ? || 0 inq inf
+A: Oui, dans l'Union européenne, avec votre carte européenne d'assurance maladie. || + neu || carte européenne d'assurance maladie=PRODUIT
+C: Super, je l'ai avec moi. Merci beaucoup. || + sat sal
+R: Le client au Portugal a acheté des médicaments pour 65 euros. L'agent lui dit de garder la facture et l'ordonnance pour être remboursé au retour, grâce à sa carte européenne d'assurance maladie.
+Q: Dans quel pays est le client ? => au Portugal
+Q: Combien ont coûté les médicaments ? => 65 euros
+
+=== c136 | santé | erreur de virement | escaladé
+A: Mutuelle Alizé, Stéphane, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Stéphane=PER
+C: Bonjour, vous m'avez envoyé un courrier disant que je vous dois 300 euros, c'est quoi cette histoire ? || - col rec || 300 euros=MONTANT
+A: Nous vous avons remboursé deux fois la même consultation par erreur. || 0 neu
+C: Et c'est à moi de rembourser votre erreur, d'un coup ? || - col rec
+A: Vous pouvez rembourser en plusieurs fois, ou nous déduisons des prochains remboursements. || 0 neu
+C: Je n'ai même pas vu ce double remboursement sur mon compte. || - fru inf
+A: Je vous envoie le détail des deux virements pour que vous puissiez vérifier. || 0 neu
+C: Envoyez-le, et je veux une réponse écrite d'un responsable. || - col rec
+R: Le client reçoit une demande de remboursement de 300 euros pour une consultation remboursée deux fois par erreur. L'agent propose un remboursement échelonné ou une déduction sur les prochains remboursements et envoie le détail des virements ; le client exige une réponse écrite d'un responsable.
+Q: Combien le client doit-il ? => 300 euros
+Q: Pourquoi le client doit-il rembourser ? => remboursé deux fois la même consultation par erreur
+
+=== c137 | santé | changement de RIB | résolu
+A: Mutuelle Alizé, Lucie, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Lucie=PER
+C: Bonjour, j'ai changé de compte bancaire, je dois vous donner mon nouveau RIB. || 0 neu mod || RIB=PRODUIT
+A: Bien sûr. Vous pouvez le déposer dans votre espace en ligne, rubrique « mes coordonnées ». || 0 neu
+C: Et ça prend effet quand ? || 0 neu inf
+A: Sous 48 heures, pour les remboursements et les cotisations. || 0 neu || 48 heures=DATE
+C: Parfait, je fais ça ce soir. Merci. || + neu sal || ce soir=DATE
+R: La cliente a changé de compte bancaire. L'agente lui indique de déposer son nouveau RIB dans l'espace en ligne, rubrique « mes coordonnées », avec une prise d'effet sous 48 heures.
+Q: Où faut-il déposer le RIB ? => dans votre espace en ligne
+Q: Sous quel délai le changement prend-il effet ? => Sous 48 heures
+
+=== c138 | santé | cure thermale | partiel
+A: Mutuelle Alizé, Marie-Claire, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Marie-Claire=PER
+C: Bonjour, mon médecin m'a prescrit une cure thermale à Vichy, vous remboursez l'hébergement ? || 0 neu inf || Vichy=LIEU
+A: Votre formule participe aux soins de la cure, mais pas à l'hébergement. || - neu
+C: Ah… l'hébergement c'est le plus cher pourtant. || - fru inf
+A: Je sais. Vous pouvez demander une aide à l'Assurance maladie, sous conditions de ressources. || 0 neu || Assurance maladie=ORG
+C: D'accord, je vais me renseigner. Merci. || 0 neu sal
+R: La cliente demande si l'hébergement de sa cure thermale à Vichy est remboursé. L'agente indique que seuls les soins sont couverts et l'oriente vers une aide de l'Assurance maladie sous conditions de ressources.
+Q: Où a lieu la cure thermale ? => à Vichy
+Q: Qu'est-ce qui n'est pas remboursé ? => pas à l'hébergement
+
+=== c139 | santé | médecin traitant | résolu
+A: Mutuelle Alizé, Paul, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Paul=PER
+C: Bonjour, je suis moins bien remboursée depuis quelques mois, je ne sais pas pourquoi. || 0 inq rem
+A: Je vois que vous n'avez plus de médecin traitant déclaré depuis le départ en retraite du docteur Moreau. || 0 neu || Moreau=PER
+C: Ah oui, c'est vrai, il est parti en mars. || 0 neu inf || en mars=DATE
+A: Dès que vous déclarez un nouveau médecin traitant, vous serez de nouveau remboursée normalement. || + neu
+C: D'accord, je vais m'en occuper. Merci de m'avoir expliqué. || + sat sal
+R: La cliente est moins bien remboursée car elle n'a plus de médecin traitant déclaré depuis le départ en retraite du docteur Moreau en mars. L'agent lui conseille d'en déclarer un nouveau.
+Q: Quel médecin est parti en retraite ? => docteur Moreau
+Q: Quand le médecin est-il parti ? => en mars
+
+=== c140 | santé | satisfaction | résolu
+A: Mutuelle Alizé, Inès, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Inès=PER
+C: Bonjour, je voulais vous remercier, ma prise en charge pour l'hôpital a été faite en une heure. || + sat sal || une heure=DATE
+A: Merci beaucoup, ça nous fait vraiment plaisir. Tout s'est bien passé ? || + sat
+C: Oui, l'opération s'est bien passée, et je n'ai rien eu à avancer. || + sat inf
+A: Je suis ravie pour vous. Bon rétablissement ! || + sat
+C: Merci, au revoir. || + sat sal
+R: Une cliente remercie la mutuelle d'avoir fait sa prise en charge hospitalière en une heure. Son opération s'est bien passée et elle n'a rien eu à avancer.
+Q: En combien de temps la prise en charge a-t-elle été faite ? => en une heure
+Q: La cliente a-t-elle dû avancer de l'argent ? => je n'ai rien eu à avancer

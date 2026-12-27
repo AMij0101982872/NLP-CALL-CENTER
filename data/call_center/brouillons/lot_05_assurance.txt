@@ -1,0 +1,260 @@
+=== c081 | assurance | dégât des eaux | résolu
+A: Assurances Méridien, sinistres habitation, Caroline, bonjour. || 0 neu || Assurances Méridien=ORG ; Caroline=PER
+C: Bonjour, il y a une fuite chez mon voisin du dessus et mon plafond est trempé. || - inq rec
+A: Je suis désolée. Avez-vous pu couper l'eau ou prévenir le voisin ? || 0 neu
+C: Oui, le plombier est venu ce matin, la fuite est réparée. || 0 neu inf || ce matin=DATE
+A: Très bien. Je déclare le sinistre. Remplissez un constat amiable dégât des eaux avec votre voisin. || 0 neu
+C: Et pour la peinture du plafond, ça sera pris en charge ? || 0 inq inf
+A: Oui, un expert passera sous dix jours pour évaluer les dégâts. || + neu || dix jours=DATE
+C: D'accord, merci, ça me rassure. || + sat sal
+R: La cliente a son plafond trempé à cause d'une fuite chez le voisin du dessus, réparée le matin même. L'agente déclare le sinistre, demande un constat amiable et annonce le passage d'un expert sous dix jours.
+Q: Quel document faut-il remplir avec le voisin ? => un constat amiable dégât des eaux
+Q: Quand l'expert passera-t-il ? => sous dix jours
+
+=== c082 | assurance | accident de voiture | partiel
+A: Assurances Méridien, assistance auto, Samir, bonjour. || 0 neu || Assurances Méridien=ORG ; Samir=PER
+C: Bonjour, j'ai eu un accrochage sur un parking, l'autre conducteur dit que c'est ma faute. || - inq rec
+A: Personne n'est blessé ? || 0 neu
+C: Non, non, juste ma portière et son pare-chocs. || 0 inq inf || portière=PRODUIT ; pare-chocs=PRODUIT
+A: Avez-vous rempli un constat sur place ? || 0 neu
+C: Oui, mais on n'est pas d'accord sur ce qui s'est passé. || - fru inf
+A: Notez votre version dans la case observations. La responsabilité sera fixée par nos experts. || 0 neu
+C: Et ma franchise, elle est de combien ? || 0 inq inf
+A: 300 euros si vous êtes jugé responsable, rien dans le cas contraire. || 0 neu || 300 euros=MONTANT
+C: J'espère qu'ils me donneront raison. Merci. || 0 inq sal
+R: Le client a eu un accrochage sur un parking et conteste sa responsabilité. L'agent lui conseille de noter sa version dans les observations du constat ; la franchise est de 300 euros s'il est jugé responsable.
+Q: Quel est le montant de la franchise ? => 300 euros
+Q: Où le client doit-il noter sa version ? => dans la case observations
+
+=== c083 | assurance | résiliation | résolu
+A: Assurances Méridien, Valérie, bonjour. || 0 neu || Assurances Méridien=ORG ; Valérie=PER
+C: Bonjour, j'ai vendu ma voiture et je voudrais résilier son assurance. || 0 neu res || voiture=PRODUIT
+A: Bien sûr. Il me faut la date de la vente et le certificat de cession. || 0 neu
+C: La vente a eu lieu le 8 juin, je vous envoie le certificat par mail. || 0 neu res || le 8 juin=DATE
+A: Parfait. Le contrat sera résilié à cette date et vous serez remboursé du trop-payé. || + neu
+C: Combien, à peu près ? || 0 neu inf
+A: Environ 140 euros, versés sous quinze jours. || 0 neu || 140 euros=MONTANT ; quinze jours=DATE
+C: Très bien, merci. || + neu sal
+R: Le client a vendu sa voiture le 8 juin et résilie son assurance. Sur envoi du certificat de cession, le contrat sera résilié à cette date avec un remboursement d'environ 140 euros sous quinze jours.
+Q: Quand la voiture a-t-elle été vendue ? => le 8 juin
+Q: Combien sera remboursé le client ? => Environ 140 euros
+
+=== c084 | assurance | cambriolage | escaladé
+A: Assurances Méridien, sinistres, Julien, bonjour. || 0 neu || Assurances Méridien=ORG ; Julien=PER
+C: Bonjour, on a été cambriolés pendant nos vacances, ils ont tout pris. || - inq rec
+A: Je suis vraiment désolé. Avez-vous porté plainte ? || 0 neu
+C: Oui, hier au commissariat. || 0 neu inf || hier=DATE
+A: Il me faut la copie de la plainte et une liste des objets volés avec les factures. || 0 neu
+C: Les factures ? Je n'ai pas gardé les factures de tout, enfin ! || - fru rec
+A: Des photos ou des relevés bancaires peuvent aussi servir de preuve. || 0 neu
+C: Et mes bijoux de famille, ils n'ont pas de facture, ils valent une fortune pour moi. || - inq inf || bijoux de famille=PRODUIT
+A: Votre contrat couvre les bijoux jusqu'à 2 000 euros. Un expert vous contactera. || 0 neu || 2 000 euros=MONTANT
+R: Le client a été cambriolé pendant ses vacances et a porté plainte la veille. L'agent demande la plainte et la liste des objets volés, accepte photos et relevés comme preuves, et indique que les bijoux sont couverts jusqu'à 2 000 euros.
+Q: Jusqu'à quel montant les bijoux sont-ils couverts ? => 2 000 euros
+Q: Quand le client a-t-il porté plainte ? => hier au commissariat
+
+=== c085 | assurance | devis | résolu
+A: Assurances Méridien, Amélie, bonjour. || 0 neu || Assurances Méridien=ORG ; Amélie=PER
+C: Bonjour, je voudrais un devis pour assurer mon premier appartement. || 0 neu inf || appartement=PRODUIT
+A: Avec plaisir. Quelle est sa surface ? || 0 neu
+C: 35 mètres carrés, au troisième étage, à Lille. || 0 neu ide || Lille=LIEU
+A: Pour un locataire, l'assurance habitation est à 11 euros par mois. || 0 neu || 11 euros=MONTANT
+C: Ah c'est moins cher que je pensais. Ça couvre quoi ? || + sat inf
+A: L'incendie, les dégâts des eaux, le vol et votre responsabilité civile. || 0 neu
+C: Parfait, je vais souscrire. Merci beaucoup. || + sat mod
+R: La cliente demande un devis pour son premier appartement de 35 mètres carrés à Lille. L'agente propose une assurance habitation à 11 euros par mois couvrant incendie, dégâts des eaux, vol et responsabilité civile ; la cliente souscrit.
+Q: Quel est le prix de l'assurance ? => 11 euros par mois
+Q: Dans quelle ville se trouve l'appartement ? => Lille
+
+=== c086 | assurance | remboursement lent | non résolu
+A: Assurances Méridien, Marc, bonjour. || 0 neu || Assurances Méridien=ORG ; Marc=PER
+C: Bonjour, l'expert est passé il y a deux mois et je n'ai toujours rien reçu. || - fru rem || deux mois=DATE
+A: Je vois que le rapport d'expertise n'est pas encore validé. || 0 neu
+C: Deux mois pour valider un rapport ? Je paie mes cotisations tous les mois, moi ! || - col rec || Deux mois=DATE
+A: Je comprends votre frustration. Les délais sont longs en ce moment à cause des orages. || - neu
+C: Ce n'est pas une excuse. Ma toiture est toujours bâchée. || - col rec || toiture=PRODUIT
+A: Je relance le service, mais je ne peux pas vous donner de date précise. || - neu
+C: Donc je dois attendre sans savoir. C'est inacceptable. || - col rec
+R: Le client attend depuis deux mois l'indemnisation après le passage de l'expert, sa toiture étant toujours bâchée. L'agent invoque les délais liés aux orages et relance le service sans pouvoir donner de date.
+Q: Depuis quand l'expert est-il passé ? => il y a deux mois
+Q: Dans quel état est la toiture ? => toujours bâchée
+
+=== c087 | assurance | bris de glace | résolu
+A: Assurances Méridien, Coralie, bonjour. || 0 neu || Assurances Méridien=ORG ; Coralie=PER
+C: Bonjour, un caillou a fissuré mon pare-brise sur l'autoroute. || 0 fru rec || pare-brise=PRODUIT
+A: Votre contrat inclut le bris de glace sans franchise. || + neu
+C: Ah, génial. Je dois faire quoi ? || + sat inf
+A: Allez chez un réparateur agréé, il nous facturera directement. || 0 neu
+C: Il y en a un près de Tours ? || 0 neu inf || Tours=LIEU
+A: Oui, le centre Vitralis, avenue de Grammont. Il peut vous prendre demain. || 0 neu || Vitralis=ORG ; avenue de Grammont=LIEU ; demain=DATE
+C: Parfait, merci beaucoup. || + sat sal
+R: Le pare-brise du client a été fissuré par un caillou. Son contrat couvre le bris de glace sans franchise ; l'agente l'oriente vers le réparateur agréé Vitralis près de Tours, disponible le lendemain.
+Q: Quel réparateur est conseillé ? => le centre Vitralis
+Q: Le bris de glace a-t-il une franchise ? => sans franchise
+
+=== c088 | assurance | augmentation de prime | partiel
+A: Assurances Méridien, Philippe, bonjour. || 0 neu || Assurances Méridien=ORG ; Philippe=PER
+C: Bonjour, ma cotisation auto augmente de 15 %, alors que je n'ai eu aucun accident. || - fru rec || 15 %=MONTANT
+A: L'augmentation est générale, liée au coût des réparations. || 0 neu
+C: Je suis chez vous depuis douze ans, sans aucun sinistre. || - fru rec || douze ans=DATE
+A: Je peux appliquer une remise fidélité de 8 %, ce qui limite la hausse. || 0 neu || 8 %=MONTANT
+C: Ça fait quand même une hausse. Je vais comparer avec d'autres assureurs. || - fru res
+A: Je comprends. Si vous voulez, je vous envoie le détail par mail. || 0 neu
+C: Oui, envoyez-le, je verrai. || 0 neu sal
+R: Le client conteste une hausse de 15 % de sa cotisation auto malgré douze ans sans sinistre. L'agent applique une remise fidélité de 8 % ; le client va tout de même comparer avec d'autres assureurs.
+Q: De combien la cotisation augmente-t-elle ? => 15 %
+Q: Quelle remise l'agent propose-t-il ? => une remise fidélité de 8 %
+
+=== c089 | assurance | assistance voyage | résolu
+A: Assurances Méridien, assistance voyage, Leïla, bonjour. || 0 neu || Assurances Méridien=ORG ; Leïla=PER
+C: Bonjour, je suis en Espagne et ma fille s'est cassé le bras, je suis perdu. || - inq pan || Espagne=LIEU
+A: Ne vous inquiétez pas, on s'occupe de tout. Où êtes-vous exactement ? || 0 neu
+C: À l'hôpital de Malaga. || 0 inq ide || Malaga=LIEU
+A: Les frais médicaux sont couverts. Je contacte l'hôpital directement pour la prise en charge. || + neu
+C: Et le retour ? On devait rentrer en voiture. || 0 inq inf
+A: Si elle ne peut pas voyager en voiture, nous organisons le retour en avion. || + neu
+C: Merci infiniment, je me sens moins seul. || + sat sal
+R: Le client est à l'hôpital de Malaga en Espagne avec sa fille qui s'est cassé le bras. L'agente prend en charge les frais médicaux auprès de l'hôpital et propose d'organiser un retour en avion si nécessaire.
+Q: Dans quel hôpital se trouve le client ? => l'hôpital de Malaga
+Q: Qu'est-il arrivé à la fille du client ? => s'est cassé le bras
+
+=== c090 | assurance | erreur de nom | résolu
+A: Assurances Méridien, Thierry, bonjour. || 0 neu || Assurances Méridien=ORG ; Thierry=PER
+C: Bonjour, mon nom est mal écrit sur mon attestation d'assurance. || 0 neu mod
+A: Quelle est la bonne orthographe ? || 0 neu
+C: Nguyen, N G U Y E N, et pas Nguyem. || 0 neu ide || Nguyen=PER ; Nguyem=PER
+A: C'est corrigé. Je vous envoie une nouvelle attestation par mail. || + neu
+C: Merci, j'en ai besoin pour mon propriétaire demain. || 0 neu inf || demain=DATE
+A: Vous l'avez dans cinq minutes. || + neu || cinq minutes=DATE
+C: Parfait, merci beaucoup. || + sat sal
+R: Le nom de la cliente, Nguyen, était mal écrit sur son attestation d'assurance. L'agent corrige l'orthographe et lui envoie une nouvelle attestation par mail en cinq minutes.
+Q: Quelle est la bonne orthographe du nom ? => Nguyen
+Q: Comment la nouvelle attestation est-elle envoyée ? => par mail
+
+=== c091 | assurance | refus de prise en charge | escaladé
+A: Assurances Méridien, Sylvain, bonjour. || 0 neu || Assurances Méridien=ORG ; Sylvain=PER
+C: Bonjour, vous refusez de rembourser ma moto volée, je veux savoir pourquoi. || - col rec || moto=PRODUIT
+A: Le contrat exige un antivol homologué, et le rapport indique qu'il n'y en avait pas. || 0 neu
+C: Si, il y en avait un ! Les voleurs l'ont coupé ! || - col rec
+A: Avez-vous conservé les morceaux de l'antivol ou sa facture ? || 0 neu
+C: J'ai la facture, oui, de 2023. || 0 fru ide || 2023=DATE
+A: Envoyez-la, je demande un réexamen du dossier par un responsable. || 0 neu
+C: J'espère bien, c'est une moto à 8 000 euros. || - fru rem || 8 000 euros=MONTANT
+R: Le client conteste le refus d'indemnisation de sa moto volée, motivé par l'absence d'antivol homologué. Il affirme que l'antivol a été coupé et possède sa facture ; l'agent demande un réexamen par un responsable.
+Q: Pourquoi l'indemnisation est-elle refusée ? => Le contrat exige un antivol homologué
+Q: Quelle est la valeur de la moto ? => 8 000 euros
+
+=== c092 | assurance | ajout conducteur | résolu
+A: Assurances Méridien, Pauline, bonjour. || 0 neu || Assurances Méridien=ORG ; Pauline=PER
+C: Bonjour, mon fils vient d'avoir son permis et je voudrais l'ajouter sur ma voiture. || 0 neu mod
+A: Félicitations à lui ! Il sera ajouté comme conducteur secondaire. || + neu
+C: Ça va me coûter combien de plus ? || 0 inq inf
+A: Environ 22 euros par mois, la première année. || 0 neu || 22 euros=MONTANT ; la première année=DATE
+C: C'est raisonnable. Il est couvert dès quand ? || 0 neu inf
+A: Dès maintenant, je vous envoie l'avenant. || + neu
+C: Super, merci. || + sat sal
+R: La cliente ajoute son fils qui vient d'avoir son permis comme conducteur secondaire. Cela coûte environ 22 euros de plus par mois la première année, avec une couverture immédiate.
+Q: Combien coûte l'ajout du conducteur ? => Environ 22 euros par mois
+Q: À partir de quand le fils est-il couvert ? => Dès maintenant
+
+=== c093 | assurance | tempête | partiel
+A: Assurances Méridien, Jérôme, bonjour. || 0 neu || Assurances Méridien=ORG ; Jérôme=PER
+C: Bonjour, la tempête de cette nuit a fait tomber un arbre sur ma clôture. || - inq rec || cette nuit=DATE ; clôture=PRODUIT
+A: Je suis désolé. Votre garantie tempête couvre bien les clôtures. || + neu
+C: Et l'arbre, qui va l'enlever ? C'est un gros chêne. || 0 inq inf
+A: L'évacuation de l'arbre est couverte seulement s'il endommage un bâtiment. || - neu
+C: Donc je dois payer l'élagueur moi-même ? || - fru inf
+A: Oui, malheureusement, pour cette partie. Je déclare le sinistre pour la clôture. || - neu
+C: Bon, c'est déjà ça pour la clôture. || 0 fru sal
+R: Un arbre tombé lors de la tempête a abîmé la clôture du client. La garantie tempête couvre la clôture, mais pas l'évacuation de l'arbre puisqu'il n'a pas endommagé de bâtiment.
+Q: Qu'est-ce que l'arbre a endommagé ? => ma clôture
+Q: Quel arbre est tombé ? => un gros chêne
+
+=== c094 | assurance | attestation scolaire | résolu
+A: Assurances Méridien, Sophie, bonjour. || 0 neu || Assurances Méridien=ORG ; Sophie=PER
+C: Bonjour, l'école me demande une attestation d'assurance scolaire pour mes deux enfants. || 0 neu inf
+A: Votre assurance habitation inclut la responsabilité civile pour toute la famille. || 0 neu
+C: Ça suffit pour l'école ? || 0 neu inf
+A: Pour les activités obligatoires, oui. Je vous envoie l'attestation pour vos deux enfants. || 0 neu
+C: Et pour les sorties scolaires ? || 0 neu inf
+A: Pour les activités facultatives, il faut l'option scolaire à 9 euros par an. || 0 neu || 9 euros=MONTANT
+C: D'accord, ajoutez-la, merci. || + neu mod
+R: La cliente demande une attestation d'assurance scolaire pour ses deux enfants. L'agente explique que la responsabilité civile couvre les activités obligatoires et ajoute l'option scolaire à 9 euros par an pour les activités facultatives.
+Q: Combien coûte l'option scolaire ? => 9 euros par an
+Q: Pour combien d'enfants est l'attestation ? => vos deux enfants
+
+=== c095 | assurance | appel manqué | non résolu
+A: Assurances Méridien, Arnaud, bonjour. || 0 neu || Assurances Méridien=ORG ; Arnaud=PER
+C: Bonjour, votre expert devait m'appeler hier et je n'ai eu aucune nouvelle. || - fru rec || hier=DATE
+A: Je vois une note : il a essayé de vous joindre à 10 heures. || 0 neu || 10 heures=DATE
+C: Je n'ai eu aucun appel ! Vous avez le bon numéro ? || - fru ide
+A: Nous avons le 06 12 34 56 78. || 0 neu
+C: Ce n'est plus mon numéro depuis un an. Personne ne me l'a demandé. || - fru inf || un an=DATE
+A: Je mets à jour votre numéro. L'expert vous rappellera, mais je n'ai pas encore de créneau. || 0 neu
+C: Encore attendre… D'accord. || - fru sal
+R: Le client n'a pas été rappelé par l'expert, qui avait un ancien numéro. L'agent met à jour le numéro mais ne peut pas encore donner de nouveau créneau d'appel.
+Q: À quelle heure l'expert a-t-il essayé d'appeler ? => à 10 heures
+Q: Depuis quand le numéro n'est-il plus valable ? => depuis un an
+
+=== c096 | assurance | animal | résolu
+A: Assurances Méridien, Élodie, bonjour. || 0 neu || Assurances Méridien=ORG ; Élodie=PER
+C: Bonjour, mon chien a été opéré, je voudrais savoir ce qui est remboursé. || 0 inq rem
+A: Votre assurance animaux rembourse 80 % des frais vétérinaires, jusqu'à 1 500 euros par an. || 0 neu || 80 %=MONTANT ; 1 500 euros=MONTANT
+C: L'opération a coûté 900 euros. || 0 neu ide || 900 euros=MONTANT
+A: Vous serez donc remboursée de 720 euros. Envoyez-nous la facture du vétérinaire. || + neu || 720 euros=MONTANT
+C: Super, ça aide beaucoup. Il va mieux maintenant, heureusement. || + sat inf
+A: Je suis ravie de l'entendre. || + sat
+C: Merci, au revoir. || + sat sal
+R: Le chien de la cliente a été opéré pour 900 euros. L'assurance animaux rembourse 80 % des frais, soit 720 euros, sur envoi de la facture du vétérinaire.
+Q: Combien a coûté l'opération ? => 900 euros
+Q: Combien sera remboursé ? => 720 euros
+
+=== c097 | assurance | fraude présumée | escaladé
+A: Assurances Méridien, service contrôle, Benoît, bonjour. || 0 neu || Assurances Méridien=ORG ; Benoît=PER
+C: Bonjour, vous me demandez des justificatifs supplémentaires, vous me prenez pour un fraudeur ? || - col rec
+A: Pas du tout, c'est un contrôle de routine pour les sinistres de plus de 5 000 euros. || 0 neu || 5 000 euros=MONTANT
+C: Ça fait trois semaines que je vous envoie des papiers ! || - col rec || trois semaines=DATE
+A: Il manque seulement le rapport des pompiers pour finaliser le dossier. || 0 neu
+C: Je l'ai demandé, ils ne me l'ont pas encore donné. || - fru inf
+A: Je peux le demander directement à la caserne avec votre accord. || 0 neu
+C: Oui, faites-le, parce que moi je n'en peux plus. || - fru mod
+R: Le client se sent soupçonné de fraude à cause des justificatifs demandés depuis trois semaines. L'agent explique qu'il s'agit d'un contrôle de routine au-delà de 5 000 euros et propose de demander lui-même le rapport des pompiers manquant.
+Q: À partir de quel montant le contrôle est-il systématique ? => 5 000 euros
+Q: Quel document manque ? => le rapport des pompiers
+
+=== c098 | assurance | mutation | résolu
+A: Assurances Méridien, Karima, bonjour. || 0 neu || Assurances Méridien=ORG ; Karima=PER
+C: Bonjour, je suis muté à Strasbourg, je dois changer quelque chose à mes contrats ? || 0 neu mod || Strasbourg=LIEU
+A: Oui, l'adresse de votre habitation et le lieu de stationnement de votre voiture. || 0 neu
+C: Ça va changer le prix ? || 0 inq inf
+A: L'assurance auto baisse de 6 euros par mois, l'habitation augmente de 3 euros. || 0 neu || 6 euros=MONTANT ; 3 euros=MONTANT
+C: Donc je gagne un peu, c'est bien. || + sat inf
+A: C'est enregistré à partir du 1er septembre, la date de votre arrivée. || 0 neu || 1er septembre=DATE
+C: Parfait, merci pour votre aide. || + sat sal
+R: Le client est muté à Strasbourg et met à jour ses contrats habitation et auto. L'assurance auto baisse de 6 euros par mois et l'habitation augmente de 3 euros, à partir du 1er septembre.
+Q: Dans quelle ville le client est-il muté ? => Strasbourg
+Q: À partir de quand le changement s'applique-t-il ? => à partir du 1er septembre
+
+=== c099 | assurance | santé du proche | partiel
+A: Assurances Méridien, prévoyance, Gilles, bonjour. || 0 neu || Assurances Méridien=ORG ; Gilles=PER
+C: Bonjour, mon mari est hospitalisé depuis un mois, est-ce que la prévoyance peut nous aider ? || - inq inf || un mois=DATE
+A: Je suis désolé pour votre mari. Le contrat prévoit des indemnités journalières après 30 jours d'arrêt. || 0 neu || 30 jours=DATE
+C: Il est arrêté depuis 32 jours, alors. || 0 inq ide || 32 jours=DATE
+A: Oui, il y a droit. Il faut nous envoyer les avis d'arrêt de travail. || + neu
+C: Et c'est combien par jour ? || 0 inq inf
+A: 40 euros par jour, à partir du 31e jour. || 0 neu || 40 euros=MONTANT
+C: Merci, ça va beaucoup nous aider. || + sat sal
+R: La cliente demande si la prévoyance peut aider pendant l'hospitalisation de son mari, arrêté depuis 32 jours. L'agent confirme des indemnités de 40 euros par jour à partir du 31e jour, sur envoi des avis d'arrêt.
+Q: Combien sont les indemnités par jour ? => 40 euros par jour
+Q: Après combien de jours d'arrêt les indemnités commencent-elles ? => 30 jours
+
+=== c100 | assurance | merci | résolu
+A: Assurances Méridien, Nadia, bonjour. || 0 neu || Assurances Méridien=ORG ; Nadia=PER
+C: Bonjour, j'ai reçu l'indemnisation pour l'incendie de mon garage, je voulais vous remercier. || + sat sal || garage=PRODUIT
+A: Merci à vous, c'est très gentil. Tout s'est bien passé ? || + sat
+C: Oui, en trois semaines tout était réglé, c'est rare. || + sat inf || trois semaines=DATE
+A: Je transmets votre message à votre gestionnaire, monsieur Faure. || + sat || Faure=PER
+C: Oui, il a été parfait. Bonne journée. || + sat sal
+R: Une cliente remercie l'assurance pour l'indemnisation de l'incendie de son garage, réglée en trois semaines. L'agente transmet le message au gestionnaire, monsieur Faure.
+Q: Quel sinistre a été indemnisé ? => l'incendie de mon garage
+Q: En combien de temps le dossier a-t-il été réglé ? => en trois semaines

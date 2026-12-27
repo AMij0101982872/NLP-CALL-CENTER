@@ -28,8 +28,8 @@ Une tâche n'est cochée que si **les 5 conditions** sont remplies :
 | J1 | Lire `README.md`, `CLAUDE.md` et `docs/CONVENTIONS.md` | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
 | J1 | Créer son compte Hugging Face et son jeton ; tester `00_0_demarrage_colab` | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
 | J1 | Exécuter `nbstripout --install` après le clonage | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
-| J1–J2 | **Annoter environ 30 appels** chacun selon le guide de `01_2` | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
-| J2 | **Annoter les 20 appels communs** (pour le κ de Cohen) | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
+| J1–J2 | **Relire et corriger les appels synthétiques** (`data/call_center/brouillons/`) : Traoré lots 1–3, Ivan Junior lots 4–6, Stevy lots 7–8 | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
+| J2 | **Annoter seul les 339 répliques d'Accueil UBS** dans sa feuille `data/call_center/annotations/accueil_ubs_<prénom>.csv` (test réel + κ de Cohen) | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
 | J6 | Rédiger sa partie du rapport (`reports/rapport/`) | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
 | J7 | Répétition de la soutenance : chacun présente son lot | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
 | J7 | Chacun sait expliquer **les 3 lots** (questions du jury) | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
@@ -111,10 +111,10 @@ Une tâche n'est cochée que si **les 5 conditions** sont remplies :
 ### Tâches
 | Jour | Tâche | Notebook | Issue | Fait |
 |---|---|---|---|---|
-| J1 | **Finaliser le guide d'annotation** (liste des intentions, exemples par étiquette) et le partager | 01_2 | #3 | ☐ |
-| J1 | Rédiger un modèle JSONL + 3 appels d'exemple ; répartir les appels à annoter | 01_2 | #3 | ☐ |
+| J1 | Relire le guide d'annotation de 01_2 (§ 3) et la liste figée des 9 intentions ; le présenter à l'équipe | 01_2 | #3 | ☐ |
+| J1 | Relire et fusionner la branche `feature/donnees-appels` (160 appels synthétiques + feuilles Accueil UBS) | 01_2 | #3 | ☐ |
 | J1 | Charger les corpus publics et les décrire (statistiques, figures) | 01_1, 01_3 | #2 | ☐ |
-| J2 | **Fusionner les annotations → `data/call_center/calls.jsonl`** ; calculer le κ de Cohen | 01_2 | #3 | ☐ |
+| J2 | **Réexécuter 01_2 après les corrections → `calls.jsonl`** ; quand les 3 feuilles UBS sont remplies : `accueil_ubs.jsonl` et κ de Cohen | 01_2 | #3 | ☐ |
 | J2 | Découpage train / val / test **par appel** (graine fixe, partagé avec l'équipe) | 01_3 | #3 | ☐ |
 | J3 | Entités : évaluer CamemBERT-NER + regex des montants sur nos appels (F1 par type) | 03_0 (§ entités), 03_3 | #9 | ☐ |
 | J3 | Résumé : ROUGE sur OrangeSum (vérification), puis sur nos appels | 04_0, 04_1 | #11 | ☐ |

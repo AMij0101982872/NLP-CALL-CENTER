@@ -176,13 +176,16 @@ fonctionne donc dès le premier jour : tant que les modèles fine-tunés n'exist
 | **WikiNER (fr)** | `Jean-Baptiste/wikiner_fr` | Évaluation des entités |
 | **OrangeSum** | `EdinburghNLP/orange_sum` | Vérification du résumé (ROUGE) |
 | **Common Voice (fr)** | `mozilla-foundation/common_voice_17_0` | Évaluation de Whisper (WER) — accès à accepter |
-| **Jeu « centre d'appels »** *(créé par l'équipe)* | `data/call_center/calls.jsonl` | Fine-tuning et évaluation finale |
+| **Appels synthétiques** *(générés avec une IA, relus par l'équipe)* | `data/call_center/calls.jsonl` | Fine-tuning |
+| **Accueil UBS** *(vrais appels, CC BY-SA, annotés par l'équipe)* | `data/call_center/accueil_ubs.jsonl` | **Évaluation finale** |
 
-Le **jeu « centre d'appels »** (`01_2`) compte 80 à 100 conversations annotées par les 3 membres
-(polarité, émotion, intention, entités, résumé, questions-réponses). L'accord inter-annotateurs est mesuré
-par le κ de Cohen. Le découpage train/val/test se fait **par appel**, pour éviter les fuites de données.
+Le **jeu « centre d'appels »** (`01_2`) suit le protocole **« entraîner sur du synthétique, tester sur du réel »** :
+160 appels synthétiques en 8 domaines (dont un lot de cas difficiles : ironie, double négation, politesse et colère),
+pré-annotés puis relus par l'équipe, servent à l'entraînement ; les 38 vrais appels d'Accueil UBS, annotés indépendamment
+par les 3 membres (vote majoritaire, κ de Cohen), servent au test final. Le découpage train/val se fait **par appel**,
+pour éviter les fuites de données.
 
-📁 Les données ne sont pas versionnées : `data/` en local, `/content/drive/MyDrive/VoiceMind/data` sur Colab.
+📁 Les données ne sont pas versionnées, **sauf `data/call_center/`** (texte léger, relu en pull request) : `data/` en local, `/content/drive/MyDrive/VoiceMind/data` sur Colab.
 
 ## 9. Organisation du dépôt
 
@@ -210,7 +213,7 @@ voicemind-ai/
 │   ├── ISSUES.md                 issues GitHub ↔ notebooks ↔ responsables
 │   ├── TACHES.md                 tâches de chacun, jour par jour (cases à cocher)
 │   └── CONVENTIONS.md            règles de travail de l'équipe
-├── data/          (hors Git)     corpus et appels annotés
+├── data/          (hors Git, sauf data/call_center/ : appels annotés)
 ├── checkpoints/   (hors Git)     modèles fine-tunés
 ├── CLAUDE.md                     cadre du projet
 ├── requirements.txt
@@ -425,7 +428,7 @@ Objectif : **une semaine**. Détails dans [docs/ROADMAP.md](docs/ROADMAP.md) ; t
 | **Ivan Junior** | 💬 Lot 2 : Compréhension | Sentiments, émotions, intentions, baseline TF-IDF, expériences, interprétabilité | 03_0 (§ sentiments, intentions), 03_1, 03_2, 03_4, 03_5, 06_1, 06_2 | Stevy |
 | **Stevy** | 📚 Lot 3 : Données, entités et génération | Corpus, coordination de l'annotation, entités, résumé, Q/R | 01_*, 03_0 (§ entités), 03_3, 04_* | Traoré |
 
-**En commun :** annotation du jeu centre d'appels (environ 30 appels chacun, plus 20 appels communs pour le κ de Cohen), rédaction du rapport (chacun sa partie) et soutenance.
+**En commun :** relecture des 160 appels synthétiques, annotation indépendante des 339 répliques d'Accueil UBS (test réel et κ de Cohen), rédaction du rapport (chacun sa partie) et soutenance.
 
 Encadrante : _à compléter_ · Établissement : HESTIM · Année universitaire : 2026–2027
 

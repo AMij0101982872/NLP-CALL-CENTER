@@ -1,0 +1,237 @@
+=== c141 | télécom | ironie | non résolu
+A: Néolia Télécom, Julie, bonjour. || 0 neu || Néolia Télécom=ORG ; Julie=PER
+C: Bonjour. Bravo, vraiment bravo, quatrième coupure internet de la semaine, vous battez des records. || - col pan
+A: Je suis désolée. Je vois effectivement plusieurs coupures sur votre ligne. || 0 neu
+C: Génial. Et vous allez encore me dire de redémarrer la box, j'imagine ? || - col rec || box=PRODUIT
+A: Non, je programme directement un technicien, mardi après-midi. || 0 neu || mardi après-midi=DATE
+C: Mardi, quelle rapidité. J'ai hâte. || - fru sal || Mardi=DATE
+R: Le client, ironique et très mécontent, signale sa quatrième coupure internet de la semaine. L'agente programme directement un technicien mardi après-midi, délai que le client juge trop long.
+Q: Combien de coupures le client a-t-il eues cette semaine ? => quatrième coupure
+Q: Quand le technicien passera-t-il ? => mardi après-midi
+
+=== c142 | e-commerce | négation positive | résolu
+A: ShopExpress, Hamid, bonjour. || 0 neu || ShopExpress=ORG ; Hamid=PER
+C: Bonjour, j'ai reçu le casque audio, et franchement il n'est pas mauvais du tout. || + sat inf || casque audio=PRODUIT
+A: Ah, tant mieux ! Que puis-je faire pour vous ? || + neu
+C: Je n'ai rien à redire sur le produit, mais je n'ai pas reçu la facture. || 0 neu inf
+A: Je vous l'envoie par mail tout de suite. || 0 neu
+C: Pas de problème, ce n'est pas urgent. Merci. || + neu sal
+R: La cliente est satisfaite du casque audio reçu mais n'a pas reçu la facture. L'agent la lui envoie par mail.
+Q: Quel produit la cliente a-t-elle reçu ? => le casque audio
+Q: Que manque-t-il à la cliente ? => je n'ai pas reçu la facture
+
+=== c143 | banque | politesse et colère | escaladé
+A: Banque Horizon, Florence, bonjour. || 0 neu || Banque Horizon=ORG ; Florence=PER
+C: Bonjour madame. Je vais rester poli, mais c'est la cinquième fois que je demande la clôture de mon compte. || - col res
+A: Je vois votre demande. Elle n'a pas été traitée, je suis désolée. || 0 neu
+C: Je vous remercie de le reconnaître. Je vous serais reconnaissant de la traiter aujourd'hui. || - col res || aujourd'hui=DATE
+A: Je la transmets en urgence à l'agence. || 0 neu
+C: Avec tout le respect que je vous dois, on m'a dit exactement la même chose le mois dernier. || - col rec || le mois dernier=DATE
+A: Je comprends. Je mets ma responsable en copie et je vous confirme par écrit. || 0 neu
+C: Je vous en remercie. J'attends ce courrier. || - fru sal
+R: Le client, poli mais excédé, demande pour la cinquième fois la clôture de son compte. L'agente transmet la demande en urgence à l'agence avec sa responsable en copie et promet une confirmation écrite.
+Q: Combien de fois le client a-t-il demandé la clôture ? => la cinquième fois
+Q: Que promet l'agente ? => je vous confirme par écrit
+
+=== c144 | énergie | revirement positif | résolu
+A: Énergis, Sophie, bonjour. || 0 neu || Énergis=ORG ; Sophie=PER
+C: Bonjour ! Vous m'avez prélevé 310 euros au lieu de 70, je suis furieux ! || - col rec || 310 euros=MONTANT ; 70=MONTANT
+A: Je regarde… Il s'agit d'une erreur de notre système, qui a touché plusieurs clients. || 0 neu
+C: Une erreur ? Et mon loyer qui doit passer demain ? || - inq inf || demain=DATE
+A: Je lance un remboursement immédiat de 240 euros, visible sur votre compte ce soir. || + neu || 240 euros=MONTANT ; ce soir=DATE
+C: Ce soir ? Vraiment ? || 0 inq inf
+A: Oui, et nous prenons en charge d'éventuels frais bancaires. || + neu
+C: Ah… bon, alors là, merci, vous avez été très réactive. || + sat sal
+R: Le client, furieux, a été prélevé de 310 euros au lieu de 70 à cause d'une erreur système. L'agente rembourse immédiatement 240 euros, visibles le soir même, et prend en charge les éventuels frais bancaires ; le client finit satisfait.
+Q: Quel montant a été prélevé par erreur ? => 310 euros
+Q: Combien est remboursé ? => 240 euros
+
+=== c145 | télécom | transcription orale | résolu
+A: néolia bonjour euh Marc à votre écoute || 0 neu || néolia=ORG ; Marc=PER
+C: oui bonjour euh voilà j'ai j'ai un souci avec ma ma box là elle clignote en orange || 0 fru pan || box=PRODUIT
+A: d'accord euh elle clignote depuis quand || 0 neu
+C: depuis ce matin euh vers huit heures à peu près || 0 neu inf || ce matin=DATE ; vers huit heures=DATE
+A: ok alors on va faire une réinitialisation vous appuyez sur le bouton derrière pendant dix secondes || 0 neu || dix secondes=DATE
+C: attendez euh voilà c'est fait ça ça redémarre || 0 neu pan
+C: ah c'est bon ça marche c'est bleu maintenant super || + sat pan
+A: parfait bonne journée monsieur || + neu
+R: Le client signale que sa box clignote en orange depuis le matin vers huit heures. L'agent lui fait faire une réinitialisation de dix secondes et la box fonctionne de nouveau.
+Q: De quelle couleur clignotait la box ? => en orange
+Q: Combien de temps faut-il appuyer sur le bouton ? => pendant dix secondes
+
+=== c146 | e-commerce | sentiment mitigé | partiel
+A: ShopExpress, Léa, bonjour. || 0 neu || ShopExpress=ORG ; Léa=PER
+C: Bonjour, le canapé est arrivé, il est magnifique, mais il y a une tache sur un coussin. || 0 fru rec || canapé=PRODUIT ; coussin=PRODUIT
+A: Je suis désolée. Pouvez-vous m'envoyer une photo de la tache ? || 0 neu
+C: Oui. Le livreur était très sympa, d'ailleurs, mais il était pressé. || 0 neu inf
+A: Merci. Je vous envoie un coussin de remplacement sous dix jours. || + neu || dix jours=DATE
+C: Dix jours, c'est long, mais bon, au moins le reste est parfait. || 0 neu sal || Dix jours=DATE
+R: La cliente est ravie de son canapé mais a trouvé une tache sur un coussin. L'agente demande une photo et envoie un coussin de remplacement sous dix jours.
+Q: Où est la tache ? => sur un coussin
+Q: Sous quel délai le coussin de remplacement arrive-t-il ? => sous dix jours
+
+=== c147 | banque | inquiétude sans négatif | résolu
+A: Banque Horizon, Guillaume, bonjour. || 0 neu || Banque Horizon=ORG ; Guillaume=PER
+C: Bonjour, je reçois des SMS de la banque en anglais, est-ce que c'est normal ? || 0 inq inf
+A: Non, nous envoyons uniquement des SMS en français. Ne cliquez sur aucun lien. || 0 neu
+C: Je n'ai cliqué sur rien, mais j'ai peur pour mon compte. || - inq inf
+A: Votre compte ne présente aucune opération suspecte. Supprimez ces messages. || + neu
+C: D'accord, vous me rassurez. Merci. || + sat sal
+R: Le client reçoit des SMS en anglais au nom de la banque. L'agent explique qu'il s'agit de faux messages, vérifie qu'aucune opération suspecte n'a eu lieu et lui conseille de les supprimer.
+Q: En quelle langue sont les SMS ? => en anglais
+Q: Le compte présente-t-il des opérations suspectes ? => aucune opération suspecte
+
+=== c148 | assurance | sarcasme | non résolu
+A: Assurances Méridien, Marc, bonjour. || 0 neu || Assurances Méridien=ORG ; Marc=PER
+C: Bonjour, je voulais vous féliciter : six mois pour traiter mon dossier, c'est du grand art. || - col rec || six mois=DATE
+A: Je suis désolé pour ce délai. Votre dossier est en cours de finalisation. || 0 neu
+C: En cours de finalisation, ah, voilà une expression que j'adore. On me la sert depuis mars. || - col rec || mars=DATE
+A: Je comprends votre agacement. Il ne manque plus que la signature du gestionnaire. || 0 neu
+C: Formidable. Il signe avec une plume d'oie, peut-être ? || - col rec
+A: Je relance le gestionnaire aujourd'hui même. || 0 neu || aujourd'hui=DATE
+C: Merci infiniment, je retiens mon souffle. || - fru sal
+R: Le client, sarcastique, se plaint d'un dossier en attente depuis six mois. L'agent indique qu'il ne manque que la signature du gestionnaire et le relance le jour même.
+Q: Depuis combien de temps le dossier est-il en attente ? => six mois
+Q: Que manque-t-il au dossier ? => la signature du gestionnaire
+
+=== c149 | transport | client âgé confus | résolu
+A: Rail Express, Mathilde, bonjour. || 0 neu || Rail Express=ORG ; Mathilde=PER
+C: Oui bonjour, euh, je voudrais aller voir ma fille, elle habite… attendez… à Angers. || 0 neu cmd || Angers=LIEU
+A: Très bien. Vous partez d'où, madame ? || 0 neu
+C: De Paris, de la gare… la gare Montparnasse, je crois. || 0 neu ide || Paris=LIEU ; Montparnasse=LIEU
+A: Oui, c'est bien Montparnasse. Pour quel jour ? || 0 neu || Montparnasse=LIEU
+C: Dimanche, si possible pas trop tôt, je ne suis plus toute jeune. || 0 neu cmd || Dimanche=DATE
+A: Il y a un train à 11 heures, direct, arrivée à 12 heures 30. || 0 neu || 11 heures=DATE ; 12 heures 30=DATE
+C: Oh, c'est parfait, vous êtes un amour. || + sat cmd
+R: Une cliente âgée veut rendre visite à sa fille à Angers depuis la gare Montparnasse dimanche. L'agente lui propose un train direct à 11 heures arrivant à 12 heures 30.
+Q: Dans quelle ville habite la fille ? => Angers
+Q: À quelle heure part le train ? => à 11 heures
+
+=== c150 | santé | mauvais numéro | résolu
+A: Mutuelle Alizé, Fanny, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Fanny=PER
+C: Bonjour, c'est bien la pharmacie du centre ? || 0 neu inf
+A: Non, ici c'est la mutuelle Alizé. Vous vous êtes trompé de numéro. || 0 neu || mutuelle Alizé=ORG
+C: Oh pardon, excusez-moi, je me suis trompé. || 0 neu sal
+A: Il n'y a pas de mal. Bonne journée. || + neu
+R: Le client voulait appeler la pharmacie du centre et s'est trompé de numéro. L'agente lui indique qu'il a appelé la mutuelle Alizé.
+Q: Qui le client voulait-il appeler ? => la pharmacie du centre
+Q: Qui le client a-t-il appelé ? => la mutuelle Alizé
+
+=== c151 | télécom | client pressé | résolu
+A: Néolia Télécom, Sarah, bonjour. || 0 neu || Néolia Télécom=ORG ; Sarah=PER
+C: Oui, vite, mon code PIN est bloqué, il me faut le code PUK. || 0 fru pan || code PIN=PRODUIT ; code PUK=PRODUIT
+A: Bien sûr. Votre nom et votre date de naissance ? || 0 neu
+C: Moreau, Kevin, 3 avril 1990. || 0 neu ide || Moreau=PER ; Kevin=PER ; 3 avril 1990=DATE
+A: Merci. Votre code PUK est le 4 8 1 9 2 7 3 5. || 0 neu || code PUK=PRODUIT
+C: Parfait, merci, au revoir. || + neu sal
+R: Le client pressé a bloqué son code PIN et demande son code PUK. Après vérification de son identité, l'agente le lui communique.
+Q: Quel code le client demande-t-il ? => le code PUK
+Q: Quelle est la date de naissance du client ? => 3 avril 1990
+
+=== c152 | énergie | menace polie | escaladé
+A: Énergis, Romain, bonjour. || 0 neu || Énergis=ORG ; Romain=PER
+C: Bonjour. Je vous informe que si ma facture n'est pas corrigée avant vendredi, je saisirai le médiateur de l'énergie. || - col rec || vendredi=DATE ; médiateur de l'énergie=ORG
+A: Je comprends. Quel est le problème sur votre facture ? || 0 neu
+C: Vous me facturez un abonnement de 12 kVA alors que j'ai un compteur de 6. || - fru rec || 12 kVA=PRODUIT ; 6=PRODUIT
+A: Effectivement, c'est une erreur. Je corrige et je calcule le trop-perçu depuis l'ouverture du contrat. || 0 neu
+C: Depuis deux ans, donc. Je veux le remboursement intégral. || - fru rem || deux ans=DATE
+A: Je transmets la demande au service facturation pour un remboursement sur toute la période. || 0 neu
+C: Très bien. Je garde la date de vendredi en tête. || - fru sal || vendredi=DATE
+R: Le client, facturé pour un abonnement de 12 kVA au lieu de 6 depuis deux ans, menace de saisir le médiateur de l'énergie avant vendredi. L'agent reconnaît l'erreur et transmet une demande de remboursement sur toute la période.
+Q: Quelle puissance est facturée par erreur ? => 12 kVA
+Q: Qui le client menace-t-il de saisir ? => le médiateur de l'énergie
+
+=== c153 | e-commerce | client très satisfait puis question | résolu
+A: ShopExpress, Baptiste, bonjour. || 0 neu || ShopExpress=ORG ; Baptiste=PER
+C: Bonjour ! Je suis ravie, ma robe est superbe, elle tombe parfaitement. || + sat inf || robe=PRODUIT
+A: Super, ça fait plaisir ! Que puis-je faire pour vous ? || + sat
+C: Je voudrais savoir si elle existe en rouge, pour ma sœur. || 0 neu inf || rouge=PRODUIT
+A: Oui, en rouge, en taille 38 et 40. || 0 neu
+C: Parfait, elle fait du 40. Je la commande tout de suite. || + sat cmd
+A: Avec votre code fidélité, la livraison sera offerte. || + neu
+C: Génial, merci beaucoup ! || + sat sal
+R: La cliente est ravie de sa robe et demande si elle existe en rouge pour sa sœur. L'agent confirme la disponibilité en 38 et 40 ; elle commande en 40 avec la livraison offerte grâce à son code fidélité.
+Q: Dans quelles tailles la robe rouge existe-t-elle ? => en taille 38 et 40
+Q: Quelle taille fait la sœur ? => elle fait du 40
+
+=== c154 | banque | mots négatifs sans plainte | résolu
+A: Banque Horizon, Olivier, bonjour. || 0 neu || Banque Horizon=ORG ; Olivier=PER
+C: Bonjour, j'ai un problème : je ne trouve pas où télécharger mon relevé annuel. || 0 neu inf || relevé annuel=PRODUIT
+A: Pas de souci. Dans l'application, menu « documents », puis « relevés ». || 0 neu
+C: Ah, je le vois. Pas compliqué finalement. || + neu inf
+A: Il est aussi disponible en version imprimable si besoin. || 0 neu
+C: Non, ça ira, merci beaucoup. || + neu sal
+R: Le client ne trouve pas où télécharger son relevé annuel. L'agent lui indique le chemin dans l'application, menu documents puis relevés.
+Q: Quel document cherche le client ? => mon relevé annuel
+Q: Dans quel menu se trouve le relevé ? => menu « documents »
+
+=== c155 | transport | colère contre un tiers | résolu
+A: Air Azur, Laurent, bonjour. || 0 neu || Air Azur=ORG ; Laurent=PER
+C: Bonjour, je ne suis pas en colère contre vous, mais contre le chauffeur de taxi qui m'a fait rater mon vol ! || - col rec
+A: Je comprends, c'est très frustrant. Votre vol était à quelle heure ? || 0 neu
+C: 8 heures 10, pour Nice. Il est parti sans moi. || - fru ide || 8 heures 10=DATE ; Nice=LIEU
+A: Je peux vous placer sur le vol de 11 heures, avec 50 euros de frais de modification. || 0 neu || 11 heures=DATE ; 50 euros=MONTANT
+C: D'accord, je prends, c'est le mieux. Merci de votre compréhension. || + neu mod
+A: C'est fait, bon voyage. || + neu
+R: Le client a raté son vol de 8 heures 10 pour Nice à cause d'un chauffeur de taxi. L'agent le replace sur le vol de 11 heures moyennant 50 euros de frais de modification.
+Q: À quelle heure était le vol initial ? => 8 heures 10
+Q: Quels sont les frais de modification ? => 50 euros
+
+=== c156 | santé | phrases courtes | résolu
+A: Mutuelle Alizé, Romain, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Romain=PER
+C: Bonjour. Attestation. || 0 neu inf
+A: Une attestation de mutuelle ? || 0 neu
+C: Oui. Pour mon employeur. || 0 neu inf
+A: Je vous l'envoie par mail, c'est fait. || 0 neu
+C: Reçue. Merci. || + neu sal
+R: Le client demande une attestation de mutuelle pour son employeur. L'agent la lui envoie par mail.
+Q: Pour qui le client a-t-il besoin de l'attestation ? => Pour mon employeur
+Q: Comment l'attestation est-elle envoyée ? => par mail
+
+=== c157 | assurance | humour | résolu
+A: Assurances Méridien, Caroline, bonjour. || 0 neu || Assurances Méridien=ORG ; Caroline=PER
+C: Bonjour, alors, comment dire… mon chien a mangé la télécommande et une partie du canapé. || 0 neu rec || télécommande=PRODUIT ; canapé=PRODUIT
+A: Oh là là ! Votre chien va bien ? || 0 neu
+C: Lui, il est en pleine forme, c'est le canapé qui va mal. || + neu inf
+A: Malheureusement, les dégâts causés par vos propres animaux chez vous ne sont pas couverts. || - neu
+C: Je m'en doutais un peu. Tant pis, je l'aurai tenté. Merci quand même ! || 0 neu sal
+R: Le client signale avec humour que son chien a mangé la télécommande et une partie du canapé. L'agente explique que les dégâts causés par ses propres animaux à son domicile ne sont pas couverts.
+Q: Qu'a mangé le chien ? => la télécommande et une partie du canapé
+Q: Les dégâts sont-ils couverts ? => ne sont pas couverts
+
+=== c158 | télécom | escalade puis apaisement | partiel
+A: Néolia Télécom, Thomas, bonjour. || 0 neu || Néolia Télécom=ORG ; Thomas=PER
+C: Enfin quelqu'un ! J'attends depuis quarante minutes, c'est honteux ! || - col rec || quarante minutes=DATE
+A: Je suis vraiment désolé pour l'attente. Je vous écoute. || 0 neu
+C: Ma ligne mobile ne fonctionne plus depuis que j'ai changé de téléphone. || - fru pan
+A: Votre nouveau téléphone accepte-t-il les cartes SIM de taille nano ? || 0 neu || cartes SIM=PRODUIT
+C: Euh, je ne sais pas, j'ai découpé l'ancienne carte. || 0 neu inf
+A: C'est sûrement ça. Je vous envoie une carte nano SIM gratuite, vous l'aurez jeudi. || + neu || nano SIM=PRODUIT ; jeudi=DATE
+C: Bon, d'accord. Désolé de m'être emporté. || 0 neu sal
+R: Le client, excédé par quarante minutes d'attente, n'a plus de ligne mobile depuis qu'il a découpé son ancienne carte SIM pour un nouveau téléphone. L'agent lui envoie gratuitement une carte nano SIM pour jeudi ; le client s'excuse.
+Q: Combien de temps le client a-t-il attendu ? => quarante minutes
+Q: Quand le client recevra-t-il la carte ? => jeudi
+
+=== c159 | e-commerce | mauvais service mais résolu | résolu
+A: ShopExpress, Coline, bonjour. || 0 neu || ShopExpress=ORG ; Coline=PER
+C: Bonjour, le site m'affiche une erreur au moment de payer, je n'arrive pas à finir ma commande. || 0 fru pan
+A: Je peux passer la commande pour vous par téléphone. Quel est le produit ? || 0 neu
+C: Le robot cuiseur Cuisto 3, à 249 euros. || 0 neu ide || robot cuiseur Cuisto 3=PRODUIT ; 249 euros=MONTANT
+A: C'est noté. Je vous envoie un lien de paiement sécurisé par SMS. || 0 neu
+C: Voilà, j'ai payé, ça a marché cette fois. || + neu cmd
+A: Parfait, il sera livré mercredi. || + neu || mercredi=DATE
+C: Merci, sans vous j'aurais abandonné. || + sat sal
+R: La cliente n'arrive pas à payer sur le site à cause d'une erreur. L'agente passe la commande du robot cuiseur Cuisto 3 à 249 euros par téléphone avec un lien de paiement par SMS ; il sera livré mercredi.
+Q: Quel produit la cliente commande-t-elle ? => Le robot cuiseur Cuisto 3
+Q: Quand sera-t-il livré ? => mercredi
+
+=== c160 | banque | double sens | résolu
+A: Banque Horizon, Margaux, bonjour. || 0 neu || Banque Horizon=ORG ; Margaux=PER
+C: Bonjour, l'addition de mes frais bancaires est salée ce trimestre, je voudrais comprendre. || - fru rec || ce trimestre=DATE
+A: Je regarde. Il y a 18 euros de frais de tenue de compte et 12 euros d'assurance carte. || 0 neu || 18 euros=MONTANT ; 12 euros=MONTANT
+C: L'assurance carte ? Je ne l'ai jamais demandée. || - fru rec
+A: Elle a été ajoutée à l'ouverture du compte. Je peux la supprimer et vous rembourser ce trimestre. || + neu || ce trimestre=DATE
+C: Oui, merci, ça me va très bien. || + sat mod
+R: Le client trouve ses frais bancaires du trimestre trop élevés. L'agente identifie 18 euros de frais de tenue de compte et 12 euros d'assurance carte jamais demandée, qu'elle supprime et rembourse pour le trimestre.
+Q: Quel est le montant de l'assurance carte ? => 12 euros
+Q: Combien coûtent les frais de tenue de compte ? => 18 euros

@@ -1,0 +1,257 @@
+=== c021 | énergie | facture de régularisation | partiel
+A: Énergis, service clients, Sophie, bonjour. || 0 neu || Énergis=ORG ; Sophie=PER
+C: Bonjour, j'ai reçu une facture de régularisation de 640 euros, c'est une blague ? || - col rec || 640 euros=MONTANT
+A: Je regarde votre dossier. Vos mensualités étaient calculées sur une consommation trop basse. || 0 neu
+C: Et c'est à moi de payer votre erreur ? Je n'ai pas 640 euros d'un coup ! || - col rec || 640 euros=MONTANT
+A: Je comprends. Je peux vous proposer de payer en six fois sans frais. || 0 neu || six fois=DATE
+C: Six fois… Ça fait toujours plus de 100 euros par mois en plus. || - fru inf || 100 euros=MONTANT
+A: Je peux aussi ajuster vos mensualités pour éviter que ça se reproduise. || 0 neu
+C: Bon, d'accord pour les six fois. Mais je ne suis pas content. || - fru mod
+R: Le client conteste une régularisation de 640 euros due à des mensualités sous-estimées. L'agente propose un paiement en six fois sans frais et un ajustement des mensualités ; le client accepte en restant mécontent.
+Q: Quel est le montant de la régularisation ? => 640 euros
+Q: En combien de fois le client peut-il payer ? => six fois sans frais
+
+=== c022 | énergie | coupure de courant | résolu
+A: Énergis dépannage, Romain, bonjour. || 0 neu || Énergis=ORG ; Romain=PER
+C: Bonjour, je n'ai plus d'électricité du tout depuis une heure. || - inq pan || une heure=DATE
+A: Je vérifie votre secteur… Il y a une panne sur le réseau dans votre quartier. || 0 neu
+C: Ah, ce n'est pas que chez moi alors. Ça va durer longtemps ? || 0 inq inf
+A: Les équipes sont sur place, le courant devrait revenir vers 18 heures. || 0 neu || 18 heures=DATE
+C: J'ai un congélateur plein, j'ai peur que tout se perde. || - inq inf || congélateur=PRODUIT
+A: Gardez-le fermé, il tient environ 24 heures sans courant. || 0 neu || 24 heures=DATE
+C: D'accord, merci pour le conseil, c'est rassurant. || + sat sal
+R: La cliente n'a plus d'électricité depuis une heure à cause d'une panne réseau dans son quartier. L'agent annonce un retour vers 18 heures et lui conseille de garder le congélateur fermé.
+Q: Vers quelle heure le courant doit-il revenir ? => vers 18 heures
+Q: Combien de temps tient le congélateur sans courant ? => environ 24 heures
+
+=== c023 | énergie | relevé de compteur | résolu
+A: Énergis, Pauline à l'écoute, bonjour. || 0 neu || Énergis=ORG ; Pauline=PER
+C: Bonjour, je voudrais vous donner mon relevé de compteur. || 0 neu inf
+A: Très bien, je vous écoute. || 0 neu
+C: Alors c'est 45 812 en heures pleines et 21 340 en heures creuses. || 0 neu ide
+A: C'est noté. Votre prochaine facture sera basée sur ces chiffres. || 0 neu
+C: Parfait. Et je peux le faire en ligne la prochaine fois ? || 0 neu inf
+A: Oui, dans votre espace client, rubrique « mon compteur ». || 0 neu
+C: Merci beaucoup, bonne journée. || + neu sal
+R: Le client transmet son relevé de compteur en heures pleines et heures creuses. L'agente l'enregistre et lui indique qu'il peut le faire en ligne dans son espace client.
+Q: Quel est le relevé en heures creuses ? => 21 340
+Q: Où le client peut-il faire son relevé en ligne ? => dans votre espace client
+
+=== c024 | énergie | changement de contrat | résolu
+A: Énergis, bonjour, Mathieu à votre service. || 0 neu || Énergis=ORG ; Mathieu=PER
+C: Bonjour, je me demandais si l'option heures creuses serait intéressante pour moi. || 0 neu inf
+A: Vous utilisez beaucoup d'électricité la nuit ? Un chauffe-eau, par exemple ? || 0 neu || chauffe-eau=PRODUIT
+C: Oui, le chauffe-eau et le lave-linge tournent la nuit. || 0 neu inf || chauffe-eau=PRODUIT ; lave-linge=PRODUIT
+A: Alors vous économiseriez environ 120 euros par an avec les heures creuses. || + neu || 120 euros=MONTANT
+C: Ah oui, ça vaut le coup. On peut changer ? || + sat mod
+A: C'est fait, l'option sera active le 1er du mois prochain. || + neu || le 1er du mois prochain=DATE
+C: Super, merci pour vos conseils. || + sat sal
+R: La cliente demande si l'option heures creuses lui conviendrait. Comme son chauffe-eau et son lave-linge tournent la nuit, l'agent estime une économie de 120 euros par an et active l'option au 1er du mois suivant.
+Q: Combien la cliente économiserait-elle par an ? => environ 120 euros
+Q: Quand l'option sera-t-elle active ? => le 1er du mois prochain
+
+=== c025 | énergie | menace de coupure | résolu
+A: Énergis, service recouvrement, Agnès, bonjour. || 0 neu || Énergis=ORG ; Agnès=PER
+C: Bonjour, j'ai reçu un courrier qui dit que mon gaz va être coupé, je suis très inquiète. || - inq inf
+A: Je comprends. Vous avez deux factures impayées, pour un total de 280 euros. || 0 neu || 280 euros=MONTANT
+C: J'ai perdu mon travail, je n'arrive plus à payer en ce moment. || - inq inf
+A: Je suis désolée. Nous pouvons mettre en place un échéancier sur quatre mois. || 0 neu || quatre mois=DATE
+C: Et la coupure, elle est annulée ? || - inq inf
+A: Oui, dès que l'échéancier est accepté, la coupure est suspendue. Je vous donne aussi le contact du chèque énergie. || + neu || chèque énergie=PRODUIT
+C: Merci, merci beaucoup, vous me soulagez vraiment. || + sat sal
+R: La cliente, au chômage, craint une coupure de gaz pour 280 euros d'impayés. L'agente met en place un échéancier sur quatre mois qui suspend la coupure et l'oriente vers le chèque énergie.
+Q: Quel est le montant des impayés ? => 280 euros
+Q: Sur combien de mois l'échéancier est-il étalé ? => quatre mois
+
+=== c026 | énergie | emménagement | résolu
+A: Énergis, Jérémy à l'appareil, bonjour. || 0 neu || Énergis=ORG ; Jérémy=PER
+C: Bonjour, j'emménage dans un appartement à Lyon samedi et il faut ouvrir l'électricité. || 0 neu mod || Lyon=LIEU ; samedi=DATE
+A: Bien sûr. Avez-vous le numéro du compteur ? || 0 neu
+C: Oui, le numéro PDL est 1 4 2 2 9 8 6 3 1 7. || 0 neu ide
+A: Merci. Le contrat démarrera samedi, sans déplacement de technicien. || + neu || samedi=DATE
+C: Ah super, je pensais qu'il fallait attendre une semaine. || + sat inf || une semaine=DATE
+A: Non, c'est fait à distance. Bienvenue chez Énergis ! || + sat || Énergis=ORG
+C: Merci, au revoir. || + neu sal
+R: La cliente emménage à Lyon samedi et ouvre son contrat d'électricité avec le numéro PDL. Le contrat démarre samedi à distance, sans technicien.
+Q: Dans quelle ville la cliente emménage-t-elle ? => Lyon
+Q: Quand le contrat démarre-t-il ? => samedi
+
+=== c027 | énergie | compteur intelligent | non résolu
+A: Énergis, bonjour, Valentin à votre écoute. || 0 neu || Énergis=ORG ; Valentin=PER
+C: Bonjour, je ne veux pas de votre compteur intelligent, je refuse qu'on l'installe. || - col rec || compteur intelligent=PRODUIT
+A: Je comprends vos inquiétudes. Le remplacement est obligatoire selon la réglementation. || 0 neu
+C: Obligatoire ? Je ne veux pas qu'on espionne ma consommation. || - col rec
+A: Les données restent protégées et ne sont pas partagées sans votre accord. || 0 neu
+C: Je n'y crois pas. Je ne laisserai entrer personne. || - col rec
+A: Dans ce cas, des frais de relève manuelle pourraient s'appliquer. || - neu
+C: C'est du chantage, ni plus ni moins. || - col rec
+R: Le client refuse l'installation du compteur intelligent par crainte pour sa vie privée. L'agent explique que le remplacement est obligatoire et que des frais de relève manuelle peuvent s'appliquer ; le client reste opposé.
+Q: Quel appareil le client refuse-t-il ? => compteur intelligent
+Q: Quels frais pourraient s'appliquer ? => des frais de relève manuelle
+
+=== c028 | énergie | erreur d'index | résolu
+A: Énergis, Coralie, bonjour. || 0 neu || Énergis=ORG ; Coralie=PER
+C: Bonjour, ma facture indique 9 000 kilowattheures, c'est impossible pour un studio. || - fru rec || 9 000 kilowattheures=MONTANT
+A: Effectivement, c'est très élevé. Pouvez-vous me lire votre compteur maintenant ? || 0 neu
+C: Oui… il affiche 3 210. || 0 neu ide
+A: Je vois, une erreur de saisie a ajouté un zéro. Je corrige la facture. || 0 neu
+C: Ouf, j'ai eu peur. La nouvelle facture sera de combien ? || 0 inq inf
+A: Environ 58 euros au lieu de 590. Vous la recevrez demain par mail. || + neu || 58 euros=MONTANT ; 590=MONTANT ; demain=DATE
+C: Merci beaucoup, c'est réglé rapidement. || + sat sal
+R: Le client conteste une consommation de 9 000 kilowattheures pour un studio. L'agente découvre une erreur de saisie d'index et corrige la facture à environ 58 euros au lieu de 590.
+Q: Que lit le client sur son compteur ? => 3 210
+Q: Quel sera le montant corrigé ? => Environ 58 euros
+
+=== c029 | énergie | résiliation | résolu
+A: Énergis, Nicolas, bonjour. || 0 neu || Énergis=ORG ; Nicolas=PER
+C: Bonjour, je pars vivre à l'étranger et je dois résilier mon contrat de gaz. || 0 neu res
+A: Bien sûr. À quelle date souhaitez-vous arrêter ? || 0 neu
+C: Le 30 septembre, le jour où je rends les clés. || 0 neu res || Le 30 septembre=DATE
+A: C'est noté. Pensez à relever votre compteur ce jour-là. || 0 neu
+C: D'accord. Et la dernière facture, je la reçois où ? || 0 neu inf
+A: Par mail, à l'adresse de votre espace client. || 0 neu
+C: Très bien, merci pour votre aide. || + neu sal
+R: Le client part à l'étranger et résilie son contrat de gaz au 30 septembre. L'agent lui demande de relever le compteur ce jour-là ; la dernière facture sera envoyée par mail.
+Q: À quelle date le contrat est-il résilié ? => Le 30 septembre
+Q: Comment la dernière facture sera-t-elle envoyée ? => Par mail
+
+=== c030 | énergie | odeur de gaz | escaladé
+A: Énergis, urgences, bonjour. || 0 neu || Énergis=ORG
+C: Bonjour, ça sent fort le gaz dans mon immeuble, dans la cage d'escalier. || - inq pan
+A: Avez-vous quitté les lieux ? N'actionnez aucun interrupteur. || 0 neu
+C: Je suis sorti dans la rue, oui. Il y a des enfants dans l'immeuble ! || - inq pan
+A: Quelle est l'adresse exacte ? || 0 neu
+C: 27 boulevard Gambetta, à Toulouse. || 0 inq ide || 27 boulevard Gambetta=LIEU ; Toulouse=LIEU
+A: Une équipe d'intervention arrive dans vingt minutes. Prévenez les voisins de sortir. || 0 neu || vingt minutes=DATE
+C: D'accord, je m'en occupe tout de suite. || 0 inq sal
+R: Le client signale une forte odeur de gaz dans la cage d'escalier de son immeuble à Toulouse. L'agent lui donne les consignes de sécurité et envoie une équipe d'intervention en vingt minutes.
+Q: Quelle est l'adresse de l'immeuble ? => 27 boulevard Gambetta
+Q: Dans combien de temps l'équipe arrive-t-elle ? => vingt minutes
+
+=== c031 | énergie | panneaux solaires | partiel
+A: Énergis, Bastien, bonjour. || 0 neu || Énergis=ORG ; Bastien=PER
+C: Bonjour, j'ai des panneaux solaires et je voudrais vous revendre mon surplus. || 0 neu inf || panneaux solaires=PRODUIT
+A: C'est possible avec notre contrat de rachat. Le tarif est de 10 centimes le kilowattheure. || 0 neu || 10 centimes=MONTANT
+C: Seulement 10 centimes ? Je l'achète trois fois plus cher ! || - fru inf || 10 centimes=MONTANT
+A: Oui, c'est le tarif réglementé de rachat, il est identique partout. || 0 neu
+C: Bon. Et comment je m'inscris ? || 0 neu mod
+A: Je vous envoie le formulaire par mail, il faut joindre l'attestation de l'installateur. || 0 neu
+C: D'accord, je regarderai. || 0 neu sal
+R: Le client veut revendre le surplus de ses panneaux solaires. L'agent présente le contrat de rachat à 10 centimes le kilowattheure, que le client trouve bas, et lui envoie le formulaire d'inscription.
+Q: Quel est le tarif de rachat ? => 10 centimes le kilowattheure
+Q: Quel document faut-il joindre au formulaire ? => l'attestation de l'installateur
+
+=== c032 | énergie | prélèvement refusé | résolu
+A: Énergis, Émilie à l'écoute, bonjour. || 0 neu || Énergis=ORG ; Émilie=PER
+C: Bonjour, on me facture 15 euros de frais de rejet de prélèvement, pourquoi ? || - fru rec || 15 euros=MONTANT
+A: Votre banque a refusé le prélèvement du 10 mars. || 0 neu || 10 mars=DATE
+C: Ah oui, j'ai changé de banque ce mois-là. J'ai oublié de vous prévenir. || 0 neu inf || ce mois-là=DATE
+A: Pas de souci. Donnez-moi votre nouveau RIB et je mets à jour le mandat. || 0 neu || RIB=PRODUIT
+C: D'accord. Et les 15 euros, vous pouvez les annuler ? || 0 neu rem || 15 euros=MONTANT
+A: Exceptionnellement oui, puisque c'est la première fois. || + neu
+C: Merci, c'est gentil. || + sat sal
+R: La cliente conteste 15 euros de frais de rejet de prélèvement, dus à un changement de banque non signalé. L'agente met à jour le RIB et annule exceptionnellement les frais.
+Q: De quel montant sont les frais de rejet ? => 15 euros
+Q: Quand le prélèvement a-t-il été refusé ? => 10 mars
+
+=== c033 | énergie | démarchage abusif | escaladé
+A: Énergis, service clients, Aurélien, bonjour. || 0 neu || Énergis=ORG ; Aurélien=PER
+C: Bonjour, un vendeur est venu chez ma mère de 85 ans et lui a fait signer un contrat chez vous. || - col rec || 85 ans=DATE
+A: Je suis désolé. Le contrat a été signé quand ? || 0 neu
+C: Avant-hier. Elle n'a rien compris, elle était déjà chez un autre fournisseur. || - col rec || Avant-hier=DATE
+A: Elle est encore dans le délai de rétractation de quatorze jours. Je l'annule tout de suite. || + neu || quatorze jours=DATE
+C: Merci. Mais ce vendeur ne doit plus faire ça à personne. || - col rec
+A: Je transmets un signalement à notre service conformité. || 0 neu
+C: J'espère qu'il y aura des sanctions. || - fru sal
+R: Une cliente signale qu'un vendeur a fait signer un contrat à sa mère de 85 ans. L'agent annule le contrat dans le délai de rétractation de quatorze jours et transmet un signalement au service conformité.
+Q: Quel âge a la mère de la cliente ? => 85 ans
+Q: Quel est le délai de rétractation ? => quatorze jours
+
+=== c034 | énergie | information tarifs | résolu
+A: Énergis, Hélène, bonjour. || 0 neu || Énergis=ORG ; Hélène=PER
+C: Bonjour, j'ai entendu que les prix de l'électricité allaient augmenter, c'est vrai ? || 0 inq inf
+A: Oui, le tarif augmente de 4 % au 1er février. || 0 neu || 4 %=MONTANT ; 1er février=DATE
+C: Ça va faire combien pour moi, à peu près ? || 0 inq inf
+A: Pour votre consommation, environ 3 euros de plus par mois. || 0 neu || 3 euros=MONTANT
+C: Ah, ça va, je pensais que ce serait pire. || + sat inf
+A: Vous pouvez aussi passer à l'offre fixe pour bloquer votre prix deux ans. || 0 neu || deux ans=DATE
+C: Je vais y réfléchir, merci. || 0 neu sal
+R: Le client s'inquiète d'une hausse des prix. L'agente confirme une hausse de 4 % au 1er février, soit environ 3 euros de plus par mois, et présente l'offre à prix fixe sur deux ans.
+Q: De combien le tarif augmente-t-il ? => 4 %
+Q: Quand la hausse s'applique-t-elle ? => au 1er février
+
+=== c035 | énergie | chaudière en panne | non résolu
+A: Énergis, assistance chauffage, Lucas, bonjour. || 0 neu || Énergis=ORG ; Lucas=PER
+C: Bonjour, ma chaudière est en panne et il fait 12 degrés chez moi, j'ai un bébé. || - inq pan || chaudière=PRODUIT
+A: Je comprends l'urgence. Votre contrat d'entretien prévoit une intervention sous 48 heures. || 0 neu || 48 heures=DATE
+C: 48 heures ? Avec un bébé de deux mois ? C'est trop long ! || - col rec || 48 heures=DATE ; deux mois=DATE
+A: Je regarde s'il y a une disponibilité plus tôt… Malheureusement, tous les techniciens sont pris. || - neu
+C: Mais qu'est-ce que je fais en attendant ? || - inq inf
+A: Je peux vous faire envoyer un chauffage d'appoint demain matin. || 0 neu || chauffage d'appoint=PRODUIT ; demain matin=DATE
+C: C'est mieux que rien, mais c'est vraiment pas sérieux. || - fru sal
+R: La cliente a une chaudière en panne, 12 degrés chez elle et un bébé de deux mois. Aucun technicien n'est disponible avant 48 heures ; l'agent envoie un chauffage d'appoint le lendemain matin.
+Q: Quelle température fait-il chez la cliente ? => 12 degrés
+Q: Qu'envoie l'agent en attendant ? => un chauffage d'appoint
+
+=== c036 | énergie | mensualité | résolu
+A: Énergis, Marine, bonjour. || 0 neu || Énergis=ORG ; Marine=PER
+C: Bonjour, je voudrais baisser ma mensualité, je paie 110 euros et je consomme moins. || 0 neu mod || 110 euros=MONTANT
+A: Je regarde votre consommation réelle… Vous avez raison, elle a baissé de 30 %. || 0 neu || 30 %=MONTANT
+C: Oui, j'ai changé mes fenêtres l'an dernier. || 0 neu inf || l'an dernier=DATE
+A: Je peux passer votre mensualité à 80 euros dès le mois prochain. || + neu || 80 euros=MONTANT ; le mois prochain=DATE
+C: Parfait, c'est exactement ce que j'espérais. || + sat mod
+A: C'est enregistré. Vous recevrez le nouvel échéancier par mail. || 0 neu
+C: Merci beaucoup, au revoir. || + sat sal
+R: Le client veut baisser sa mensualité de 110 euros car sa consommation a baissé de 30 % après un changement de fenêtres. L'agente la passe à 80 euros dès le mois suivant.
+Q: Quelle était la mensualité du client ? => 110 euros
+Q: Quelle est la nouvelle mensualité ? => 80 euros
+
+=== c037 | énergie | double facturation | escaladé
+A: Énergis, Franck, bonjour. || 0 neu || Énergis=ORG ; Franck=PER
+C: Bonjour, je suis facturé par vous et par mon ancien fournisseur pour le même mois. || - fru rec
+A: Je vérifie… Votre changement de fournisseur date bien du 1er avril. || 0 neu || 1er avril=DATE
+C: Oui, et pourtant on me prélève des deux côtés depuis avril. || - col rec || avril=DATE
+A: Le problème vient de votre ancien fournisseur, qui n'a pas clôturé votre contrat. || 0 neu
+C: Et c'est moi qui dois courir après tout le monde ? || - col rec
+A: Je contacte directement leur service et je vous rappelle d'ici vendredi. || 0 neu || vendredi=DATE
+C: D'accord, mais je veux être remboursé de tout ce qui a été pris en trop. || - fru rem
+R: Le client est facturé par Énergis et par son ancien fournisseur depuis avril. L'agent identifie que l'ancien contrat n'a pas été clôturé, contacte l'ancien fournisseur et promet un rappel d'ici vendredi.
+Q: Depuis quand le client a-t-il changé de fournisseur ? => 1er avril
+Q: Quand l'agent rappellera-t-il ? => d'ici vendredi
+
+=== c038 | énergie | chèque énergie | résolu
+A: Énergis, Lina à l'écoute, bonjour. || 0 neu || Énergis=ORG ; Lina=PER
+C: Bonjour, j'ai reçu un chèque énergie, je peux l'utiliser chez vous ? || 0 neu inf || chèque énergie=PRODUIT
+A: Oui, bien sûr. De quel montant est-il ? || 0 neu
+C: 194 euros. || 0 neu ide || 194 euros=MONTANT
+A: Vous pouvez l'envoyer par courrier ou le saisir en ligne, il sera déduit de vos prochaines factures. || 0 neu
+C: Je vais le faire en ligne alors. C'est simple ? || 0 neu inf
+A: Oui, il suffit de saisir le numéro du chèque dans votre espace client. || 0 neu
+C: Très bien, merci beaucoup pour l'explication. || + sat sal
+R: La cliente demande si elle peut utiliser son chèque énergie de 194 euros. L'agente explique qu'il peut être envoyé par courrier ou saisi en ligne et qu'il sera déduit des prochaines factures.
+Q: Quel est le montant du chèque énergie ? => 194 euros
+Q: Que faut-il saisir dans l'espace client ? => le numéro du chèque
+
+=== c039 | énergie | technicien en retard | partiel
+A: Énergis, Thibault, bonjour. || 0 neu || Énergis=ORG ; Thibault=PER
+C: Bonjour, le technicien devait venir entre 8 heures et 10 heures, il est 11 heures. || - fru rec || entre 8 heures et 10 heures=DATE ; 11 heures=DATE
+A: Je suis désolé. Je contacte le technicien… Il a été retardé sur une urgence. || 0 neu
+C: Il aurait pu prévenir, j'attends depuis trois heures. || - fru rec || trois heures=DATE
+A: Vous avez raison. Il arrivera vers 13 heures, est-ce que ça vous convient ? || 0 neu || 13 heures=DATE
+C: Je n'ai pas vraiment le choix. || - fru inf
+A: Je note un geste commercial de 20 euros sur votre prochaine facture. || + neu || 20 euros=MONTANT
+C: Bon, c'est déjà ça. Merci. || 0 neu sal
+R: Le technicien attendu entre 8 heures et 10 heures n'est pas venu, retardé par une urgence. L'agent annonce son arrivée vers 13 heures et accorde un geste commercial de 20 euros.
+Q: Vers quelle heure le technicien arrivera-t-il ? => vers 13 heures
+Q: Quel geste commercial est accordé ? => 20 euros
+
+=== c040 | énergie | satisfaction | résolu
+A: Énergis, Camille, bonjour. || 0 neu || Énergis=ORG ; Camille=PER
+C: Bonjour, j'ai reçu un remboursement de 75 euros, je voulais comprendre pourquoi. || 0 neu inf || 75 euros=MONTANT
+A: C'est le trop-perçu de l'année : vous avez consommé moins que prévu. || + neu
+C: Ah, quelle bonne surprise ! C'est grâce à mes nouvelles ampoules, sûrement. || + sat inf || ampoules=PRODUIT
+A: Sûrement, oui. Vos mensualités baisseront aussi l'an prochain. || + neu || l'an prochain=DATE
+C: Excellent. Merci, vous m'avez fait ma journée. || + sat sal
+R: La cliente demande pourquoi elle a reçu 75 euros. L'agente explique qu'il s'agit d'un trop-perçu car elle a consommé moins que prévu, et que ses mensualités baisseront l'année suivante.
+Q: Quel montant la cliente a-t-elle reçu ? => 75 euros
+Q: Pourquoi la cliente a-t-elle été remboursée ? => vous avez consommé moins que prévu
