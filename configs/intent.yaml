@@ -3,6 +3,6 @@ base_model: almanach/camembert-base
 finetuned: intent/camembert
 use_context: false
 max_len: 128
-batch_size: 16
+batch_size: 8                    # essai 1 : 16 (trop peu de pas, sous-apprentissage)
 lr: 3.0e-5
-epochs: 5
+epochs: 15                       # essai 1 : 5 (F1 val 0,47, confiance ≈ hasard)
