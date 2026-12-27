@@ -245,6 +245,7 @@ Il y a deux types de notebooks :
 | `03_2_intentions` | 🧪 | Fine-tuning des intentions | 03_0 |
 | `03_3_entites_nommees` | 🧪 | F1 par entité, fine-tuning facultatif (PRODUIT) | 03_0 |
 | `03_4_baseline_tfidf` | 🧪 | TF-IDF + régression logistique | 01_3 |
+| `03_5_decouverte_camembert` | 🧪 | Sous-mots, mot masqué, embeddings contextuels de CamemBERT | 00_1 |
 | **04_generation** | | | |
 | `04_0_modeles_generation` | 📚 | `summarize`, `summarize_call` (*map-reduce*), `answer` (Q/R extractif) | 01_3 |
 | `04_1_resume` | 🧪 | ROUGE (OrangeSum, nos appels), glouton vs faisceau | 04_0 |
@@ -421,7 +422,7 @@ Objectif : **une semaine**. Détails dans [docs/ROADMAP.md](docs/ROADMAP.md) ; t
 | Membre | Lot | Rôle principal | Notebooks | Relit le travail de |
 |---|---|---|---|---|
 | **Traoré** | 🎧 Lot 1 : Audio et intégration | Transcription, séparation client/agent, pipeline, API, tableau de bord, démo | 00_*, 02_*, 05_1, 07_1, app/ (+ § impact de l'ASR dans 06_1) | Ivan Junior |
-| **Ivan Junior** | 💬 Lot 2 : Compréhension | Sentiments, émotions, intentions, baseline TF-IDF, expériences, interprétabilité | 03_0 (§ sentiments, intentions), 03_1, 03_2, 03_4, 06_1, 06_2 | Stevy |
+| **Ivan Junior** | 💬 Lot 2 : Compréhension | Sentiments, émotions, intentions, baseline TF-IDF, expériences, interprétabilité | 03_0 (§ sentiments, intentions), 03_1, 03_2, 03_4, 03_5, 06_1, 06_2 | Stevy |
 | **Stevy** | 📚 Lot 3 : Données, entités et génération | Corpus, coordination de l'annotation, entités, résumé, Q/R | 01_*, 03_0 (§ entités), 03_3, 04_* | Traoré |
 
 **En commun :** annotation du jeu centre d'appels (environ 30 appels chacun, plus 20 appels communs pour le κ de Cohen), rédaction du rapport (chacun sa partie) et soutenance.

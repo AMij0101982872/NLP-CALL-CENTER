@@ -78,7 +78,7 @@ Une tâche n'est cochée que si **les 5 conditions** sont remplies :
 | Jour | Tâche | Notebook | Issue | Fait |
 |---|---|---|---|---|
 | J1 | Baseline TF-IDF + régression logistique sur **Allociné** (lien avec les TP 2 et 3) | 03_4 | #10 | ☐ |
-| J1 | Comprendre la tokenisation en sous-mots et les embeddings contextuels de CamemBERT | 03_0 | #6 | ☐ |
+| J1 | Comprendre la tokenisation en sous-mots et les embeddings contextuels de CamemBERT | 03_5 | #6 | ☐ |
 | J2 | Référence **zero-shot** (DistilCamemBERT ★) sur Allociné, puis sur les premiers appels annotés | 03_1 | #6 | ☐ |
 | J3 | **Fine-tuning de la polarité** : Allociné (facultatif) puis nos appels → `checkpoints/sentiment/polarity` | 03_1 | #6 | ☐ |
 | J3 | **Fine-tuning de l'émotion** → `checkpoints/sentiment/emotion` | 03_1 | #7 | ☐ |
