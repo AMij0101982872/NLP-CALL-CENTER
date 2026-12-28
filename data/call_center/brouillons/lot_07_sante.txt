@@ -40,7 +40,7 @@ A: Mutuelle Alizé, Julien, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Julien=PE
 C: Bonjour, mon dentiste me propose une couronne à 800 euros, combien vous remboursez ? || 0 inq inf || couronne=PRODUIT ; 800 euros=MONTANT
 A: Envoyez-nous le devis, mais avec votre formule, comptez environ 350 euros de remboursement. || 0 neu || 350 euros=MONTANT
 C: Donc il me reste 450 euros à payer ? || - inq inf || 450 euros=MONTANT
-A: Oui, à peu près. Il existe aussi une couronne du panier 100 % santé, sans reste à charge. || 0 neu || 100 %=MONTANT
+A: Oui, à peu près. Il existe aussi une couronne du panier 100 % santé, sans reste à charge. || 0 neu
 C: Ah bon ? C'est moins bien ? || 0 inq inf
 A: Elle est en métal pour les dents du fond, c'est à voir avec votre dentiste. || 0 neu
 C: Merci, je vais lui en parler. || + neu sal
@@ -88,7 +88,7 @@ Q: Quel document faut-il envoyer ? => l'attestation de la mutuelle de votre empl
 === c128 | santé | consultation psychologue | résolu
 A: Mutuelle Alizé, Hélène, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Hélène=PER
 C: Bonjour, est-ce que les séances de psychologue sont remboursées ? || 0 neu inf
-A: Oui, votre formule rembourse quatre séances par an, à 30 euros chacune. || 0 neu || quatre séances=MONTANT ; 30 euros=MONTANT
+A: Oui, votre formule rembourse quatre séances par an, à 30 euros chacune. || 0 neu || 30 euros=MONTANT
 C: Il faut une ordonnance ? || 0 neu inf
 A: Non, une simple facture du psychologue suffit. || 0 neu
 C: Très bien, c'est plus simple que je pensais. Merci. || + sat sal
@@ -98,7 +98,7 @@ Q: Que faut-il fournir ? => une simple facture du psychologue
 
 === c129 | santé | prise en charge hôpital | partiel
 A: Mutuelle Alizé, Mickaël, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Mickaël=PER
-C: Bonjour, je me fais opérer du genou le 5 mars, je voudrais une prise en charge pour la chambre seule. || 0 neu inf || genou=PRODUIT ; le 5 mars=DATE
+C: Bonjour, je me fais opérer du genou le 5 mars, je voudrais une prise en charge pour la chambre seule. || 0 neu inf || le 5 mars=DATE
 A: Votre formule couvre la chambre seule à 50 euros par nuit. || 0 neu || 50 euros=MONTANT
 C: La clinique la facture 90 euros. || 0 inq inf || 90 euros=MONTANT
 A: Il vous restera donc 40 euros par nuit à payer. || 0 neu || 40 euros=MONTANT
@@ -123,7 +123,7 @@ Q: Le client a-t-il donné ses informations ? => je ne lui ai rien donné
 === c131 | santé | audition | résolu
 A: Mutuelle Alizé, Nadège, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Nadège=PER
 C: Bonjour, ma mère a besoin d'appareils auditifs, c'est remboursé ? || 0 neu inf || appareils auditifs=PRODUIT
-A: Oui, avec le 100 % santé, certains appareils sont entièrement remboursés. || + neu || 100 %=MONTANT
+A: Oui, avec le 100 % santé, certains appareils sont entièrement remboursés. || + neu
 C: Entièrement ? Sans rien payer ? || + sat inf
 A: Exactement, pour les modèles de la classe 1. Son audioprothésiste pourra les lui proposer. || 0 neu
 C: C'est formidable, elle hésitait à cause du prix. Merci ! || + sat sal
