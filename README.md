@@ -181,8 +181,10 @@ fonctionne donc dès le premier jour : tant que les modèles fine-tunés n'exist
 
 Le **jeu « centre d'appels »** (`01_2`) suit le protocole **« entraîner sur du synthétique, tester sur du réel »** :
 160 appels synthétiques en 8 domaines (dont un lot de cas difficiles : ironie, double négation, politesse et colère),
-pré-annotés puis relus par l'équipe, servent à l'entraînement ; les 38 vrais appels d'Accueil UBS, annotés à la main
-par Ivan Junior (référence ; κ de Cohen sur une partie annotée par un 2ᵉ membre), servent au test final. Le découpage train/val se fait **par appel**,
+pré-annotés puis relus par l'équipe, servent à l'entraînement ; les 38 vrais appels d'Accueil UBS, annotés
+par **Claude (IA)** à la demande de l'équipe (κ de Cohen avec un humain sur une partie, si possible), servent au test final.
+⚠️ Les données d'entraînement et les étiquettes du test viennent de la même IA : le test UBS évalue la robustesse sur de **vrais textes oraux**,
+mais pas l'accord avec des annotateurs humains. Le découpage train/val se fait **par appel**,
 pour éviter les fuites de données.
 
 📁 Les données ne sont pas versionnées, **sauf `data/call_center/`** (texte léger, relu en pull request) : `data/` en local, `/content/drive/MyDrive/VoiceMind/data` sur Colab.
@@ -238,6 +240,7 @@ Il y a deux types de notebooks :
 | `01_1_exploration_datasets` | 🧪 | Chargement et statistiques des corpus publics | 01_3 |
 | `01_2_jeu_centre_appels` | 🧪 | Schéma JSONL, guide d'annotation, κ de Cohen | 01_3 |
 | `01_3_chargement_donnees` | 📚 | `load_public_dataset`, `load_calls`, `split_by_call`, `turns_to_examples`, `format_conversation` | 00_1 |
+| `01_4_annotation_rapide` | 🧪 | Outil d'annotation d'Accueil UBS au clavier (codes courts, reprise automatique) | 00_1 |
 | **02_transcription** | | | |
 | `02_1_transcription_whisper` | 📚 | `load_audio` (rééchantillonnage), `transcribe`, `word_error_rate` | 00_1 |
 | `02_2_separation_locuteurs` | 📚 | `transcribe_call` : canaux / pyannote / alternance, `merge_into_turns` | 02_1 |
@@ -428,7 +431,7 @@ Objectif : **une semaine**. Détails dans [docs/ROADMAP.md](docs/ROADMAP.md) ; t
 | **Ivan Junior** | 💬 Lot 2 : Compréhension | Sentiments, émotions, intentions, baseline TF-IDF, expériences, interprétabilité | 03_0 (§ sentiments, intentions), 03_1, 03_2, 03_4, 03_5, 06_1, 06_2 | Stevy |
 | **Stevy** | 📚 Lot 3 : Données, entités et génération | Corpus, coordination de l'annotation, entités, résumé, Q/R | 01_*, 03_0 (§ entités), 03_3, 04_* | Traoré |
 
-**En commun :** relecture des 160 appels synthétiques, annotation d'Accueil UBS (Ivan Junior : les 339 répliques, référence du test réel ; Stevy ou Traoré : une partie, seul, pour le κ de Cohen), rédaction du rapport (chacun sa partie) et soutenance.
+**En commun :** relecture des 160 appels synthétiques, annotation d'Accueil UBS (référence annotée par Claude ; un membre annote une partie, seul, pour le κ de Cohen IA / humain), rédaction du rapport (chacun sa partie) et soutenance.
 
 Encadrante : _à compléter_ · Établissement : HESTIM · Année universitaire : 2026–2027
 
