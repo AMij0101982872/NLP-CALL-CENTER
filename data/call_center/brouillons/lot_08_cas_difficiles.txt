@@ -119,10 +119,10 @@ Q: Qui le client a-t-il appelé ? => la mutuelle Alizé
 
 === c151 | télécom | client pressé | résolu
 A: Néolia Télécom, Sarah, bonjour. || 0 neu || Néolia Télécom=ORG ; Sarah=PER
-C: Oui, vite, mon code PIN est bloqué, il me faut le code PUK. || 0 fru pan || code PIN=PRODUIT ; code PUK=PRODUIT
+C: Oui, vite, mon code PIN est bloqué, il me faut le code PUK. || 0 fru pan
 A: Bien sûr. Votre nom et votre date de naissance ? || 0 neu
 C: Moreau, Kevin, 3 avril 1990. || 0 neu ide || Moreau=PER ; Kevin=PER ; 3 avril 1990=DATE
-A: Merci. Votre code PUK est le 4 8 1 9 2 7 3 5. || 0 neu || code PUK=PRODUIT
+A: Merci. Votre code PUK est le 4 8 1 9 2 7 3 5. || 0 neu
 C: Parfait, merci, au revoir. || + neu sal
 R: Le client pressé a bloqué son code PIN et demande son code PUK. Après vérification de son identité, l'agente le lui communique.
 Q: Quel code le client demande-t-il ? => le code PUK

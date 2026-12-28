@@ -7,6 +7,22 @@ d'un coup, puis l'écrire dans la grille.
 
 **À faire :** Ivan Junior et Traoré, répondez dans la pull request ou complétez la ligne « Décision » de chaque point (A à F).
 
+## Application (Stevy, 2026-12-28) : étape 1 du plan de F faite
+
+| Point | Appliqué | Où |
+|---|---|---|
+| A | 13 pourcentages retirés des entités | lots 2, 3, 4, 5, 6, 7 |
+| B | 6 âges retirés (85, 16, 25, 80, 67, 70 ans) ; les durées (« client depuis quinze ans », « prêt sur 25 ans ») restent DATE | lots 2, 3, 4, 6, 7 |
+| C, D | règles écrites dans la grille, aucune étiquette modifiée | 01_2 §3 |
+| E | 4 codes retirés (RIO, PIN, PUK ×2) ; définition de PRODUIT ajoutée | lots 1, 8 ; 01_2 §3 ; `brouillons/FORMAT.md` |
+| F | `split_by_call` stratifié par lot (graine 42) : 16 appels de train, 2 de validation et 2 de test par lot | 01_3 (+ test) ; champ `lot` ajouté à `calls.jsonl` (01_2) |
+
+`calls.jsonl` a été régénéré. Contrôle par rapport à l'ancienne version : **0 étiquette de polarité, d'émotion ou d'intention modifiée**,
+30 entités retirées (les 7 erreurs des lots 7 et 8, plus les 23 cas A, B et E), `accueil_ubs.jsonl` identique.
+Nouveau découpage : train 128 appels (972 répliques), validation 16 (116), test 16 (126), chaque lot représenté 2 fois en validation et 2 fois en test.
+
+**Prochaine étape (Ivan Junior) :** relancer 03_4, 03_1, 03_2 puis 06_1 avec `RETRAIN = True`.
+
 ---
 
 ## A. Les pourcentages sont-ils des MONTANT ? (13 cas)
