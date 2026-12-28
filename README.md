@@ -181,8 +181,8 @@ fonctionne donc dès le premier jour : tant que les modèles fine-tunés n'exist
 
 Le **jeu « centre d'appels »** (`01_2`) suit le protocole **« entraîner sur du synthétique, tester sur du réel »** :
 160 appels synthétiques en 8 domaines (dont un lot de cas difficiles : ironie, double négation, politesse et colère),
-pré-annotés puis relus par l'équipe, servent à l'entraînement ; les 38 vrais appels d'Accueil UBS, annotés indépendamment
-par les 3 membres (vote majoritaire, κ de Cohen), servent au test final. Le découpage train/val se fait **par appel**,
+pré-annotés puis relus par l'équipe, servent à l'entraînement ; les 38 vrais appels d'Accueil UBS, annotés à la main
+par Ivan Junior (référence ; κ de Cohen sur une partie annotée par un 2ᵉ membre), servent au test final. Le découpage train/val se fait **par appel**,
 pour éviter les fuites de données.
 
 📁 Les données ne sont pas versionnées, **sauf `data/call_center/`** (texte léger, relu en pull request) : `data/` en local, `/content/drive/MyDrive/VoiceMind/data` sur Colab.
@@ -428,7 +428,7 @@ Objectif : **une semaine**. Détails dans [docs/ROADMAP.md](docs/ROADMAP.md) ; t
 | **Ivan Junior** | 💬 Lot 2 : Compréhension | Sentiments, émotions, intentions, baseline TF-IDF, expériences, interprétabilité | 03_0 (§ sentiments, intentions), 03_1, 03_2, 03_4, 03_5, 06_1, 06_2 | Stevy |
 | **Stevy** | 📚 Lot 3 : Données, entités et génération | Corpus, coordination de l'annotation, entités, résumé, Q/R | 01_*, 03_0 (§ entités), 03_3, 04_* | Traoré |
 
-**En commun :** relecture des 160 appels synthétiques, annotation indépendante des 339 répliques d'Accueil UBS (test réel et κ de Cohen), rédaction du rapport (chacun sa partie) et soutenance.
+**En commun :** relecture des 160 appels synthétiques, annotation d'Accueil UBS (Ivan Junior : les 339 répliques, référence du test réel ; Stevy ou Traoré : une partie, seul, pour le κ de Cohen), rédaction du rapport (chacun sa partie) et soutenance.
 
 Encadrante : _à compléter_ · Établissement : HESTIM · Année universitaire : 2026–2027
 
