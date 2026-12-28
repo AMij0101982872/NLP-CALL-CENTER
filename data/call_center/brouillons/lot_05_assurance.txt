@@ -94,10 +94,10 @@ Q: Le bris de glace a-t-il une franchise ? => sans franchise
 
 === c088 | assurance | augmentation de prime | partiel
 A: Assurances Méridien, Philippe, bonjour. || 0 neu || Assurances Méridien=ORG ; Philippe=PER
-C: Bonjour, ma cotisation auto augmente de 15 %, alors que je n'ai eu aucun accident. || - fru rec || 15 %=MONTANT
+C: Bonjour, ma cotisation auto augmente de 15 %, alors que je n'ai eu aucun accident. || - fru rec
 A: L'augmentation est générale, liée au coût des réparations. || 0 neu
 C: Je suis chez vous depuis douze ans, sans aucun sinistre. || - fru rec || douze ans=DATE
-A: Je peux appliquer une remise fidélité de 8 %, ce qui limite la hausse. || 0 neu || 8 %=MONTANT
+A: Je peux appliquer une remise fidélité de 8 %, ce qui limite la hausse. || 0 neu
 C: Ça fait quand même une hausse. Je vais comparer avec d'autres assureurs. || - fru res
 A: Je comprends. Si vous voulez, je vous envoie le détail par mail. || 0 neu
 C: Oui, envoyez-le, je verrai. || 0 neu sal
@@ -199,7 +199,7 @@ Q: Depuis quand le numéro n'est-il plus valable ? => depuis un an
 === c096 | assurance | animal | résolu
 A: Assurances Méridien, Élodie, bonjour. || 0 neu || Assurances Méridien=ORG ; Élodie=PER
 C: Bonjour, mon chien a été opéré, je voudrais savoir ce qui est remboursé. || 0 inq rem
-A: Votre assurance animaux rembourse 80 % des frais vétérinaires, jusqu'à 1 500 euros par an. || 0 neu || 80 %=MONTANT ; 1 500 euros=MONTANT
+A: Votre assurance animaux rembourse 80 % des frais vétérinaires, jusqu'à 1 500 euros par an. || 0 neu || 1 500 euros=MONTANT
 C: L'opération a coûté 900 euros. || 0 neu ide || 900 euros=MONTANT
 A: Vous serez donc remboursée de 720 euros. Envoyez-nous la facture du vétérinaire. || + neu || 720 euros=MONTANT
 C: Super, ça aide beaucoup. Il va mieux maintenant, heureusement. || + sat inf

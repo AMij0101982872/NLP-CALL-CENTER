@@ -156,7 +156,7 @@ Q: Quand le prélèvement a-t-il été refusé ? => 10 mars
 
 === c033 | énergie | démarchage abusif | escaladé
 A: Énergis, service clients, Aurélien, bonjour. || 0 neu || Énergis=ORG ; Aurélien=PER
-C: Bonjour, un vendeur est venu chez ma mère de 85 ans et lui a fait signer un contrat chez vous. || - col rec || 85 ans=DATE
+C: Bonjour, un vendeur est venu chez ma mère de 85 ans et lui a fait signer un contrat chez vous. || - col rec
 A: Je suis désolé. Le contrat a été signé quand ? || 0 neu
 C: Avant-hier. Elle n'a rien compris, elle était déjà chez un autre fournisseur. || - col rec || Avant-hier=DATE
 A: Elle est encore dans le délai de rétractation de quatorze jours. Je l'annule tout de suite. || + neu || quatorze jours=DATE
@@ -170,7 +170,7 @@ Q: Quel est le délai de rétractation ? => quatorze jours
 === c034 | énergie | information tarifs | résolu
 A: Énergis, Hélène, bonjour. || 0 neu || Énergis=ORG ; Hélène=PER
 C: Bonjour, j'ai entendu que les prix de l'électricité allaient augmenter, c'est vrai ? || 0 inq inf
-A: Oui, le tarif augmente de 4 % au 1er février. || 0 neu || 4 %=MONTANT ; 1er février=DATE
+A: Oui, le tarif augmente de 4 % au 1er février. || 0 neu || 1er février=DATE
 C: Ça va faire combien pour moi, à peu près ? || 0 inq inf
 A: Pour votre consommation, environ 3 euros de plus par mois. || 0 neu || 3 euros=MONTANT
 C: Ah, ça va, je pensais que ce serait pire. || + sat inf
@@ -196,7 +196,7 @@ Q: Qu'envoie l'agent en attendant ? => un chauffage d'appoint
 === c036 | énergie | mensualité | résolu
 A: Énergis, Marine, bonjour. || 0 neu || Énergis=ORG ; Marine=PER
 C: Bonjour, je voudrais baisser ma mensualité, je paie 110 euros et je consomme moins. || 0 neu mod || 110 euros=MONTANT
-A: Je regarde votre consommation réelle… Vous avez raison, elle a baissé de 30 %. || 0 neu || 30 %=MONTANT
+A: Je regarde votre consommation réelle… Vous avez raison, elle a baissé de 30 %. || 0 neu
 C: Oui, j'ai changé mes fenêtres l'an dernier. || 0 neu inf || l'an dernier=DATE
 A: Je peux passer votre mensualité à 80 euros dès le mois prochain. || + neu || 80 euros=MONTANT ; le mois prochain=DATE
 C: Parfait, c'est exactement ce que j'espérais. || + sat mod

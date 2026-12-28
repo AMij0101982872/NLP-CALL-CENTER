@@ -133,7 +133,7 @@ Q: Qui pourra proposer les appareils ? => Son audioprothésiste
 
 === c132 | santé | cotisation | non résolu
 A: Mutuelle Alizé, Gérard, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Gérard=PER
-C: Bonjour, ma cotisation passe de 85 à 110 euros, parce que j'ai eu 70 ans. || - col rec || 85=MONTANT ; 110 euros=MONTANT ; 70 ans=DATE
+C: Bonjour, ma cotisation passe de 85 à 110 euros, parce que j'ai eu 70 ans. || - col rec || 85=MONTANT ; 110 euros=MONTANT
 A: Oui, les tarifs évoluent avec l'âge, car les dépenses de santé augmentent. || 0 neu
 C: Donc on punit les vieux. 25 euros de plus par mois, avec ma petite retraite ! || - col rec || 25 euros=MONTANT
 A: Je peux vous proposer une formule plus légère, à 92 euros. || 0 neu || 92 euros=MONTANT
@@ -158,7 +158,7 @@ Q: Combien de séances reste-t-il ? => deux séances sur les trois prévues
 === c134 | santé | dépassement d'honoraires | partiel
 A: Mutuelle Alizé, Anaïs, bonjour. || 0 neu || Mutuelle Alizé=ORG ; Anaïs=PER
 C: Bonjour, mon spécialiste m'a fait payer 120 euros et je n'ai été remboursée que de 45. || - fru rem || 120 euros=MONTANT ; 45=MONTANT
-A: Votre spécialiste pratique des dépassements d'honoraires, couverts à 100 % du tarif de base seulement. || 0 neu || 100 %=MONTANT
+A: Votre spécialiste pratique des dépassements d'honoraires, couverts à 100 % du tarif de base seulement. || 0 neu
 C: Je ne comprends rien à ces pourcentages. || - fru inf
 A: Pour faire simple : au-delà de 50 euros environ, ce n'est plus remboursé avec votre formule. || 0 neu || 50 euros=MONTANT
 C: Donc je dois changer de médecin ? || 0 inq inf
