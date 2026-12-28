@@ -1,11 +1,11 @@
 # Décisions d'annotation à trancher (brouillons synthétiques)
 
-Relecture des lots 7 (santé) et 8 (cas difficiles) par Stevy, le 2026-12-28. Pendant cette relecture, 5 choix d'annotation sont apparus.
+Relecture des lots 7 (santé) et 8 (cas difficiles) par Stevy, le 2026-12-28. Pendant cette relecture, 5 choix d'annotation sont apparus (A à E), plus une question sur le découpage (F).
 Ils reviennent **dans les 8 lots** et la grille (01_2 §3) ne les tranche pas, ou les tranche autrement.
 Corriger un seul lot rendrait le corpus incohérent. Il faut donc **décider ensemble**, appliquer la règle aux 8 lots
 d'un coup, puis l'écrire dans la grille.
 
-**À faire :** Ivan Junior et Traoré, répondez dans la pull request ou complétez la ligne « Décision » de chaque point (A à E).
+**À faire :** Ivan Junior et Traoré, répondez dans la pull request ou complétez la ligne « Décision » de chaque point (A à F).
 
 ---
 
@@ -47,6 +47,24 @@ d'un coup, puis l'écrire dans la grille.
 - La grille ne définit pas PRODUIT. Dans le reste du corpus, PRODUIT désigne ce que l'entreprise vend ou couvre :
   box, carte SIM, lunettes, canapé, livret A. Un code est une information, comme un mot de passe : on ne l'achète pas.
 - Proposition : retirer les codes, et définir PRODUIT dans la grille (« bien ou service vendu, loué ou assuré par l'entreprise »).
+- Décision :
+
+## F. Faut-il stratifier le découpage train / val / test ? (03_1, 03_2, 03_4)
+
+`split_by_call(calls)` (01_3, graine 42, 80 / 10 / 10) mélange les appels au hasard. Sur les 160 appels, cela donne :
+
+| Ensemble | Appels | Répliques | Domaines absents | Cas difficiles (lot 8) |
+|---|---|---|---|---|
+| Train | 128 | 972 | aucun | 15 |
+| Validation | 16 | 120 | aucun | 5 (c147, c151, c153, c154, c159) |
+| Test | 16 | 122 | **assurance** | **0** |
+
+- Problème : le test synthétique ne contient ni assurance ni aucun cas difficile (ironie, sarcasme, double négation).
+  Son score ne dit donc rien de la gestion de ces pièges, alors que c'est l'un des arguments du projet en faveur de CamemBERT face au TF-IDF.
+- Proposition : un découpage **stratifié par lot**, avec 2 appels de chaque lot en validation et 2 en test (16 / 16, le reste en train).
+  Le test garde la même taille, mais couvre les 8 lots, dont 2 cas difficiles.
+- Coût : les scores déjà obtenus en 03_1, 03_2 et 03_4 changent. Il faut réentraîner une fois, de préférence après les décisions A à E
+  et la régénération de `calls.jsonl`, pour ne réentraîner qu'une fois.
 - Décision :
 
 ---
