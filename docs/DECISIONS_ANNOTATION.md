@@ -1,11 +1,11 @@
 # Décisions d'annotation à trancher (brouillons synthétiques)
 
-Relecture du lot 7 (santé) par Stevy, le 2026-12-28. Pendant cette relecture, 4 choix d'annotation sont apparus.
+Relecture des lots 7 (santé) et 8 (cas difficiles) par Stevy, le 2026-12-28. Pendant cette relecture, 5 choix d'annotation sont apparus.
 Ils reviennent **dans les 8 lots** et la grille (01_2 §3) ne les tranche pas, ou les tranche autrement.
 Corriger un seul lot rendrait le corpus incohérent. Il faut donc **décider ensemble**, appliquer la règle aux 8 lots
 d'un coup, puis l'écrire dans la grille.
 
-**À faire :** Ivan Junior et Traoré, répondez dans la pull request ou complétez la ligne « Décision » de chaque point.
+**À faire :** Ivan Junior et Traoré, répondez dans la pull request ou complétez la ligne « Décision » de chaque point (A à E).
 
 ---
 
@@ -41,6 +41,14 @@ d'un coup, puis l'écrire dans la grille.
 - Proposition : garder la pratique actuelle et l'écrire dans la grille, ou passer les répliques d'agent en `0` sauf émotion explicite (« Toutes mes félicitations ! »).
 - Décision :
 
+## E. Un code (PIN, PUK, RIO) est-il un PRODUIT ? (3 cas)
+
+- Exemples : `code PIN=PRODUIT ; code PUK=PRODUIT` (lot 8, c151), `code RIO=PRODUIT` (lot 1).
+- La grille ne définit pas PRODUIT. Dans le reste du corpus, PRODUIT désigne ce que l'entreprise vend ou couvre :
+  box, carte SIM, lunettes, canapé, livret A. Un code est une information, comme un mot de passe : on ne l'achète pas.
+- Proposition : retirer les codes, et définir PRODUIT dans la grille (« bien ou service vendu, loué ou assuré par l'entreprise »).
+- Décision :
+
 ---
 
 ## Corrections déjà faites (lot 7, erreurs nettes)
@@ -51,5 +59,14 @@ d'un coup, puis l'écrire dans la grille.
 | c128 | `quatre séances=MONTANT ; 30 euros=MONTANT` | `30 euros=MONTANT` | un nombre de séances n'est pas de l'argent |
 | c129 | `genou=PRODUIT ; le 5 mars=DATE` | `le 5 mars=DATE` | partie du corps, pas un produit |
 | c131 | `100 %=MONTANT` (« le 100 % santé ») | entité retirée | nom d'un dispositif |
+
+## Corrections déjà faites (lot 8, erreurs nettes)
+
+Les pièges du lot 8 (ironie, sarcasme, double négation, politesse avec colère, mots négatifs sans plainte) sont bien annotés.
+
+| Appel | Avant | Après | Raison |
+|---|---|---|---|
+| c152 | `12 kVA=PRODUIT ; 6=PRODUIT` | entités retirées | une puissance électrique est une mesure, pas un produit |
+| c153 | `rouge=PRODUIT` | entité retirée | une couleur ; le produit est la robe |
 
 `calls.jsonl` n'est pas encore régénéré. Il le sera en réexécutant 01_2 une fois les décisions A à D appliquées.

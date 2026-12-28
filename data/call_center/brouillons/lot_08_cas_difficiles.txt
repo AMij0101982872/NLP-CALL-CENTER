@@ -132,7 +132,7 @@ Q: Quelle est la date de naissance du client ? => 3 avril 1990
 A: Énergis, Romain, bonjour. || 0 neu || Énergis=ORG ; Romain=PER
 C: Bonjour. Je vous informe que si ma facture n'est pas corrigée avant vendredi, je saisirai le médiateur de l'énergie. || - col rec || vendredi=DATE ; médiateur de l'énergie=ORG
 A: Je comprends. Quel est le problème sur votre facture ? || 0 neu
-C: Vous me facturez un abonnement de 12 kVA alors que j'ai un compteur de 6. || - fru rec || 12 kVA=PRODUIT ; 6=PRODUIT
+C: Vous me facturez un abonnement de 12 kVA alors que j'ai un compteur de 6. || - fru rec
 A: Effectivement, c'est une erreur. Je corrige et je calcule le trop-perçu depuis l'ouverture du contrat. || 0 neu
 C: Depuis deux ans, donc. Je veux le remboursement intégral. || - fru rem || deux ans=DATE
 A: Je transmets la demande au service facturation pour un remboursement sur toute la période. || 0 neu
@@ -145,7 +145,7 @@ Q: Qui le client menace-t-il de saisir ? => le médiateur de l'énergie
 A: ShopExpress, Baptiste, bonjour. || 0 neu || ShopExpress=ORG ; Baptiste=PER
 C: Bonjour ! Je suis ravie, ma robe est superbe, elle tombe parfaitement. || + sat inf || robe=PRODUIT
 A: Super, ça fait plaisir ! Que puis-je faire pour vous ? || + sat
-C: Je voudrais savoir si elle existe en rouge, pour ma sœur. || 0 neu inf || rouge=PRODUIT
+C: Je voudrais savoir si elle existe en rouge, pour ma sœur. || 0 neu inf
 A: Oui, en rouge, en taille 38 et 40. || 0 neu
 C: Parfait, elle fait du 40. Je la commande tout de suite. || + sat cmd
 A: Avec votre code fidélité, la livraison sera offerte. || + neu
