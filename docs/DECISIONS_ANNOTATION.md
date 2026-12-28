@@ -15,14 +15,16 @@ d'un coup, puis l'écrire dans la grille.
 - Problème : la regex `AMOUNT_RE` (03_0) ne reconnaît que les devises (euros, €, EUR, dirhams, DH, MAD). Elle ne trouvera
   **jamais** ces pourcentages, ce qui fait 13 faux négatifs inévitables dans l'évaluation NER (03_3).
 - **Proposition (Stevy) :** retirer les pourcentages des entités dans les 8 lots. Une somme d'argent reste MONTANT.
-- Décision :
+- Décision : **d'accord avec la proposition** (Ivan Junior, 2026-12-28). On retire les pourcentages des entités dans les 8 lots ;
+  MONTANT = une somme d'argent avec sa devise. Sans effet sur les modèles de sentiment et d'intention.
 
 ## B. Les âges sont-ils des DATE ? (environ 6 cas)
 
 - Exemples : `85 ans=DATE` (lot 2), `16 ans=DATE` (lot 3), `80 ans=DATE` (lot 4), `67 ans=DATE` (lot 6), `70 ans=DATE` (lot 7, c132).
 - La grille dit : « les durées et les heures comptent comme DATE ». Elle ne parle pas des âges. Un âge n'est ni un moment ni une durée d'attente.
 - Proposition : retirer les âges, ou bien écrire dans la grille que l'âge compte comme DATE.
-- Décision :
+- Décision : **retirer les âges** (Ivan Junior, 2026-12-28). Un âge n'est ni un moment ni une durée ; la grille reste simple :
+  DATE = une date, une heure ou une durée.
 
 ## C. Peut-on écrire `0 fru` (polarité neutre et émotion frustration) ? (18 cas)
 
@@ -30,7 +32,10 @@ d'un coup, puis l'écrire dans la grille.
   « la pharmacie refuse ma carte de mutuelle » `0 fru pan` (lot 7, c122).
 - Le corpus l'utilise pour une « petite gêne dite calmement ». Pourtant, la grille donne « Ma facture est fausse » = **négatif**.
 - Proposition : soit passer ces répliques en `- fru`, soit écrire dans la grille que `0 fru` est permis pour un problème signalé calmement.
-- Décision :
+- Décision : **garder `0 fru` et l'écrire dans la grille** (Ivan Junior, 2026-12-28) : « un problème signalé **calmement** = polarité `0` ;
+  l'émotion `frustration` note la gêne ». La polarité mesure le **ton**, l'émotion le **ressenti** : les deux axes peuvent diverger.
+  Raison pratique : changer ces 18 étiquettes oblige à réentraîner la polarité et l'émotion (03_1) et à refaire 06_1 (2 à 3 h de CPU)
+  à une semaine de la remise. L'exemple de la grille « Ma facture est fausse » reste négatif quand le client se plaint.
 
 ## D. L'agent qui annonce une mauvaise nouvelle est-il négatif ? (22 cas `-`, 97 cas `+`)
 
@@ -39,7 +44,10 @@ d'un coup, puis l'écrire dans la grille.
 - La grille dit : la polarité est « l'attitude exprimée par le locuteur, pas le sujet ». Un agent calme qui annonce un refus serait donc plutôt `0`.
   Aujourd'hui, le corpus fait suivre le ton de l'agent à la nouvelle annoncée, dans les deux sens (`-` et `+`).
 - Proposition : garder la pratique actuelle et l'écrire dans la grille, ou passer les répliques d'agent en `0` sauf émotion explicite (« Toutes mes félicitations ! »).
-- Décision :
+- Décision : **garder la pratique actuelle et l'écrire dans la grille** (Ivan Junior, 2026-12-28) : « pour l'agent, la polarité suit le ton
+  de ce qu'il annonce : `-` pour un refus ou une mauvaise nouvelle (« malheureusement… »), `+` pour une solution ou une bonne nouvelle ».
+  Raisons : 119 répliques concernées (22 `-`, 97 `+`), donc tout le modèle de polarité à réentraîner ; la référence d'Accueil UBS
+  (annotée par Claude) suit la même logique pour l'agent (une politesse chaleureuse y est notée `+`). On le signale comme **limite** dans le rapport (écart avec la définition « attitude, pas sujet »).
 
 ## E. Un code (PIN, PUK, RIO) est-il un PRODUIT ? (3 cas)
 
@@ -47,7 +55,9 @@ d'un coup, puis l'écrire dans la grille.
 - La grille ne définit pas PRODUIT. Dans le reste du corpus, PRODUIT désigne ce que l'entreprise vend ou couvre :
   box, carte SIM, lunettes, canapé, livret A. Un code est une information, comme un mot de passe : on ne l'achète pas.
 - Proposition : retirer les codes, et définir PRODUIT dans la grille (« bien ou service vendu, loué ou assuré par l'entreprise »).
-- Décision :
+- Décision : **d'accord avec la proposition** (Ivan Junior, 2026-12-28) : retirer les codes et ajouter la définition de PRODUIT à la grille.
+
+> **Avis de Traoré** sur A à E : _à compléter._
 
 ---
 

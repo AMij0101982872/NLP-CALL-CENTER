@@ -77,17 +77,17 @@ Une tâche n'est cochée que si **les 5 conditions** sont remplies :
 ### Tâches
 | Jour | Tâche | Notebook | Issue | Fait |
 |---|---|---|---|---|
-| J1 | Baseline TF-IDF + régression logistique sur **Allociné** (lien avec les TP 2 et 3) | 03_4 | #10 | ☐ |
-| J1 | Comprendre la tokenisation en sous-mots et les embeddings contextuels de CamemBERT | 03_5 | #6 | ☐ |
-| J2 | Référence **zero-shot** (DistilCamemBERT ★) sur Allociné, puis sur les premiers appels annotés | 03_1 | #6 | ☐ |
-| J3 | **Fine-tuning de la polarité** : Allociné (facultatif) puis nos appels → `checkpoints/sentiment/polarity` | 03_1 | #6 | ☐ |
-| J3 | **Fine-tuning de l'émotion** → `checkpoints/sentiment/emotion` | 03_1 | #7 | ☐ |
-| J4 | Courbe de sentiment et score global sur les appels de test (figure pour le rapport) | 03_1 | #7 | ☐ |
-| J4 | **Fine-tuning des intentions** → `checkpoints/intent/camembert` | 03_2 | #8 | ☐ |
-| J4 | Baseline TF-IDF sur nos appels (polarité + intentions) | 03_4 | #10 | ☐ |
+| J1 | Baseline TF-IDF + régression logistique sur **Allociné** (lien avec les TP 2 et 3) | 03_4 | #10 | ✅ |
+| J1 | Comprendre la tokenisation en sous-mots et les embeddings contextuels de CamemBERT | 03_5 | #6 | ✅ |
+| J2 | Référence **zero-shot** (DistilCamemBERT ★) sur Allociné, puis sur les premiers appels annotés | 03_1 | #6 | ✅ |
+| J3 | **Fine-tuning de la polarité** : Allociné (facultatif) puis nos appels → `checkpoints/sentiment/polarity` | 03_1 | #6 | ✅ |
+| J3 | **Fine-tuning de l'émotion** → `checkpoints/sentiment/emotion` | 03_1 | #7 | ✅ |
+| J4 | Courbe de sentiment et score global sur les appels de test (figure pour le rapport) | 03_1 | #7 | ✅ |
+| J4 | **Fine-tuning des intentions** → `checkpoints/intent/camembert` | 03_2 | #8 | ✅ |
+| J4 | Baseline TF-IDF sur nos appels (polarité + intentions) | 03_4 | #10 | ✅ |
 | J5 | Expériences : zero-shot vs fine-tuné, avec / sans contexte, TF-IDF vs CamemBERT | 06_1 | #14 | ☐ |
 | J6 | Cartes d'attention (négation, ironie) + typologie des erreurs | 06_2 | #15 | ☐ |
-| J6 | Évaluation finale sur le jeu de test (**une seule fois**) : F1 macro, matrices de confusion | 03_1, 03_2 | #6–#8 | ☐ |
+| J6 | Évaluation finale sur le jeu de test (**une seule fois**) : F1 macro, matrices de confusion | 03_1, 03_2 | #6–#8 | ✅ |
 
 ### Ce que tu fournis aux autres
 - **J3–J4 → Traoré :** les modèles fine-tunés dans `checkpoints/` (sur le Drive partagé), utilisés par le pipeline.
