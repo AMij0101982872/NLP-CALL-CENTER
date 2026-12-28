@@ -21,7 +21,8 @@ d'un coup, puis l'écrire dans la grille.
 30 entités retirées (les 7 erreurs des lots 7 et 8, plus les 23 cas A, B et E), `accueil_ubs.jsonl` identique.
 Nouveau découpage : train 128 appels (972 répliques), validation 16 (116), test 16 (126), chaque lot représenté 2 fois en validation et 2 fois en test.
 
-**Prochaine étape (Ivan Junior) :** relancer 03_4, 03_1, 03_2 puis 06_1 avec `RETRAIN = True`.
+**Prochaine étape (Ivan Junior) :** ~~relancer 03_4, 03_1, 03_2 puis 06_1 avec `RETRAIN = True`~~ → **pas de réentraînement**,
+voir « Mise à jour de F » plus bas.
 
 ---
 
@@ -101,6 +102,18 @@ Nouveau découpage : train 128 appels (972 répliques), validation 16 (116), tes
   3. Traoré attend les nouveaux checkpoints avant de brancher le pipeline (05_1).
 
 > **Avis de Traoré** sur F : _à compléter._
+
+**Mise à jour de F (Ivan Junior, 2026-12-28) : on garde les modèles actuels, sans réentraînement.**
+Le réentraînement complet prend environ 5 h sur CPU, trop long à ce stade du projet.
+- Les modèles de `checkpoints/` (polarité, émotion, intentions, variantes de 06_1) restent ceux entraînés avec l'**ancien découpage**
+  (mélange simple, graine 42). Les résultats de 03_1, 03_2, 03_4, 06_1 et 06_2 restent ceux de cet ancien découpage.
+- ⚠️ **Ne pas relancer 03_1, 03_2, 06_1 ni 06_2 avec ces checkpoints** : `split_by_call` est maintenant stratifié, et
+  **14 des 16 appels du nouveau test étaient dans l'ancien entraînement**. Les scores seraient gonflés (le modèle aurait déjà vu les réponses).
+- Les résultats sur **Accueil UBS** (vrais appels) restent **valables** : ces appels n'ont jamais servi à l'entraînement, quel que soit le découpage.
+- **Limite à écrire dans le rapport :** le test synthétique (16 appels) ne contient ni appel d'assurance ni cas difficile du lot 8 ;
+  les pièges du lot 8 sont évalués à part, sur 5 appels de validation (06_2 § 2.2), ce qui est légèrement optimiste.
+- Le découpage stratifié reste dans 01_3 : il servira si l'équipe réentraîne plus tard (par exemple sur Colab, environ 45 min de GPU).
+- Traoré peut brancher les checkpoints actuels dans le pipeline (05_1).
 
 ---
 

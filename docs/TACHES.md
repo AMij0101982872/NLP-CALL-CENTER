@@ -85,8 +85,8 @@ Une tâche n'est cochée que si **les 5 conditions** sont remplies :
 | J4 | Courbe de sentiment et score global sur les appels de test (figure pour le rapport) | 03_1 | #7 | ✅ |
 | J4 | **Fine-tuning des intentions** → `checkpoints/intent/camembert` | 03_2 | #8 | ✅ |
 | J4 | Baseline TF-IDF sur nos appels (polarité + intentions) | 03_4 | #10 | ✅ |
-| J5 | Expériences : zero-shot vs fine-tuné, avec / sans contexte, TF-IDF vs CamemBERT | 06_1 | #14 | ☐ |
-| J6 | Cartes d'attention (négation, ironie) + typologie des erreurs | 06_2 | #15 | ☐ |
+| J5 | Expériences : zero-shot vs fine-tuné, avec / sans contexte, TF-IDF vs CamemBERT | 06_1 | #14 | ✅ |
+| J6 | Cartes d'attention (négation, ironie) + typologie des erreurs | 06_2 | #15 | ✅ |
 | J6 | Évaluation finale sur le jeu de test (**une seule fois**) : F1 macro, matrices de confusion | 03_1, 03_2 | #6–#8 | ✅ |
 
 ### Ce que tu fournis aux autres
