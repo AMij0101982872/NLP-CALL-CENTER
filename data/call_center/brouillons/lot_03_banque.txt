@@ -44,7 +44,7 @@ A: Bien sûr. Quels sont vos revenus mensuels à deux ? || 0 neu
 C: Environ 4 500 euros nets par mois. || 0 neu ide || 4 500 euros=MONTANT
 A: Sur 25 ans, vous pourriez emprunter environ 280 000 euros. || 0 neu || 25 ans=DATE ; 280 000 euros=MONTANT
 C: Et le taux, il est à combien en ce moment ? || 0 neu inf
-A: Autour de 3,4 %, mais il faut un rendez-vous pour une offre précise. || 0 neu || 3,4 %=MONTANT
+A: Autour de 3,4 %, mais il faut un rendez-vous pour une offre précise. || 0 neu
 C: D'accord, on va prendre rendez-vous. Merci. || + neu sal
 R: Un couple aux revenus de 4 500 euros par mois veut savoir combien emprunter pour une maison. Le conseiller estime environ 280 000 euros sur 25 ans à un taux d'environ 3,4 % et propose un rendez-vous.
 Q: Combien le couple pourrait-il emprunter ? => 280 000 euros
@@ -66,8 +66,8 @@ Q: Quand le service fraude rappellera-t-il ? => sous 24 heures
 
 === c046 | banque | ouverture de compte | résolu
 A: Banque Horizon, Margaux, bonjour. || 0 neu || Banque Horizon=ORG ; Margaux=PER
-C: Bonjour, je voudrais ouvrir un compte pour mon fils de 16 ans. || 0 neu mod || 16 ans=DATE
-A: Avec plaisir. Le compte jeune est gratuit jusqu'à 25 ans, avec une carte à autorisation systématique. || 0 neu || compte jeune=PRODUIT ; 25 ans=DATE
+C: Bonjour, je voudrais ouvrir un compte pour mon fils de 16 ans. || 0 neu mod
+A: Avec plaisir. Le compte jeune est gratuit jusqu'à 25 ans, avec une carte à autorisation systématique. || 0 neu || compte jeune=PRODUIT
 C: Ça veut dire qu'il ne peut pas être à découvert ? || 0 neu inf
 A: Exactement, chaque paiement est vérifié avant d'être accepté. || 0 neu
 C: Parfait, c'est ce que je voulais. Qu'est-ce qu'il faut apporter ? || + sat inf
@@ -93,7 +93,7 @@ Q: Quand le nouveau chéquier sera-t-il disponible ? => dans une semaine
 === c048 | banque | refus de crédit | non résolu
 A: Banque Horizon, Sandrine, bonjour. || 0 neu || Banque Horizon=ORG ; Sandrine=PER
 C: Bonjour, ma demande de crédit auto a été refusée, je voudrais comprendre. || - fru inf
-A: Votre taux d'endettement dépasserait 35 % avec ce crédit. || 0 neu || 35 %=MONTANT
+A: Votre taux d'endettement dépasserait 35 % avec ce crédit. || 0 neu
 C: Mais je suis client depuis quinze ans, je n'ai jamais eu de retard ! || - col rec || quinze ans=DATE
 A: Je sais, mais c'est une règle que nous devons respecter. || - neu
 C: Donc ma fidélité ne compte pour rien. || - col rec
@@ -158,7 +158,7 @@ A: Banque Horizon, Charlotte, bonjour. || 0 neu || Banque Horizon=ORG ; Charlott
 C: Bonjour, j'ai un peu d'argent de côté et je ne sais pas où le placer. || 0 neu inf
 A: Combien souhaitez-vous placer, à peu près ? || 0 neu
 C: Environ 5 000 euros, et je veux pouvoir le récupérer facilement. || 0 neu inf || 5 000 euros=MONTANT
-A: Le livret A est idéal : disponible à tout moment, sans impôt, à 2,4 %. || 0 neu || livret A=PRODUIT ; 2,4 %=MONTANT
+A: Le livret A est idéal : disponible à tout moment, sans impôt, à 2,4 %. || 0 neu || livret A=PRODUIT
 C: Ça me semble bien. Je peux l'ouvrir par téléphone ? || + neu mod
 A: Oui, je l'ouvre maintenant et vous pourrez faire le virement dès demain. || + neu || demain=DATE
 C: Parfait, merci pour vos explications claires. || + sat sal

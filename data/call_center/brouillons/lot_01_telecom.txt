@@ -135,7 +135,7 @@ Q: Combien de temps faut-il débrancher le décodeur ? => trente secondes
 === c011 | télécom | portabilité | escaladé
 A: Néolia Télécom, Élodie, bonjour. || 0 neu || Néolia Télécom=ORG ; Élodie=PER
 C: Bonjour, je suis arrivé chez vous il y a dix jours et je n'ai toujours pas récupéré mon ancien numéro. || - fru pan || dix jours=DATE
-A: Avez-vous bien fourni votre code RIO à la souscription ? || 0 neu || code RIO=PRODUIT
+A: Avez-vous bien fourni votre code RIO à la souscription ? || 0 neu
 C: Oui, évidemment, deux fois même ! || - col ide
 A: Je vois que le transfert est bloqué chez votre ancien opérateur. || 0 neu
 C: Et moi pendant ce temps mes clients ne peuvent plus me joindre ! || - col rec
