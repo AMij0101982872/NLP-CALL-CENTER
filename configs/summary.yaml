@@ -4,3 +4,8 @@ max_input_tokens: 1024
 max_new_tokens: 96
 num_beams: 4
 length_penalty: 1.0
+# Fine-tuning sur nos appels (04_1) ; utilisé par défaut par summarize / summarize_call s'il existe
+finetuned: summary/barthez
+lr: 3.0e-5
+batch_size: 8
+epochs: 8
