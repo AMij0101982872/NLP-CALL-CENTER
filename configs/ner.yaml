@@ -4,5 +4,5 @@ finetuned: ner/camembert         # facultatif (ajout de PRODUIT), utilisé s'il 
 min_score: 0.6
 max_len: 256
 batch_size: 16
-lr: 3.0e-5
-epochs: 5
+lr: 5.0e-5
+epochs: 8
