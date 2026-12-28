@@ -75,7 +75,16 @@ d'un coup, puis l'écrire dans la grille.
   Le test garde la même taille, mais couvre les 8 lots, dont 2 cas difficiles.
 - Coût : les scores déjà obtenus en 03_1, 03_2 et 03_4 changent. Il faut réentraîner une fois, de préférence après les décisions A à E
   et la régénération de `calls.jsonl`, pour ne réentraîner qu'une fois.
-- Décision :
+- Décision : **d'accord avec le découpage stratifié par lot** (Ivan Junior, 2026-12-28). Sans lui, le test ne mesure pas les pièges
+  (ironie, sarcasme, double négation) qui justifient CamemBERT face au TF-IDF.
+  Ordre, pour ne réentraîner **qu'une seule fois** :
+  1. Stevy applique A, B et E aux 8 lots, met le découpage stratifié dans `split_by_call` (01_3) et régénère `calls.jsonl` (01_2).
+     Garder la graine 42, pour que le découpage reste reproductible.
+  2. Stevy prévient Ivan Junior, qui relance 03_4, 03_1, 03_2 puis 06_1 avec `RETRAIN = True` (environ 3 h de CPU).
+     Les scores actuels sont remplacés ; Accueil UBS (vrais appels) n'est pas touché par ce découpage.
+  3. Traoré attend les nouveaux checkpoints avant de brancher le pipeline (05_1).
+
+> **Avis de Traoré** sur F : _à compléter._
 
 ---
 
