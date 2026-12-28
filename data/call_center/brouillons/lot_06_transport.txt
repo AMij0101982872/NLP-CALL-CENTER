@@ -5,7 +5,7 @@ A: Je suis désolée. Je peux vous placer sur le train de 9 heures 15. || 0 neu 
 C: 9 heures 15 ? J'arriverai trop tard pour mon entretien d'embauche ! || - inq inf || 9 heures 15=DATE
 A: Il y a aussi un car de substitution à 7 heures 30, mais il arrive à 11 heures. || 0 neu || 7 heures 30=DATE ; 11 heures=DATE
 C: Ce n'est pas mieux. Bon, je prends le train de 9 heures 15, je vais prévenir. || - fru mod || 9 heures 15=DATE
-A: C'est fait, et votre billet initial vous sera remboursé à 50 %. || 0 neu || 50 %=MONTANT
+A: C'est fait, et votre billet initial vous sera remboursé à 50 %. || 0 neu
 C: Merci quand même. || 0 neu sal
 R: Le train de 7 heures pour Bordeaux du client est annulé alors qu'il a un entretien d'embauche. Il est replacé sur le train de 9 heures 15 et son billet initial est remboursé à 50 %.
 Q: À quelle heure part le train de remplacement ? => 9 heures 15
@@ -26,7 +26,7 @@ Q: Jusqu'à combien les achats sont-ils remboursés ? => 150 euros
 
 === c103 | transport | réservation | résolu
 A: Rail Express, Benjamin, bonjour. || 0 neu || Rail Express=ORG ; Benjamin=PER
-C: Bonjour, je voudrais réserver deux billets Paris-Marseille pour le 22 juillet. || 0 neu cmd || Paris-Marseille=LIEU ; le 22 juillet=DATE
+C: Bonjour, je voudrais réserver deux billets Paris-Marseille pour le 22 juillet. || 0 neu cmd || Paris=LIEU ; Marseille=LIEU ; le 22 juillet=DATE
 A: Bien sûr. Le matin ou l'après-midi ? || 0 neu
 C: Le matin, le plus tôt possible. || 0 neu inf
 A: Il y a un train à 6 heures 37, à 59 euros par personne. || 0 neu || 6 heures 37=DATE ; 59 euros=MONTANT
@@ -40,7 +40,7 @@ Q: Quel est le prix avec la carte famille ? => 44 euros par personne
 === c104 | transport | retard indemnisation | résolu
 A: Rail Express, service après-vente, Laure, bonjour. || 0 neu || Rail Express=ORG ; Laure=PER
 C: Bonjour, mon train a eu deux heures de retard samedi, j'ai droit à quelque chose ? || 0 neu rem || deux heures=DATE ; samedi=DATE
-A: Oui, pour un retard de plus de deux heures, vous êtes remboursé de 50 % du billet. || + neu || 50 %=MONTANT
+A: Oui, pour un retard de plus de deux heures, vous êtes remboursé de 50 % du billet. || + neu
 C: Mon billet coûtait 86 euros. || 0 neu ide || 86 euros=MONTANT
 A: Vous recevrez donc 43 euros. Faites la demande sur le site avec votre numéro de dossier. || 0 neu || 43 euros=MONTANT
 C: D'accord, c'est simple. Merci beaucoup. || + sat sal
@@ -115,8 +115,8 @@ Q: Jusqu'à quelle heure le bureau est-il ouvert ? => jusqu'à 18 heures
 
 === c110 | transport | carte de réduction | résolu
 A: Rail Express, Inès, bonjour. || 0 neu || Rail Express=ORG ; Inès=PER
-C: Bonjour, j'ai 67 ans, est-ce qu'il existe une carte de réduction pour les seniors ? || 0 neu inf || 67 ans=DATE
-A: Oui, la carte Senior, à 49 euros par an, donne 30 % de réduction. || 0 neu || carte Senior=PRODUIT ; 49 euros=MONTANT ; 30 %=MONTANT
+C: Bonjour, j'ai 67 ans, est-ce qu'il existe une carte de réduction pour les seniors ? || 0 neu inf
+A: Oui, la carte Senior, à 49 euros par an, donne 30 % de réduction. || 0 neu || carte Senior=PRODUIT ; 49 euros=MONTANT
 C: Je voyage deux fois par mois pour voir mes petits-enfants à Nantes. || 0 neu inf || Nantes=LIEU
 A: Alors elle sera rentabilisée dès le deuxième trajet. || + neu
 C: Très bien, je la prends. || + sat mod
@@ -195,7 +195,7 @@ A: Métropole Mobilités, Clara, bonjour. || 0 neu || Métropole Mobilités=ORG 
 C: Bonjour, à quelle heure passe le dernier bus de la ligne 12 le dimanche ? || 0 neu inf || ligne 12=LIEU ; le dimanche=DATE
 A: Le dernier bus part de la gare à 21 heures 45. || 0 neu || la gare=LIEU ; 21 heures 45=DATE
 C: Il n'y a rien plus tard ? || 0 neu inf
-A: Il y a le bus de nuit N3, toutes les heures jusqu'à 2 heures du matin. || 0 neu || N3=PRODUIT ; 2 heures du matin=DATE
+A: Il y a le bus de nuit N3, toutes les heures jusqu'à 2 heures du matin. || 0 neu || N3=LIEU ; 2 heures du matin=DATE
 C: Parfait, c'est exactement ce qu'il me fallait. Merci. || + sat sal
 R: Le client demande l'horaire du dernier bus de la ligne 12 le dimanche. L'agente indique un départ de la gare à 21 heures 45 et le bus de nuit N3 toutes les heures jusqu'à 2 heures du matin.
 Q: À quelle heure part le dernier bus ? => 21 heures 45

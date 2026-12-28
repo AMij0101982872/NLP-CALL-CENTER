@@ -106,4 +106,35 @@ Les pièges du lot 8 (ironie, sarcasme, double négation, politesse avec colère
 | c152 | `12 kVA=PRODUIT ; 6=PRODUIT` | entités retirées | une puissance électrique est une mesure, pas un produit |
 | c153 | `rouge=PRODUIT` | entité retirée | une couleur ; le produit est la robe |
 
-`calls.jsonl` n'est pas encore régénéré. Il le sera en réexécutant 01_2 une fois les décisions A à D appliquées.
+## Corrections faites (lots 4 à 6, relecture d'Ivan Junior, 2026-12-28)
+
+60 appels, 465 répliques, 336 entités relus. Aucune erreur de format ; toutes les entités sont des extraits exacts de leur réplique ;
+toutes les réponses des questions sont des extraits exacts d'une réplique. **12 corrections**, dont 9 qui appliquent les décisions A et B
+aux lots 4 à 6 (aucun cas E dans ces lots) :
+
+| Lot | Appel | Avant | Après | Raison |
+|---|---|---|---|---|
+| 4 | c074 | `20 %=MONTANT` (« code promo de 20 % ») | entité retirée | décision A |
+| 5 | c088 | `15 %=MONTANT` (« augmente de 15 % ») | entité retirée | décision A |
+| 5 | c088 | `8 %=MONTANT` (« remise fidélité de 8 % ») | entité retirée | décision A |
+| 5 | c096 | `80 %=MONTANT ; 1 500 euros=MONTANT` | `1 500 euros=MONTANT` | décision A |
+| 6 | c101 | `50 %=MONTANT` (« remboursé à 50 % ») | entité retirée | décision A |
+| 6 | c104 | `50 %=MONTANT` (« 50 % du billet ») | entité retirée | décision A |
+| 6 | c110 | `carte Senior=PRODUIT ; 49 euros=MONTANT ; 30 %=MONTANT` | `carte Senior=PRODUIT ; 49 euros=MONTANT` | décision A |
+| 4 | c075 | `80 ans=DATE` (« Ma mère a 80 ans ») | entité retirée | décision B (âge) |
+| 6 | c110 | `67 ans=DATE` (« j'ai 67 ans ») | entité retirée | décision B (âge) |
+| 6 | c116 | `N3=PRODUIT` (« le bus de nuit N3 ») | `N3=LIEU` | harmonisation : les lignes `ligne 2` et `ligne 12` sont en LIEU |
+| 6 | c103 | `Paris-Marseille=LIEU` | `Paris=LIEU ; Marseille=LIEU` | un trajet n'est pas un lieu ; chaque ville l'est |
+| 4 | c075 | agent « C'est inacceptable. Je fais un signalement… » `0 neu` | `- neu` | décision D : l'agent exprime une indignation, la polarité suit le ton |
+
+**Gardés volontairement :**
+- les **durées** en DATE (« un an », « deux ans », « deux ans et trois mois », « depuis douze ans ») : la grille compte les durées comme DATE ;
+- les **biens assurés** en PRODUIT, y compris une partie d'un bien (portière, pare-chocs, pare-brise, toiture, clôture, lot 5) :
+  c'est ce que l'assurance couvre (définition de E), contrairement au « genou » de c129 ;
+- les 10 répliques `0 fru` (décision C) et les 53 répliques d'agent en `+` ou `-` (décision D).
+
+**À écrire dans la grille (proposition) :** l'intention `cmd` couvre aussi une **nouvelle commande ou réservation**
+(c103 billets de train, c119 parking, c076 « Je peux la réserver ? ») : « `cmd` = commande, réservation ou suivi de livraison ».
+
+`calls.jsonl` n'est pas encore régénéré. Il le sera en réexécutant 01_2 une fois les décisions A à F appliquées
+(lots 4 à 8 relus ; restent les lots 1 à 3, à relire par Traoré).

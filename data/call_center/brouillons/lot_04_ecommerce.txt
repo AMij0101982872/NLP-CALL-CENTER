@@ -166,7 +166,7 @@ Q: Quel est le délai de rétractation ? => quatorze jours
 
 === c074 | e-commerce | promo non appliquée | partiel
 A: ShopExpress, Dylan, bonjour. || 0 neu || ShopExpress=ORG ; Dylan=PER
-C: Bonjour, mon code promo de 20 % n'a pas été appliqué à ma commande. || - fru rec || 20 %=MONTANT
+C: Bonjour, mon code promo de 20 % n'a pas été appliqué à ma commande. || - fru rec
 A: Quel était le code ? || 0 neu
 C: NOEL20. || 0 neu ide
 A: Ce code était valable jusqu'au 25 décembre, votre commande date du 26. || 0 neu || 25 décembre=DATE ; 26=DATE
@@ -182,8 +182,8 @@ A: ShopExpress, Morgane, bonjour. || 0 neu || ShopExpress=ORG ; Morgane=PER
 C: Bonjour, je veux me plaindre du livreur, il a été très agressif avec ma mère. || - col rec
 A: Je suis vraiment désolée. Pouvez-vous me dire ce qui s'est passé ? || 0 neu
 C: Il a jeté le colis par terre et il l'a insultée parce qu'elle mettait du temps à ouvrir. || - col rec
-A: C'est inacceptable. Je fais un signalement immédiat au transporteur. || 0 neu
-C: Ma mère a 80 ans, elle était choquée. || - col inf || 80 ans=DATE
+A: C'est inacceptable. Je fais un signalement immédiat au transporteur. || - neu
+C: Ma mère a 80 ans, elle était choquée. || - col inf
 A: Je comprends. Nous lui offrons un bon d'achat de 30 euros, et le livreur ne livrera plus votre secteur. || + neu || 30 euros=MONTANT
 C: Merci de prendre ça au sérieux. || 0 neu sal
 R: Un client se plaint d'un livreur agressif qui a jeté le colis et insulté sa mère de 80 ans. L'agente fait un signalement au transporteur, offre un bon de 30 euros et s'assure que le livreur ne livrera plus ce secteur.

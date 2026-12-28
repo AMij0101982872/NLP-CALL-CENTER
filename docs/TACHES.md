@@ -28,7 +28,7 @@ Une tâche n'est cochée que si **les 5 conditions** sont remplies :
 | J1 | Lire `README.md`, `CLAUDE.md` et `docs/CONVENTIONS.md` | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
 | J1 | Créer son compte Hugging Face et son jeton ; tester `00_0_demarrage_colab` | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
 | J1 | Exécuter `nbstripout --install` après le clonage | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
-| J1–J2 | **Relire et corriger les appels synthétiques** (`data/call_center/brouillons/`) : Traoré lots 1–3, Ivan Junior lots 4–6, Stevy lots 7–8 | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
+| J1–J2 | **Relire et corriger les appels synthétiques** (`data/call_center/brouillons/`) : Traoré lots 1–3, Ivan Junior lots 4–6, Stevy lots 7–8 | ☐ Traoré ✅ Ivan Junior ✅ Stevy |
 | J2 | ~~Annoter les 339 répliques~~ : la référence d'Accueil UBS est annotée par **Claude** (`accueil_ubs_claude.csv`). Conseillé : un membre annote les **~60 premières** dans sa feuille avec `01_4_annotation_rapide`, sans regarder celle de Claude (κ IA / humain) | ☐ Ivan Junior ou Stevy ou Traoré |
 | J6 | Rédiger sa partie du rapport (`reports/rapport/`) | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
 | J7 | Répétition de la soutenance : chacun présente son lot | ☐ Traoré ☐ Ivan Junior ☐ Stevy |
