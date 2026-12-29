@@ -16,7 +16,8 @@
 | 5 | Démo en direct (tableau de bord Streamlit), avec une vidéo de secours | Traoré | 3 min | `07_1_demo_soutenance` | ☐ à faire |
 | 6 | Conclusion commune : résultats clés, limites, perspectives | les 3 | 1 min | à fusionner | ☐ à faire |
 
-Chacun doit savoir répondre aux questions sur **les 3 lots**. Les fiches de révision servent à ça : celle du lot 3 est tenue par Stevy.
+Chacun doit savoir répondre aux questions sur **les 3 lots**. Les fiches de révision servent à ça : `fiche_revision_lot2.md` (Ivan Junior),
+la fiche du lot 3 (Stevy, à partager), et celle du lot 1 reste à écrire (Traoré).
 
 ## Charte graphique (celle de `lot3_stevy.pptx`)
 
