@@ -28,5 +28,6 @@ fastapi
 uvicorn
 python-multipart
 streamlit
+plotly
 # Facultatif : séparation client/agent sur audio mono (méthode « pyannote »)
 # pyannote.audio

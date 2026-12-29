@@ -1,0 +1,8 @@
+# Thème du tableau de bord (app/dashboard.py) : sombre, accent orange de la charte de la soutenance
+[theme]
+base = "dark"
+primaryColor = "#F47230"
+backgroundColor = "#111113"
+secondaryBackgroundColor = "#1E1E22"
+textColor = "#ECECEF"
+font = "sans serif"
