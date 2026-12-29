@@ -1,8 +1,8 @@
 # Rapport VoiceMind AI : plan, répartition et état d'avancement
 
-> 📣 **Message pour Ivan Junior et Traoré (Stevy, 29/12/2026).** La partie du lot 3 est rédigée :
-> `lot3_donnees_entites_generation.md`. Il reste à rédiger vos parties et les sections communes (tableau ci-dessous),
-> puis à finir les tâches techniques encore ouvertes (en bas de page). Merci de cocher ce qui est fait dans ce fichier.
+> 📣 **Message pour Ivan Junior et Traoré (Stevy, 29/12/2026).** Les parties des lots 2 (Ivan Junior) et 3 (Stevy) sont rédigées.
+> **Traoré**, il reste ta partie (lot 1, architecture, démo) et les sections communes (tableau ci-dessous), puis les tâches
+> techniques encore ouvertes (en bas de page). Merci de cocher ce qui est fait dans ce fichier.
 
 ## Plan du rapport
 
@@ -11,7 +11,7 @@
 | 0 | Résumé, introduction (contexte, objectifs, cadre « modèles pré-entraînés ») | `00_introduction.md` | les 3 (à se répartir) | ☐ à faire |
 | 1 | Architecture : du fichier audio au JSON (schéma du pipeline) | `01_architecture.md` | Traoré | ☐ à faire |
 | 2 | **Lot 1 : transcription et intégration** (Whisper, WER, séparation des locuteurs, pipeline, API, tableau de bord) | `lot1_audio_integration.md` | Traoré | ☐ à faire |
-| 3 | **Lot 2 : compréhension** (sentiments, émotions, intentions, baseline TF-IDF, comparaisons, interprétabilité) | `lot2_comprehension.md` | Ivan Junior | ☐ à faire |
+| 3 | **Lot 2 : compréhension** (sentiments, émotions, intentions, baseline TF-IDF, comparaisons, interprétabilité) | `partie_2_comprehension.md` | Ivan Junior | ✅ rédigé |
 | 4 | **Lot 3 : données, entités, résumé, questions-réponses** | `lot3_donnees_entites_generation.md` | Stevy | ✅ rédigé |
 | 5 | Démonstration (captures du tableau de bord, exemple d'appel analysé) | `05_demo.md` | Traoré | ☐ à faire |
 | 6 | Conclusion générale, limites communes, perspectives | `06_conclusion.md` | les 3 | ☐ à faire |
@@ -41,7 +41,7 @@
 - [ ] Relire les pull requests de Stevy (relecteur du lot 3) : n° 1 à 8.
 
 ### Ivan Junior (lot 2)
-- [ ] Rédiger `lot2_comprehension.md` (les conclusions des notebooks 03_x et 06_x sont prêtes).
+- [x] Rédiger sa partie (`partie_2_comprehension.md`).
 - [ ] Vérifier que les modèles de sentiment et d'intention ont été réentraînés avec le **découpage stratifié** (décision F, `docs/DECISIONS_ANNOTATION.md`).
 
 ### Stevy (lot 3)
